@@ -1,17 +1,17 @@
 /**
- * 网站基础配置（完整 12 个真实底盘参数 + 详细规格弹窗字段，联系方式保留为你自己的占位）
+ * 网站基础配置（严格对照《潍坊巨无霸农业装备产品目录》全 12 大底盘实测参数 + 中英双语规格，联系方式保留为占位符）
  * Replace brandName, whatsappNumber, whatsappDisplay, and email with your own contact details.
  */
 window.SITE_CONFIG = {
-  // 1. 品牌与联系方式（务必换成你自己的 WhatsApp 和邮箱，未放工厂原直联信息）
   brandName: "Jumbo Tractors",
-  whatsappNumber: "8613800000000", // 只填数字，带国家区号，不加 + 号和空格
+  whatsappNumber: "8613800000000",
   whatsappDisplay: "+86 138 0000 0000",
   email: "sales@jumbotractors.example",
   portOfLoading: "Qingdao, China",
+  portOfLoadingZh: "中国青岛港",
   factoryLocation: "Weifang, Shandong, China",
+  factoryLocationZh: "中国山东潍坊",
 
-  // 2. 全系列 12 个真实底盘型号（8-300 马力完整产品目录）
   models: [
     // --- Core 40-120 HP (6 series) ---
     {
@@ -30,16 +30,38 @@ window.SITE_CONFIG = {
       ballast: "Front & rear ballast included",
       hitch: "Rear Cat I heavy 3-point hitch, dual-cylinder lift, 2 groups (4 valves)",
       tires: "7.5-16 / 11.2-28 inch (paddy / medium-tread opt)",
-      skdLabel: "16 units (steel frame SKD)",
-      cbuLabel: "6 units (assembled CBU)",
-      skdSavingsPct: 55,
-      reassemblyHours: "3-4 hours per unit (video guide included)",
+      skdLabel: "16 units (40HQ steel-frame SKD)",
+      cbuLabel: "Strapped CBU (confirm qty by spec)",
+      freightNote: "Steel-frame SKD increases 40HQ load 1-2x vs CBU",
+      assemblyNote: "Factory assembly video guide included",
       shippingMode: "container",
       setupCanopy: "ROPS sun canopy + front & rear ballast (standard)",
       setupCabin: "Deluxe cab + air brake (optional)",
       optionalUpgrades: "4WD to 2WD, deluxe cab, air brake, 8F+8R shuttle, extra hydraulic port, paddy/medium-tread tires, steel-frame SKD",
       image: "images/real-ty-te.jpg",
-      imageAlt: "Royal blue 40-60 HP 4WD utility tractor parked on sunlit concrete factory apron"
+      imageAlt: "Royal blue 40-60 HP 4WD utility tractor parked on sunlit concrete factory apron",
+      zh: {
+        name: "TY / TE 底盘 (HQ404Y, HQ504E, HQ604E)",
+        hpLabel: "40-60 马力 四驱",
+        benefitLine: "紧凑四驱通用底盘，适配中小地块旋耕与田间作业；TE 加强底盘可选配同步器换挡。",
+        engine: "东方红 / 锡柴 / 云内 4 缸国二 (29.4-37.5+ kW @ 2300 r/min)",
+        gearbox: "8F + 2R 啮合套 (可选 8+8 梭式挡)",
+        clutch: "双作用离合器",
+        pto: "6/8 键，540 / 720 转/分",
+        weightDims: "1,530-1,570 kg | 3500 x 1500 x 2100 mm",
+        wheelbase: "1860 mm (轮距 960-1300 mm)",
+        groundClearance: "355 mm",
+        ballast: "标配前后配重",
+        hitch: "后置 I 类加强三点悬挂，双油缸提升，2 组 4 阀",
+        tires: "7.5-16 / 11.2-28 英寸 (可选水田胎 / 中花胎)",
+        skdLabel: "40HQ 铁架 SKD 可装 16 台",
+        cbuLabel: "整机拉紧带装柜（按实车尺寸核定台数）",
+        freightNote: "铁架 SKD 装柜数量较整机提升 1 至 2 倍",
+        assemblyNote: "随附原厂组装视频指导",
+        setupCanopy: "安全架遮阳棚 + 前后配重（标配）",
+        setupCabin: "豪华驾驶室 + 气制动（选配）",
+        optionalUpgrades: "四驱改两驱、豪华驾驶室、气制动、8+8 挡、加液压口、水田胎/中花胎、铁架包装"
+      }
     },
     {
       id: "orchard",
@@ -57,16 +79,38 @@ window.SITE_CONFIG = {
       ballast: "Front & rear ballast included",
       hitch: "Rear Cat I heavy 3-point hitch, dual-cylinder lift, 1 group (2 valves)",
       tires: "6.0-12 / 13.6-16 inch low-profile tires",
-      skdLabel: "16 units (steel frame SKD)",
-      cbuLabel: "6 units (assembled CBU)",
-      skdSavingsPct: 55,
-      reassemblyHours: "3-4 hours per unit (video guide included)",
+      skdLabel: "16 units (40HQ steel-frame SKD)",
+      cbuLabel: "Strapped CBU (confirm qty by spec)",
+      freightNote: "Steel-frame SKD increases 40HQ load 1-2x vs CBU",
+      assemblyNote: "Factory assembly video guide included",
       shippingMode: "container",
       setupCanopy: "Low ROPS bar & awning + ballast (standard)",
       setupCabin: "Open low-profile frame (air brake & 8+8 opt)",
       optionalUpgrades: "Double-stage clutch, air brake, 8F+8R shuttle, extra hydraulic port, sun awning, steel-frame SKD",
       image: "images/real-orchard.jpg",
-      imageAlt: "Crimson red low-profile 40-60 HP 4WD orchard tractor parked on sunlit concrete factory apron"
+      imageAlt: "Crimson red low-profile 40-60 HP 4WD orchard tractor parked on sunlit concrete factory apron",
+      zh: {
+        name: "TY / TE 果园大棚低矮款 (HQ404YD, HQ504ED, HQ604ED)",
+        hpLabel: "40-60 马力 四驱",
+        benefitLine: "低矮紧凑车身设计，专为平原蔬菜大棚与丘陵山地果园行间穿梭打造。",
+        engine: "东方红 / 锡柴 / 云内 4 缸国二 (29.4-37.5+ kW @ 2300 r/min)",
+        gearbox: "8F + 2R (可选升级 8+8 挡)",
+        clutch: "单作用离合器（可选双作用）",
+        pto: "6 键，540 / 720 转/分",
+        weightDims: "1,530-1,580 kg | 2800 x 1240 x 2085 mm",
+        wheelbase: "1860 mm (轮距 960-1300 mm)",
+        groundClearance: "355 mm",
+        ballast: "标配前后配重",
+        hitch: "后置 I 类加强三点悬挂，双油缸提升，1 组 2 阀",
+        tires: "6.0-12 / 13.6-16 低矮果园胎",
+        skdLabel: "40HQ 铁架 SKD 可装 16 台",
+        cbuLabel: "整机拉紧带装柜（按实车尺寸核定台数）",
+        freightNote: "铁架 SKD 装柜数量较整机提升 1 至 2 倍",
+        assemblyNote: "随附原厂组装视频指导",
+        setupCanopy: "低矮安全架与遮阳棚 + 前后配重（标配）",
+        setupCabin: "低矮敞篷大棚款（可选气制动与 8+8 挡）",
+        optionalUpgrades: "双作用离合器、气制动、8+8 挡、加液压口、遮阳棚、铁架包装"
+      }
     },
     {
       id: "ningbo",
@@ -84,16 +128,38 @@ window.SITE_CONFIG = {
       ballast: "Front & rear ballast included",
       hitch: "Rear Cat II heavy 3-point hitch, dual-cylinder lift, 2 groups (4 valves)",
       tires: "7.5-16 / 11.2-28 inch (paddy tires opt)",
-      skdLabel: "14 units (steel frame SKD)",
-      cbuLabel: "5 units (assembled CBU)",
-      skdSavingsPct: 55,
-      reassemblyHours: "4-5 hours per unit (video guide included)",
+      skdLabel: "14 units (40HQ steel-frame SKD)",
+      cbuLabel: "Strapped CBU (confirm qty by spec)",
+      freightNote: "Steel-frame SKD increases 40HQ load 1-2x vs CBU",
+      assemblyNote: "Factory assembly video guide included",
       shippingMode: "container",
       setupCanopy: "ROPS sun canopy + classic flathead or Deere hood",
       setupCabin: "Deluxe cab + air brake + paddy tires (optional)",
       optionalUpgrades: "4WD to 2WD, air brake, 8F+8R shuttle, extra hydraulic port, classic flathead or Deere hood, paddy/medium tires, steel-frame SKD",
       image: "images/real-ningbo.jpg",
-      imageAlt: "Forest green 50-70 HP 4WD utility tractor parked on sunlit concrete factory yard"
+      imageAlt: "Forest green 50-70 HP 4WD utility tractor parked on sunlit concrete factory yard",
+      zh: {
+        name: "大宁波底盘 (HQ504N, HQ604N, HQ704N)",
+        hpLabel: "50-70 马力 四驱",
+        benefitLine: "机械结构简洁可靠、前后桥防水密封好，水田打浆表现突出且性价比高。",
+        engine: "东方红 / 锡柴 / 云内 4 缸国二 (36.8-51.5+ kW @ 2300 r/min)",
+        gearbox: "8F + 2R (可选升级 8+8 挡)",
+        clutch: "双作用离合器",
+        pto: "6/8 键，540 / 720 转/分",
+        weightDims: "1,700-1,750 kg | 3700 x 1500 x 2100 mm",
+        wheelbase: "2060 mm (轮距 960-1300 mm)",
+        groundClearance: "355 mm",
+        ballast: "标配前后配重",
+        hitch: "后置 II 类加强三点悬挂，双油缸提升，2 组 4 阀",
+        tires: "7.5-16 / 11.2-28 英寸 (可选水田高花胎)",
+        skdLabel: "40HQ 铁架 SKD 可装 14 台",
+        cbuLabel: "整机拉紧带装柜（按实车尺寸核定台数）",
+        freightNote: "铁架 SKD 装柜数量较整机提升 1 至 2 倍",
+        assemblyNote: "随附原厂组装视频指导",
+        setupCanopy: "安全架遮阳棚 + 平头款或迪尔款机罩",
+        setupCabin: "豪华驾驶室 + 气制动 + 水田胎（选配）",
+        optionalUpgrades: "四驱改两驱、气制动、8+8 挡、平头/迪尔机罩、水田胎、铁架包装"
+      }
     },
     {
       id: "deere-3b",
@@ -111,16 +177,38 @@ window.SITE_CONFIG = {
       ballast: "Front & rear ballast included",
       hitch: "Rear Cat II heavy 3-point hitch, dual-cylinder lift, 2 groups (4 valves)",
       tires: "6.0-16 / 11.2-24 inch (paddy / medium-tread opt)",
-      skdLabel: "13 units (steel frame SKD)",
-      cbuLabel: "5 units (assembled CBU)",
-      skdSavingsPct: 55,
-      reassemblyHours: "4-5 hours per unit (video guide included)",
+      skdLabel: "13 units (40HQ steel-frame SKD)",
+      cbuLabel: "Strapped CBU (confirm qty by spec)",
+      freightNote: "Steel-frame SKD increases 40HQ load 1-2x vs CBU",
+      assemblyNote: "Factory assembly video guide included",
       shippingMode: "container",
       setupCanopy: "ROPS sun canopy + front & rear ballast (standard)",
       setupCabin: "Deluxe cab + air brake (optional)",
       optionalUpgrades: "4WD to 2WD, deluxe cab, air brake, extra hydraulic port, paddy/medium-tread tires, steel-frame SKD",
       image: "images/real-3b.jpg",
-      imageAlt: "Classic green 50-80 HP 4WD agricultural tractor parked on sunlit concrete factory yard"
+      imageAlt: "Classic green 50-80 HP 4WD agricultural tractor parked on sunlit concrete factory yard",
+      zh: {
+        name: "迪尔 3B 斜齿轮底盘 (HQ504DR-HQ804DR)",
+        hpLabel: "50-80 马力 四驱",
+        benefitLine: "3B 斜齿轮啮合平稳静音，降低换挡冲击，兼顾旱田、水田与山地多工况。",
+        engine: "东方红 / 锡柴 / 云内 4 缸国二 (36.8-58.8+ kW @ 2300 r/min)",
+        gearbox: "12F + 12R 斜齿轮梭式挡",
+        clutch: "双作用离合器",
+        pto: "6 键，540 / 720 转/分",
+        weightDims: "1,810-1,830 kg | 3700 x 1500 x 2100 mm",
+        wheelbase: "1980-2070 mm (轮距 960-1300 mm)",
+        groundClearance: "355 mm",
+        ballast: "标配前后配重",
+        hitch: "后置 II 类加强三点悬挂，双油缸提升，2 组 4 阀",
+        tires: "6.0-16 / 11.2-24 英寸 (可选水田胎 / 中花胎)",
+        skdLabel: "40HQ 铁架 SKD 可装 13 台",
+        cbuLabel: "整机拉紧带装柜（按实车尺寸核定台数）",
+        freightNote: "铁架 SKD 装柜数量较整机提升 1 至 2 倍",
+        assemblyNote: "随附原厂组装视频指导",
+        setupCanopy: "安全架遮阳棚 + 前后配重（标配）",
+        setupCabin: "豪华驾驶室 + 气制动（选配）",
+        optionalUpgrades: "四驱改两驱、豪华驾驶室、气制动、加液压口、水田胎/中花胎、铁架包装"
+      }
     },
     {
       id: "tb",
@@ -138,16 +226,38 @@ window.SITE_CONFIG = {
       ballast: "Front & rear ballast included",
       hitch: "Rear Cat II heavy 3-point hitch, dual-cylinder lift, 2 groups (4 valves)",
       tires: "8.3-24 / 14.9-30 inch",
-      skdLabel: "6-8 units (steel frame SKD)",
-      cbuLabel: "4 units with cabs (CBU)",
-      skdSavingsPct: 45,
-      reassemblyHours: "5-6 hours per unit (video guide included)",
+      skdLabel: "Steel-frame SKD (1-2x capacity, confirm by spec)",
+      cbuLabel: "4 units with cabs (40HQ)",
+      freightNote: "Steel-frame SKD increases 40HQ load vs CBU",
+      assemblyNote: "Factory assembly video guide included",
       shippingMode: "container",
       setupCanopy: "ROPS sun canopy + front & rear ballast (standard)",
       setupCabin: "A/C deluxe cabin + air brake (optional)",
       optionalUpgrades: "A/C cabin, air brake, extra hydraulic output group, sun canopy, paddy/medium-tread tires, steel-frame SKD",
       image: "images/real-tb.jpg",
-      imageAlt: "Orange-red 50-90 HP 4WD utility tractor with glass A/C cabin on sunlit factory apron"
+      imageAlt: "Orange-red 50-90 HP 4WD utility tractor with glass A/C cabin on sunlit factory apron",
+      zh: {
+        name: "行星 TB 底盘 (HQ504B-HQ904N)",
+        hpLabel: "50-90 马力 四驱",
+        benefitLine: "加强型车架与行星齿轮后桥设计，强牵引适配重型圆盘犁、重耙与起伏旱地。",
+        engine: "东方红 / 锡柴 / 云内 4 缸国二 (36.8-66.2+ kW @ 2300 r/min)",
+        gearbox: "12F + 12R，行星齿轮后桥",
+        clutch: "双作用离合器",
+        pto: "8 键，540 / 1000 转/分",
+        weightDims: "2,820-2,920 kg | 3945 x 1860 x 2730 mm",
+        wheelbase: "2110 mm (轮距 1000-1500 mm)",
+        groundClearance: "360 mm",
+        ballast: "标配前后配重",
+        hitch: "后置 II 类加强三点悬挂，双油缸提升，2 组 4 阀",
+        tires: "8.3-24 / 14.9-30 英寸",
+        skdLabel: "铁架 SKD 装柜（按实车配置核定倍增数量）",
+        cbuLabel: "40HQ 整机驾驶室款可装 4 台",
+        freightNote: "铁架 SKD 包装显著提升高柜装载量",
+        assemblyNote: "随附原厂组装视频指导",
+        setupCanopy: "安全架遮阳棚 + 前后配重（标配）",
+        setupCabin: "空调豪华驾驶室 + 气制动（选配）",
+        optionalUpgrades: "空调驾驶室、气制动、增液压输出、水田/中花胎、铁架包装"
+      }
     },
     {
       id: "td",
@@ -165,16 +275,38 @@ window.SITE_CONFIG = {
       ballast: "Front & rear ballast included",
       hitch: "Rear Cat III heavy 3-point hitch, dual-cylinder lift, 3 groups (6 valves)",
       tires: "12.4-24 / 16.9-34 inch",
-      skdLabel: "4 units (SKD / craft wheels)",
-      cbuLabel: "3 units with A/C cabs (craft wheels)",
-      skdSavingsPct: 30,
-      reassemblyHours: "Craft-wheel swap or SKD video guide",
+      skdLabel: "Craft-wheel / SKD packing (confirm by spec)",
+      cbuLabel: "3 units with cabs (40HQ)",
+      freightNote: "Temporary craft wheels lower height for 40HQ container loading",
+      assemblyNote: "Swap craft wheels or assemble with factory video guide",
       shippingMode: "container",
       setupCanopy: "ROPS safety canopy (optional downgrade)",
       setupCabin: "A/C cabin + heater + fan + reverse camera (standard)",
       optionalUpgrades: "4WD to 2WD, TD3S chassis upgrade, optional ROPS canopy, air brake, extra hydraulic output, craft-wheel packing",
       image: "images/real-td.jpg",
-      imageAlt: "Bright green 80-120 HP 4WD high-clearance tractor with A/C cabin parked on sunlit concrete factory yard"
+      imageAlt: "Bright green 80-120 HP 4WD high-clearance tractor with A/C cabin parked on sunlit concrete factory yard",
+      zh: {
+        name: "TD 重载底盘 (HQ804D-HQ1204D)",
+        hpLabel: "80-120 马力 四驱",
+        benefitLine: "4.5 吨级大离地间隙重载底盘，标配冷暖空调驾驶室与倒车影像，大农场深耕主力。",
+        engine: "东方红 / 锡柴 / 潍柴等高压共轨 (58.8-88.2+ kW @ 2300 r/min)",
+        gearbox: "12F + 12R 或 16F + 8R，行星齿轮后桥",
+        clutch: "双作用离合器",
+        pto: "8 键，540 / 1000 转/分",
+        weightDims: "4,500-4,550 kg | 4500 x 2110 x 2100 mm",
+        wheelbase: "2385 / 2600 mm (轮距 1500-1800 mm)",
+        groundClearance: "410 mm",
+        ballast: "标配前后配重",
+        hitch: "后置 III 类加强三点悬挂，双油缸提升，3 组液压输出",
+        tires: "12.4-24 / 16.9-34 英寸",
+        skdLabel: "工艺轮减高装柜（可按需核定 SKD 方案）",
+        cbuLabel: "40HQ 驾驶室款可装 3 台",
+        freightNote: "大车采用临时工艺轮减高装柜，顺利进 40HQ 高柜",
+        assemblyNote: "到港换装大胎或按视频指导复装",
+        setupCanopy: "安全架遮阳棚（可选改配）",
+        setupCabin: "空调 + 暖风 + 风扇 + 倒车影像驾驶室（标配）",
+        optionalUpgrades: "四驱改两驱、升级 TD3S 底盘、安全架遮阳棚、气制动、工艺轮包装"
+      }
     },
 
     // --- Heavy-Duty 160-300 HP (3 series) ---
@@ -194,16 +326,38 @@ window.SITE_CONFIG = {
       ballast: "Front 60 kg x 13 / Rear 60 kg x 4",
       hitch: "Rear Cat III heavy 3-point hitch, dual-cylinder lift, 3 groups (6 valves)",
       tires: "14.9-28 / 18.4-38 inch (radial tires opt)",
-      skdLabel: "2 units with A/C cabs (craft wheels)",
-      cbuLabel: "2 units with A/C cabs (craft wheels)",
-      skdSavingsPct: 25,
-      reassemblyHours: "Temporary craft-wheel swap at yard",
+      skdLabel: "2 units with cabs (40HQ, craft wheels opt)",
+      cbuLabel: "2 units with cabs (40HQ)",
+      freightNote: "Fits 40HQ container using temporary craft wheels",
+      assemblyNote: "Swap craft wheels to full field tires on yard delivery",
       shippingMode: "container",
       setupCanopy: "Standard enclosed A/C cabin",
       setupCabin: "A/C + heater + fan + reverse camera (standard)",
       optionalUpgrades: "Radial tires, air brake, 16F+16R shuttle upgrade, extra hydraulic port, craft-wheel packing",
       image: "images/real-tf-tc.jpg",
-      imageAlt: "Charcoal-black 160-200 HP 6-cylinder 4WD heavy tractor parked on concrete testing yard"
+      imageAlt: "Charcoal-black 160-200 HP 6-cylinder 4WD heavy tractor parked on sunlit concrete factory yard",
+      zh: {
+        name: "TF / TC 重型底盘 (HQ160F, HQ180C, HQ200C)",
+        hpLabel: "160-200 马力 四驱",
+        benefitLine: "6 缸高强度重型结构，扛深松、深耕及重负荷牵引，适合规模化农场高性价比作业。",
+        engine: "东方红 / 锡柴 / 云内 6 缸国二 (118-147 kW @ 2200 r/min)",
+        gearbox: "16F + 8R 或 16F + 16R",
+        clutch: "双作用离合器",
+        pto: "8/21 键，540 / 1000 转/分",
+        weightDims: "6,700-7,060 kg | 5400 x 2900 x 3150 mm",
+        wheelbase: "2820 mm (前 1865-2015 / 后 1700-2300 mm)",
+        groundClearance: "410 mm (前桥底)",
+        ballast: "前 60kg x 13 / 后 60kg x 4",
+        hitch: "后置 III 类加强三点悬挂，双油缸提升，3 组 6 阀",
+        tires: "14.9-28 / 18.4-38 英寸 (可选子午线胎)",
+        skdLabel: "40HQ 驾驶室款可装 2 台（配工艺轮）",
+        cbuLabel: "40HQ 驾驶室款可装 2 台",
+        freightNote: "换装工艺轮降高后顺利进 40HQ 集装箱",
+        assemblyNote: "随柜发大胎，到场替换工艺轮即可下地",
+        setupCanopy: "标配封闭冷暖空调驾驶室",
+        setupCabin: "空调 + 暖风 + 风扇 + 倒车影像（标配）",
+        optionalUpgrades: "子午线轮胎、气制动、升级 16+16 挡、增加液压接口、工艺轮包装"
+      }
     },
     {
       id: "ts",
@@ -221,16 +375,38 @@ window.SITE_CONFIG = {
       ballast: "Front 74 kg x 15 / Rear 60 kg x 4",
       hitch: "Rear Cat III heavy 3-point hitch, dual-cylinder lift, 3 groups (6 valves)",
       tires: "540-65R28 front / 650-65R38 rear radial",
-      skdLabel: "2 units with A/C cabs (craft wheels)",
-      cbuLabel: "2 units with A/C cabs (craft wheels)",
-      skdSavingsPct: 25,
-      reassemblyHours: "Temporary craft-wheel swap at yard",
+      skdLabel: "2 units with cabs (40HQ, craft wheels opt)",
+      cbuLabel: "2 units with cabs (40HQ)",
+      freightNote: "Fits 40HQ container using temporary craft wheels",
+      assemblyNote: "Swap craft wheels to wide radial tires on delivery",
       shippingMode: "container",
       setupCanopy: "Standard enclosed A/C cabin",
       setupCabin: "A/C + heater + fan + reverse camera (standard)",
       optionalUpgrades: "32F+32R gear upgrade, air brake, extra hydraulic port, 16.9-28 / 20.8-38 tires, craft-wheel packing",
       image: "images/real-ts.jpg",
-      imageAlt: "Deep crimson 220-260 HP 4WD heavy tractor with wide radial tires parked on sunlit concrete factory yard"
+      imageAlt: "Deep crimson 220-260 HP 4WD heavy tractor with wide radial tires parked on sunlit concrete factory yard",
+      zh: {
+        name: "TS 重型底盘 (HQ2204S, HQ2404S, HQ2604S)",
+        hpLabel: "220-260 马力 四驱",
+        benefitLine: "9.2 吨宽胎子午线大底盘与强化后桥，复杂崎岖地形牵引力稳、长时作业舒适。",
+        engine: "东方红 / 锡柴 / 云内 6 缸国二 (162-191.2+ kW)",
+        gearbox: "32F + 32R 或 16F + 16R",
+        clutch: "双作用离合器",
+        pto: "8/21 键，540 / 1000 转/分",
+        weightDims: "9,150-9,250 kg | 5700 x 2800 x 3350 mm",
+        wheelbase: "3000 mm (前 1830-1990 / 后 1700-2790 mm)",
+        groundClearance: "410 mm (前桥底)",
+        ballast: "前 74kg x 15 / 后 60kg x 4",
+        hitch: "后置 III 类加强三点悬挂，双油缸提升，3 组 6 阀",
+        tires: "前 540-65R28 / 后 650-65R38 宽幅子午胎",
+        skdLabel: "40HQ 驾驶室款可装 2 台（配工艺轮）",
+        cbuLabel: "40HQ 驾驶室款可装 2 台",
+        freightNote: "换装工艺轮降高后顺利进 40HQ 集装箱",
+        assemblyNote: "随柜发大胎，到场换胎即投入作业",
+        setupCanopy: "标配封闭冷暖空调驾驶室",
+        setupCabin: "空调 + 暖风 + 风扇 + 倒车影像（标配）",
+        optionalUpgrades: "32+32 挡位、气制动、增液压接口、16.9-28/20.8-38 胎、工艺轮包装"
+      }
     },
     {
       id: "tk",
@@ -248,16 +424,38 @@ window.SITE_CONFIG = {
       ballast: "Front 1,440 kg / Rear 240 kg",
       hitch: "Rear Cat IV heavy 3-point hitch, dual-cylinder lift, 3 groups (6 valves)",
       tires: "600/70R30 front / 710/70R42 rear radial",
-      skdLabel: "Bulk carrier / Ro-Ro shipment",
-      cbuLabel: "Bulk carrier / Ro-Ro shipment",
-      skdSavingsPct: 0,
-      reassemblyHours: "Ships assembled via bulk carrier / Ro-Ro",
+      skdLabel: "Bulk carrier shipment",
+      cbuLabel: "Bulk carrier shipment",
+      freightNote: "Oversized 10-ton chassis ships assembled via bulk carrier",
+      assemblyNote: "Delivered assembled (no SKD re-assembly needed)",
       shippingMode: "bulk",
       setupCanopy: "Standard enclosed A/C cabin",
       setupCabin: "A/C + heater + fan + reverse camera (standard)",
       optionalUpgrades: "Weichai or Shangchai China III power, forced oil-cooled wet differential lock and wet brakes",
       image: "images/real-tk.jpg",
-      imageAlt: "Royal blue 260-300 HP flagship 4WD tractor parked on sunlit concrete factory yard"
+      imageAlt: "Royal blue 260-300 HP flagship 4WD tractor parked on sunlit concrete factory yard",
+      zh: {
+        name: "TK 重型后桥旗舰款 (HQ2604-K, HQ3004-K)",
+        hpLabel: "260-300 马力 四驱",
+        benefitLine: "10.1 吨级加厚铸钢 TK 后桥、双级行星减速与电控湿式差速锁，大扭矩重载抗造。",
+        engine: "潍柴 / 上柴 6 缸国三 (>191.18->220.6 kW @ 2200 r/min)",
+        gearbox: "18F + 6R，TK 双级行星减速后桥与湿式制动",
+        clutch: "双作用离合器",
+        pto: "8/21 键，540 / 1000 转/分",
+        weightDims: "最小使用质量 10,100 kg | 5900 x 2950 x 3600 mm",
+        wheelbase: "3180 mm (前 2050-2250 / 后 1930-2610 mm)",
+        groundClearance: "510 mm (前桥底)",
+        ballast: "前 1,440 kg / 后 240 kg",
+        hitch: "后置 IV 类加强三点悬挂，双油缸提升，3 组 6 阀",
+        tires: "前 600/70R30 / 后 710/70R42 子午胎",
+        skdLabel: "散货船运输",
+        cbuLabel: "散货船整机运输",
+        freightNote: "10 吨级超宽超大机身直接散货船整机海运",
+        assemblyNote: "整机发运，到港直接接车开走",
+        setupCanopy: "标配封闭冷暖空调驾驶室",
+        setupCabin: "空调 + 暖风 + 风扇 + 倒车影像（标配）",
+        optionalUpgrades: "潍柴/上柴国三动力、强制油冷湿式差速锁与湿式制动"
+      }
     },
 
     // --- Compact 8-35 HP (3 series) ---
@@ -277,16 +475,38 @@ window.SITE_CONFIG = {
       ballast: "Front & rear ballast included",
       hitch: "Rear 3-point hitch standard (hydraulic lift & valve opt)",
       tires: "4.0-12 front / 7.50-20 rear (9.5-24 opt)",
-      skdLabel: "20 units (40HQ steel frame)",
-      cbuLabel: "12 units (40HQ assembled)",
-      skdSavingsPct: 40,
-      reassemblyHours: "2-3 hours per unit",
+      skdLabel: "20 units (40HQ, steel-frame opt)",
+      cbuLabel: "Strapped CBU (confirm qty by spec)",
+      freightNote: "Steel-frame packaging available to save freight",
+      assemblyNote: "Simple mechanical structure with factory video guide",
       shippingMode: "container",
       setupCanopy: "Open seat standard (ROPS canopy opt)",
       setupCabin: "Enclosed cab + 4WD + air brake (optional)",
       optionalUpgrades: "4WD upgrade, enclosed cab, air brake, PTO shaft, wider wheelbase, upgraded hood & 9.5-24 tires, steel-frame SKD",
       image: "images/real-single.jpg",
-      imageAlt: "Classic green 12-35 HP single-cylinder horizontal diesel farm tractor parked on sunlit concrete factory yard"
+      imageAlt: "Classic green 12-35 HP single-cylinder horizontal diesel farm tractor parked on sunlit concrete factory yard",
+      zh: {
+        name: "经典单缸拖拉机 (HQD120-HQD350)",
+        hpLabel: "12-35 马力 两驱（可选四驱）",
+        benefitLine: "低速大扭矩卧式单缸，结构极简皮实耐造、配件通用、村镇机手都能自己修。",
+        engine: "常州单缸卧式水冷直喷 (8.8-25.7 kW @ 2200 r/min)",
+        gearbox: "6F + 1R，机械转向",
+        clutch: "单作用离合器",
+        pto: "选配动力输出轴与液压提升",
+        weightDims: "920-980 kg | 2760 x 1170-1410 x 1700 mm",
+        wheelbase: "1400 / 1500 mm (前轮距 900-1240 mm)",
+        groundClearance: "245 / 295 / 315 / 335 / 365 mm",
+        ballast: "标配前后配重",
+        hitch: "标配后置三点悬挂（可选提升器与输出阀）",
+        tires: "前 4.0-12 / 后 7.50-20 (可选 9.5-24)",
+        skdLabel: "40HQ 可装 20 台（支持铁架包装）",
+        cbuLabel: "整机装柜（按轮距与选配核定）",
+        freightNote: "支持选配铁架包装进一步提升装柜数量",
+        assemblyNote: "单缸机械极简设计，提供装机视频指导",
+        setupCanopy: "标配敞开式座椅（可选遮阳棚）",
+        setupCabin: "封闭式驾驶室 + 升级四驱 + 气制动（选配）",
+        optionalUpgrades: "升级四驱、封闭驾驶室、气制动、加装 PTO、宽轮距、升级机罩与大胎、铁架包装"
+      }
     },
     {
       id: "mini",
@@ -298,22 +518,44 @@ window.SITE_CONFIG = {
       gearbox: "6F + 2R with built-in differential lock",
       clutch: "Single-stage mechanical drive",
       pto: "Optional PTO & 1.2m rotary tiller",
-      weightDims: "470-595 kg | 2100-2300 x 1000-1400 mm",
+      weightDims: "470-595 kg | 2100 x 1000 x 1000 / 2300 x 1400 x 1300 mm",
       wheelbase: "Tread 1000-1400 mm",
       groundClearance: "Compact greenhouse clearance",
       ballast: "Built-in differential lock included",
       hitch: "Optional rear hydraulic lift & output valve",
       tires: "5.00-12 / 6.00-12 front, 6.00-12 to 9.50-16 rear",
-      skdLabel: "42-50 units (including rotary tiller)",
-      cbuLabel: "30 units (assembled without frames)",
-      skdSavingsPct: 40,
-      reassemblyHours: "1-2 hours per unit",
+      skdLabel: "42-50 units (40HQ, incl. rotary tiller)",
+      cbuLabel: "Strapped CBU (confirm qty by spec)",
+      freightNote: "Fits 42-50 sets including 1.2m rotary tillers per 40HQ",
+      assemblyNote: "Quick setup with factory video instructions",
       shippingMode: "container",
       setupCanopy: "Compact open station",
       setupCabin: "Open station + optional hydraulic output & tiller",
       optionalUpgrades: "Air brake, extra hydraulic output, single/double-box hitch connector, 1.2m rotary tiller (24 blades), steel-frame SKD",
       image: "images/real-mini.jpg",
-      imageAlt: "Compact red 12-22 HP narrow-track mini tractor parked on sunlit concrete factory yard"
+      imageAlt: "Compact red 12-22 HP narrow-track mini tractor parked on sunlit concrete factory yard",
+      zh: {
+        name: "田园管理迷你拖拉机 (MN12-MN18, WX12-WX22)",
+        hpLabel: "12-22 马力 两驱",
+        benefitLine: "车身仅 1 米宽、自带差速锁，大棚蔬菜、窄行果园和零散小田自由穿梭。",
+        engine: "全柴 / 波尔单缸 S195-S1115 国二 (8.8-16.2 kW)",
+        gearbox: "6F + 2R，内置差速锁",
+        clutch: "机械传动",
+        pto: "选配后输出与 1.2 米旋耕机 (24 刀)",
+        weightDims: "470-595 kg | 2100 x 1000 x 1000 / 2300 x 1400 x 1300 mm",
+        wheelbase: "前轮距 1000 / 1200 / 1400 mm",
+        groundClearance: "低矮大棚通过高度",
+        ballast: "标配内置差速锁",
+        hitch: "选配提升器、液压输出阀与单/双箱连接头",
+        tires: "前 5.00-12 / 6.00-12，后 6.00-12 至 9.50-16",
+        skdLabel: "40HQ 可装 42-50 套（含旋耕机）",
+        cbuLabel: "整机或铁架按型号核定数量",
+        freightNote: "每柜可装 42 至 50 套含 1.2 米旋耕机",
+        assemblyNote: "附带视频组装指导",
+        setupCanopy: "紧凑敞开式操控台",
+        setupCabin: "可选增液压输出、单双箱连接头及旋耕机",
+        optionalUpgrades: "气制动、波尔动力、增液压输出、单双箱连接头、1.2米旋耕机、铁架包装"
+      }
     },
     {
       id: "walking",
@@ -325,80 +567,149 @@ window.SITE_CONFIG = {
       gearbox: "6F + 2R electric start (hand crank opt)",
       clutch: "Single friction disc clutch",
       pto: "Single-axis rotary tiller drive",
-      weightDims: "250-375 kg | 2180-2680 x 860-960 x 1250 mm",
+      weightDims: "250-375 kg | 2180 x 860 x 1250 / 2680 x 960 x 1250 mm",
       wheelbase: "Tread 640-860 mm",
       groundClearance: "220 mm",
       ballast: "Single-axis towable / driveable",
       hitch: "Single-axis hitch for plough, rotary tiller, seeder & trailer",
       tires: "6.00-12 herringbone pattern tires",
-      skdLabel: "70-90 walk-behind units (40HQ)",
-      cbuLabel: "50 units (wooden box packing)",
-      skdSavingsPct: 45,
-      reassemblyHours: "1 hour per unit",
+      skdLabel: "70-90 units (40HQ)",
+      cbuLabel: "Wooden box packing (optional)",
+      freightNote: "High-density 40HQ container load for smallholder distribution",
+      assemblyNote: "Delivered ready or crated with setup instructions",
       shippingMode: "container",
       setupCanopy: "Electric start + optional headlight & hand crank",
       setupCabin: "Walk-behind tiller configuration (wooden box opt)",
       optionalUpgrades: "Wooden box packing, cold-region external charging generator, hand crank start, front headlights",
       image: "images/real-walking.jpg",
-      imageAlt: "Blue 8-22 HP walk-behind walking tractor with rotary tiller parked on sunlit concrete factory yard"
+      imageAlt: "Blue 8-22 HP walk-behind walking tractor with rotary tiller parked on sunlit concrete factory yard",
+      zh: {
+        name: "手扶拖拉机 (HQ101, HQ121, HQ151 底盘)",
+        hpLabel: "8-22 马力 单轴牵引驱动",
+        benefitLine: "电启动单轴手扶拖拉机，门槛低、百搭犁耙、旋耕、播种机与拖斗，小农户热销款。",
+        engine: "常州等单缸卧式水冷蒸发 (190-1115 @ 2300 r/min)",
+        gearbox: "6F + 2R，电启动（可选手摇启动）",
+        clutch: "单摩擦片离合器",
+        pto: "单轴旋耕动力输出",
+        weightDims: "250-375 kg | 2180 x 860 x 1250 / 2680 x 960 x 1250 mm",
+        wheelbase: "轮距 640-860 mm",
+        groundClearance: "220 mm",
+        ballast: "单轴牵引式可驱动（3 根三角皮带）",
+        hitch: "可搭犁、耙、旋耕机、播种机、拖斗、收割机等",
+        tires: "6.00-12 人字花纹轮胎",
+        skdLabel: "40HQ 可装 70-90 台（101/121/151 底盘）",
+        cbuLabel: "支持木箱包装（选配）",
+        freightNote: "超高密度装柜（按型号每 40HQ 可装 70 至 90 台）",
+        assemblyNote: "提供配套安装说明",
+        setupCanopy: "标配电启动（可选前大灯与手摇启动）",
+        setupCabin: "手扶旋耕/牵引配置（可选木箱包装）",
+        optionalUpgrades: "木箱包装、严寒地区外置充电发电机、手摇启动、前大灯"
+      }
     }
   ],
 
-  // 3. 按目标市场分组的画册配套农具
   implementKits: {
     africa: [
       {
         name: "3/4-Disc Plough & Hydraulic Reversible Plough",
         hpRange: "50-120 HP",
-        purpose: "Deep primary tillage on hard, dry, or stumpy ground with heavy boron-steel discs and reversible moldboards."
+        purpose: "Deep primary tillage on hard, dry, or stumpy ground with heavy boron-steel discs and reversible moldboards.",
+        zh: {
+          name: "圆盘犁与液压翻转犁",
+          hpRange: "50-120 马力",
+          purpose: "专治非洲板结旱田、生荒地及带根茬硬土翻耕。"
+        }
       },
       {
         name: "Heavy-Duty Disc Harrow & Subsoiler",
         hpRange: "50-120 HP",
-        purpose: "Breaks compacted subsoil layers and prepares level seedbeds across large dryland plots."
+        purpose: "Breaks compacted subsoil layers and prepares level seedbeds across large dryland plots.",
+        zh: {
+          name: "重型圆盘耙与深松机",
+          hpRange: "50-120 马力",
+          purpose: "打破犁底层、碎土保墒，大幅提升大面积整地效率。"
+        }
       },
       {
         name: "Rotary Tiller & Ridger",
         hpRange: "40-90 HP",
-        purpose: "Pulverizes topsoil and shapes clean planting ridges for maize, cassava, and row crops."
+        purpose: "Pulverizes topsoil and shapes clean planting ridges for maize, cassava, and row crops.",
+        zh: {
+          name: "旋耕机与起垄机",
+          hpRange: "40-90 马力",
+          purpose: "一次作业完成细碎土壤与起垄，适配玉米、木薯等行栽作物。"
+        }
       },
       {
         name: "3-5 Ton Tipping Trailer, Planter & Baler",
         hpRange: "50-120 HP",
-        purpose: "Single or dual-axle hydraulic dump trailer alongside corn/wheat seeders and hay balers."
+        purpose: "Single or dual-axle hydraulic dump trailer alongside corn/wheat seeders and hay balers.",
+        zh: {
+          name: "3-5 吨自卸拖斗、精量播种机与打捆机",
+          hpRange: "50-120 马力",
+          purpose: "单双轴液压自卸农用挂车，搭配小麦玉米播种与牧草打捆机同柜发运。"
+        }
       }
     ],
     sea: [
       {
         name: "Front-End Loader & Backhoe Attachment",
         hpRange: "40-60 HP",
-        purpose: "Quick-attach bucket and rear trenching arm for earth moving, drainage, and yard loading."
+        purpose: "Quick-attach bucket and rear trenching arm for earth moving, drainage, and yard loading.",
+        zh: {
+          name: "前置装载铲斗与后挂挖掘臂",
+          hpRange: "40-60 马力",
+          purpose: "快速拆装铲土斗与挖沟臂，承包农场清淤、开沟与装卸。"
+        }
       },
       {
         name: "Paddy Field High-Lug & Iron Tires",
         hpRange: "40-80 HP",
-        purpose: "Extra traction with waterproof Ningbo axles in deep mud and flooded rice paddies."
+        purpose: "Extra traction with waterproof Ningbo axles in deep mud and flooded rice paddies.",
+        zh: {
+          name: "水田高花胎与防陷铁轮",
+          hpRange: "40-80 马力",
+          purpose: "配合大宁波防水前桥，深泥水田打浆防打滑、不陷车。"
+        }
       },
       {
         name: "Rotary Tiller & Grass Chipper",
         hpRange: "40-80 HP",
-        purpose: "Wet or dry rotary cultivation plus straw and grass chopping back into soil."
+        purpose: "Wet or dry rotary cultivation plus straw and grass chopping back into soil.",
+        zh: {
+          name: "水旱两用旋耕机与碎草机",
+          hpRange: "40-80 马力",
+          purpose: "水田泥浆搅拌及果园杂草秸秆粉碎还田。"
+        }
       },
       {
         name: "Slasher Mower & Orchard Sweeper",
         hpRange: "8-60 HP",
-        purpose: "Low-clearance orchard grass clearing, ditching, and lane sweeping."
+        purpose: "Low-clearance orchard grass clearing, ditching, and lane sweeping.",
+        zh: {
+          name: "割草机与果园清扫机具",
+          hpRange: "8-60 马力",
+          purpose: "适配低矮果园王与手扶机型，果树行间除草开沟清理一机多用。"
+        }
       }
     ]
   },
 
-  // 4. 出厂七项质检、质保条款与终身成本价配件支持
   warrantyAndParts: [
     "7-step pre-shipment test: appearance, power, handling, electrical, hydraulic, performance, and reliability",
     "1-year free replacement parts for non-human-error failures (buyer covers freight)",
     "Lifetime spare parts supplied at factory cost after the 1-year warranty period",
     "Battery MSDS report and ocean transport hazard appraisal ready for customs",
     "Free factory container loading (strapped CBU, steel-frame SKD, or temporary craft wheels)",
-    "Standard filter, belt, and oil-seal service kit plus English parts catalog included"
+    "Standard filter, belt, and oil-seal service kit plus parts numbering manual included"
+  ],
+
+  warrantyAndPartsZh: [
+    "出厂七项严格检测：外观、动力、操控、电气、液压、性能与可靠性全测合格",
+    "1 年质保服务：非人为损坏免费提供配件更换（运费由买家承担）",
+    "过保后终身成本价供应零配件，并提供整车零部件编号手册方便精准配货",
+    "配齐蓄电池海运安全鉴定书与 MSDS 报告，确保目的港顺利清关",
+    "工厂配备装车台与航吊，免费提供集装箱拉紧带整机、铁架 SKD 及工艺轮装柜",
+    "提供英文使用说明书与远程视频技术指导，大客户批量采购可按比例配易损件"
   ]
 };

@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
   <header class="site-header" id="siteHeader">
@@ -27,7 +27,7 @@
         </svg>
         <span id="brandWordmark">Jumbo Tractors</span>
       </a>
-      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu" data-i18n="navMenu">
         Menu
       </button>
       <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
@@ -48,8 +48,8 @@
   <main>
     <section class="hero" id="top">
       <img
-        src="images/hero-tractor.jpg?v=10"
-        alt="90HP crimson 4WD tractor pulling a 4-disc plough across dry farmland at sunrise"
+        src="images/hero-tractor.jpg?v=11"
+        alt="Crimson and silver 220-260 HP 4WD heavy tractor parked on sunlit concrete courtyard outside modern factory workshop"
         class="hero-media"
         width="1600"
         height="900"
@@ -58,7 +58,7 @@
       <div class="hero-scrim" aria-hidden="true"></div>
       <div class="container hero-content">
         <h1 data-i18n="heroTitle">Direct factory tractors for hard ground</h1>
-        <p class="hero-copy" data-i18n="heroCopy">8 to 300 HP factory tractors across twelve catalog chassis, inspected seven ways before shipping FOB Qingdao.</p>
+        <p class="hero-copy" data-i18n="heroCopy">8 to 300 HP tractors built in Weifang, Shandong, China, inspected seven ways before shipping FOB Qingdao.</p>
         <a href="#quote" class="btn-primary" data-i18n="heroCta">Request FOB quote</a>
       </div>
     </section>
@@ -91,7 +91,7 @@
 
         <figure class="section-banner">
           <img
-            src="images/implements-field.jpg?v=10"
+            src="images/implements-field.jpg?v=11"
             alt="Farm tractor implements including 4-disc plough, heavy disc harrow, rotary tiller, and hydraulic tipping trailer lined up on sunlit factory yard"
             width="1600"
             height="900"
@@ -123,7 +123,7 @@
         <div class="factory-band">
           <figure class="factory-media">
             <img
-              src="images/factory-line.jpg?v=10"
+              src="images/factory-line.jpg?v=11"
               alt="Clean modern agricultural tractor assembly line inside factory with technicians assembling 4WD tractors under skylights"
               width="1600"
               height="900"
@@ -133,7 +133,7 @@
           <dl class="factory-facts">
             <div class="fact-row">
               <dt data-i18n="fact1Title">Weifang, Shandong plant &amp; 6 lines</dt>
-              <dd data-i18n="fact1Desc">60-mu manufacturing base in Weifang, Shandong, China producing 12 tractor series from 8 HP walk-behind units up to 300 HP heavy-duty 4WD.</dd>
+              <dd data-i18n="fact1Desc">40,000 m² (60 mu) manufacturing base in Weifang, Shandong, China producing 12 tractor series from 8 HP walk-behind units up to 300 HP heavy-duty 4WD.</dd>
             </div>
             <div class="fact-row">
               <dt data-i18n="fact2Title">7-point pre-delivery test</dt>
@@ -159,7 +159,7 @@
           <li class="order-step">
             <span class="step-num">2</span>
             <h3 data-i18n="step2Title">30% deposit &amp; production</h3>
-            <p data-i18n="step2Desc">Assembly and seven-point bench inspection completed within 15-25 days.</p>
+            <p data-i18n="step2Desc">Assembly and 7-point factory inspection completed before balance notification.</p>
           </li>
           <li class="order-step">
             <span class="step-num">3</span>
@@ -169,7 +169,7 @@
           <li class="order-step">
             <span class="step-num">4</span>
             <h3 data-i18n="step4Title">Free loading &amp; MSDS shipment</h3>
-            <p data-i18n="step4Desc">Free factory container loading with battery MSDS, CO, and PVOC or SONCAP clearance files.</p>
+            <p data-i18n="step4Desc">After balance payment, free factory container loading with battery MSDS &amp; ocean hazard report.</p>
           </li>
         </ol>
       </div>
@@ -181,7 +181,7 @@
         <div class="loading-stage">
           <figure class="loading-media">
             <img
-              src="images/skd-container.jpg?v=10"
+              src="images/skd-container.jpg?v=11"
               alt="Partially disassembled red tractor chassis bolted inside steel shipping frames loaded into a 40-foot ocean container"
               width="1600"
               height="900"
@@ -214,20 +214,20 @@
 
             <div class="planner-output" id="plannerOutput" aria-live="polite">
               <div class="metric-row">
-                <span class="metric-label" data-i18n="metricUnitsLabel">Units per 40HQ container</span>
-                <strong class="metric-value" id="metricUnits">6-8 units (steel frame SKD)</strong>
+                <span class="metric-label" data-i18n="metricUnitsLabel">40HQ loading reference</span>
+                <strong class="metric-value" id="metricUnits">Steel-frame SKD (1-2x capacity, confirm by spec)</strong>
               </div>
               <div class="metric-row">
-                <span class="metric-label" data-i18n="metricSavingsLabel">Ocean freight saving vs assembled</span>
-                <strong class="metric-value" id="metricSavings">Up to 45% per unit</strong>
+                <span class="metric-label" data-i18n="metricSavingsLabel">Container loading note</span>
+                <strong class="metric-value" id="metricSavings">Steel-frame SKD increases 40HQ load vs CBU</strong>
               </div>
               <div class="metric-row">
-                <span class="metric-label" data-i18n="metricAssemblyLabel">Yard re-assembly time</span>
-                <strong class="metric-value" id="metricAssembly">5-6 hours per unit (video guide included)</strong>
+                <span class="metric-label" data-i18n="metricAssemblyLabel">Factory support</span>
+                <strong class="metric-value" id="metricAssembly">Factory assembly video guide included</strong>
               </div>
               <div class="metric-row">
                 <span class="metric-label" data-i18n="metricPartsLabel">Factory loading &amp; battery compliance</span>
-                <strong class="metric-value" id="metricParts">Free factory container loading + Battery MSDS report + matched implements</strong>
+                <strong class="metric-value" id="metricParts">Free factory loading + Battery MSDS report + matched implements</strong>
               </div>
             </div>
           </div>
@@ -244,7 +244,7 @@
             <dl class="terms-list">
               <div class="term-row">
                 <dt data-i18n="term1Title">Factory address &amp; scale</dt>
-                <dd data-i18n="term1Desc">Weifang, Shandong, China. 60-mu plant with 6 production lines across 12 series (8 to 300 HP).</dd>
+                <dd data-i18n="term1Desc">Weifang, Shandong, China. 40,000 m² (60 mu) plant with 6 production lines across 12 series (8 to 300 HP).</dd>
               </div>
               <div class="term-row">
                 <dt data-i18n="term2Title">Port &amp; free loading</dt>
@@ -274,18 +274,18 @@
               <div class="form-row-two">
                 <div class="field-group">
                   <label for="buyerName" data-i18n="labelName">Your name</label>
-                  <input type="text" id="buyerName" name="buyerName" placeholder="e.g. Samuel Mwangi" required>
+                  <input type="text" id="buyerName" name="buyerName" placeholder="e.g. Samuel Mwangi" data-i18n-placeholder="phName" required>
                 </div>
                 <div class="field-group">
                   <label for="buyerWhatsapp" data-i18n="labelWhatsapp">WhatsApp number</label>
-                  <input type="tel" id="buyerWhatsapp" name="buyerWhatsapp" placeholder="e.g. +254 712 345 678" required>
+                  <input type="tel" id="buyerWhatsapp" name="buyerWhatsapp" placeholder="e.g. +254 712 345 678" data-i18n-placeholder="phWhatsapp" required>
                 </div>
               </div>
 
               <div class="form-row-two">
                 <div class="field-group">
                   <label for="destinationPort" data-i18n="labelPort">Destination port</label>
-                  <input type="text" id="destinationPort" name="destinationPort" placeholder="e.g. Mombasa, Dar es Salaam, Durban, Manila" required>
+                  <input type="text" id="destinationPort" name="destinationPort" placeholder="e.g. Mombasa, Dar es Salaam, Durban, Manila" data-i18n-placeholder="phPort" required>
                 </div>
                 <div class="field-group">
                   <label for="quoteModel" data-i18n="labelSeries">Chassis series</label>
@@ -297,18 +297,18 @@
                 <div class="field-group">
                   <label for="quoteOrderType" data-i18n="labelQty">Order quantity</label>
                   <select id="quoteOrderType" name="quoteOrderType">
-                    <option value="1x 40HQ container (Steel-frame SKD)">1x 40HQ container (Steel-frame SKD)</option>
-                    <option value="1x 40HQ container (Assembled CBU)">1x 40HQ container (Assembled CBU)</option>
-                    <option value="Bulk carrier / Ro-Ro shipment">Bulk carrier / Ro-Ro shipment</option>
-                    <option value="1-2 sample units (LCL / Farm use)">1-2 sample units (LCL / Farm use)</option>
-                    <option value="2+ 40HQ containers (Dealership / OEM order)">2+ 40HQ containers (Dealership / OEM order)</option>
+                    <option value="1x 40HQ container (Steel-frame SKD)" data-i18n="optSkd">1x 40HQ container (Steel-frame SKD)</option>
+                    <option value="1x 40HQ container (Assembled CBU)" data-i18n="optCbu">1x 40HQ container (Assembled CBU)</option>
+                    <option value="Bulk carrier shipment" data-i18n="optBulk">Bulk carrier shipment</option>
+                    <option value="1-2 sample units (LCL / Farm use)" data-i18n="optSample">1-2 sample units (LCL / Farm use)</option>
+                    <option value="2+ 40HQ containers (Dealership / OEM order)" data-i18n="optMulti">2+ 40HQ containers (Dealership / OEM order)</option>
                   </select>
                 </div>
                 <div class="field-group">
                   <label for="quoteCabin" data-i18n="labelCabin">Cabin setup</label>
                   <select id="quoteCabin" name="quoteCabin">
-                    <option value="ROPS sun canopy with ballast">ROPS sun canopy with ballast</option>
-                    <option value="Air-conditioned glass cabin">Air-conditioned glass cabin</option>
+                    <option value="ROPS sun canopy with ballast" data-i18n="optCanopy">ROPS sun canopy with ballast</option>
+                    <option value="Air-conditioned glass cabin" data-i18n="optCabin">Air-conditioned glass cabin</option>
                   </select>
                 </div>
               </div>
@@ -316,18 +316,18 @@
               <fieldset class="implements-fieldset">
                 <legend data-i18n="labelImpl">Matched implements needed</legend>
                 <div class="checkbox-grid">
-                  <label class="checkbox-field"><input type="checkbox" name="impl" value="3/4-Disc Plough" checked><span>3/4-Disc Plough</span></label>
-                  <label class="checkbox-field"><input type="checkbox" name="impl" value="Heavy Disc Harrow"><span>Heavy Disc Harrow</span></label>
-                  <label class="checkbox-field"><input type="checkbox" name="impl" value="Rotary Tiller"><span>Rotary Tiller</span></label>
-                  <label class="checkbox-field"><input type="checkbox" name="impl" value="3-5 Ton Tipping Trailer"><span>3-5 Ton Tipping Trailer</span></label>
-                  <label class="checkbox-field"><input type="checkbox" name="impl" value="Front-End Loader"><span>Front-End Loader</span></label>
-                  <label class="checkbox-field"><input type="checkbox" name="impl" value="Paddy Field Tires"><span>Paddy Field Tires</span></label>
+                  <label class="checkbox-field"><input type="checkbox" name="impl" value="3/4-Disc Plough" checked><span data-i18n="implPlough">3/4-Disc Plough</span></label>
+                  <label class="checkbox-field"><input type="checkbox" name="impl" value="Heavy Disc Harrow"><span data-i18n="implHarrow">Heavy Disc Harrow</span></label>
+                  <label class="checkbox-field"><input type="checkbox" name="impl" value="Rotary Tiller"><span data-i18n="implTiller">Rotary Tiller</span></label>
+                  <label class="checkbox-field"><input type="checkbox" name="impl" value="3-5 Ton Tipping Trailer"><span data-i18n="implTrailer">3-5 Ton Tipping Trailer</span></label>
+                  <label class="checkbox-field"><input type="checkbox" name="impl" value="Front-End Loader"><span data-i18n="implLoader">Front-End Loader</span></label>
+                  <label class="checkbox-field"><input type="checkbox" name="impl" value="Paddy Field Tires"><span data-i18n="implPaddy">Paddy Field Tires</span></label>
                 </div>
               </fieldset>
 
               <div class="field-group">
                 <label for="quoteNotes" data-i18n="labelNotes">Extra notes (optional)</label>
-                <textarea id="quoteNotes" name="quoteNotes" rows="3" placeholder="Tell us your soil conditions, preferred engine brand, OEM branding, or target delivery month."></textarea>
+                <textarea id="quoteNotes" name="quoteNotes" rows="3" placeholder="Tell us your soil conditions, preferred engine brand, OEM branding, or target delivery month." data-i18n-placeholder="phNotes"></textarea>
               </div>
 
               <p class="form-error" id="formError" role="alert" hidden></p>
@@ -407,7 +407,7 @@
     <span data-i18n="waFloatText">WhatsApp</span>
   </a>
 
-  <script src="site-config.js?v=10"></script>
-  <script src="app.js?v=10"></script>
+  <script src="site-config.js?v=11"></script>
+  <script src="app.js?v=11"></script>
 </body>
 </html>

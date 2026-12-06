@@ -216,15 +216,15 @@ p, ul, ol, dl, dd, dt {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 45%;
+  object-position: 62% 45%;
 }
 
 .hero-scrim {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(19, 32, 24, 0.58) 0%, rgba(19, 32, 24, 0.28) 46%, rgba(19, 32, 24, 0) 76%),
-    linear-gradient(180deg, rgba(19, 32, 24, 0.56) 0%, rgba(19, 32, 24, 0.14) 38%, rgba(19, 32, 24, 0.8) 100%);
+    linear-gradient(90deg, rgba(19, 32, 24, 0.84) 0%, rgba(19, 32, 24, 0.54) 44%, rgba(19, 32, 24, 0.08) 76%),
+    linear-gradient(180deg, rgba(19, 32, 24, 0.62) 0%, rgba(19, 32, 24, 0.14) 40%, rgba(19, 32, 24, 0.82) 100%);
   pointer-events: none;
 }
 
@@ -242,6 +242,13 @@ p, ul, ol, dl, dd, dt {
   font-weight: 700;
   max-width: 14ch;
   color: var(--ink-on-dark);
+}
+
+:lang(zh) .hero-content h1 {
+  font-size: clamp(2.25rem, 5.2vw, 4.5rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  max-width: 15ch;
 }
 
 .hero-copy {
@@ -275,6 +282,11 @@ p, ul, ol, dl, dd, dt {
 }
 
 /* Sections */
+section[id],
+.order-steps {
+  scroll-margin-top: 88px;
+}
+
 .section {
   padding-block: clamp(64px, 9vw, 108px);
 }
@@ -1040,6 +1052,8 @@ p, ul, ol, dl, dd, dt {
   font-family: var(--font-body);
   font-size: var(--text-sm);
   font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
 }
 
@@ -1224,13 +1238,18 @@ p, ul, ol, dl, dd, dt {
   }
 
   .hero {
-    min-height: 85svh;
+    min-height: 82svh;
+  }
+
+  .hero-media {
+    object-position: 68% 45%;
   }
 
   .wa-float {
-    right: 16px;
-    bottom: 16px;
-    padding: 10px 14px;
+    right: 12px;
+    bottom: 12px;
+    padding: 9px 13px;
+    font-size: 0.8125rem;
   }
 }
 
