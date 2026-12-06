@@ -9,6 +9,7 @@ window.SITE_CONFIG = {
   whatsappDisplay: "+86 138 0000 0000",
   email: "sales@jumbotractors.example",
   portOfLoading: "Qingdao, China",
+  factoryLocation: "Weifang, Shandong, China",
 
   // 2. 全系列 12 个真实底盘型号（8-300 马力完整产品目录）
   models: [
@@ -65,7 +66,7 @@ window.SITE_CONFIG = {
       setupCabin: "Open low-profile frame (air brake & 8+8 opt)",
       optionalUpgrades: "Double-stage clutch, air brake, 8F+8R shuttle, extra hydraulic port, sun awning, steel-frame SKD",
       image: "images/real-orchard.jpg",
-      imageAlt: "Crimson red low-profile 40-60 HP 4WD orchard tractor driving between orchard rows"
+      imageAlt: "Crimson red low-profile 40-60 HP 4WD orchard tractor parked on sunlit concrete factory apron"
     },
     {
       id: "ningbo",
@@ -92,7 +93,7 @@ window.SITE_CONFIG = {
       setupCabin: "Deluxe cab + air brake + paddy tires (optional)",
       optionalUpgrades: "4WD to 2WD, air brake, 8F+8R shuttle, extra hydraulic port, classic flathead or Deere hood, paddy/medium tires, steel-frame SKD",
       image: "images/real-ningbo.jpg",
-      imageAlt: "Forest green 50-70 HP 4WD utility tractor with paddy tires beside green rice fields"
+      imageAlt: "Forest green 50-70 HP 4WD utility tractor parked on sunlit concrete factory yard"
     },
     {
       id: "deere-3b",
@@ -119,7 +120,7 @@ window.SITE_CONFIG = {
       setupCabin: "Deluxe cab + air brake (optional)",
       optionalUpgrades: "4WD to 2WD, deluxe cab, air brake, extra hydraulic port, paddy/medium-tread tires, steel-frame SKD",
       image: "images/real-3b.jpg",
-      imageAlt: "Classic green 50-80 HP 4WD agricultural tractor working rolling dry farmland"
+      imageAlt: "Classic green 50-80 HP 4WD agricultural tractor parked on sunlit concrete factory yard"
     },
     {
       id: "tb",
@@ -173,7 +174,7 @@ window.SITE_CONFIG = {
       setupCabin: "A/C cabin + heater + fan + reverse camera (standard)",
       optionalUpgrades: "4WD to 2WD, TD3S chassis upgrade, optional ROPS canopy, air brake, extra hydraulic output, craft-wheel packing",
       image: "images/real-td.jpg",
-      imageAlt: "Bright green 80-120 HP 4WD high-clearance tractor with A/C cabin working open farmland"
+      imageAlt: "Bright green 80-120 HP 4WD high-clearance tractor with A/C cabin parked on sunlit concrete factory yard"
     },
 
     // --- Heavy-Duty 160-300 HP (3 series) ---
@@ -229,7 +230,7 @@ window.SITE_CONFIG = {
       setupCabin: "A/C + heater + fan + reverse camera (standard)",
       optionalUpgrades: "32F+32R gear upgrade, air brake, extra hydraulic port, 16.9-28 / 20.8-38 tires, craft-wheel packing",
       image: "images/real-ts.jpg",
-      imageAlt: "Deep crimson 220-260 HP 4WD tractor with wide radial tires working broad farmland"
+      imageAlt: "Deep crimson 220-260 HP 4WD heavy tractor with wide radial tires parked on sunlit concrete factory yard"
     },
     {
       id: "tk",
@@ -256,7 +257,7 @@ window.SITE_CONFIG = {
       setupCabin: "A/C + heater + fan + reverse camera (standard)",
       optionalUpgrades: "Weichai or Shangchai China III power, forced oil-cooled wet differential lock and wet brakes",
       image: "images/real-tk.jpg",
-      imageAlt: "Royal blue 260-300 HP flagship 4WD tractor parked on sunlit port factory yard"
+      imageAlt: "Royal blue 260-300 HP flagship 4WD tractor parked on sunlit concrete factory yard"
     },
 
     // --- Compact 8-35 HP (3 series) ---
@@ -285,7 +286,7 @@ window.SITE_CONFIG = {
       setupCabin: "Enclosed cab + 4WD + air brake (optional)",
       optionalUpgrades: "4WD upgrade, enclosed cab, air brake, PTO shaft, wider wheelbase, upgraded hood & 9.5-24 tires, steel-frame SKD",
       image: "images/real-single.jpg",
-      imageAlt: "Classic green 12-35 HP single-cylinder horizontal diesel farm tractor in rural yard"
+      imageAlt: "Classic green 12-35 HP single-cylinder horizontal diesel farm tractor parked on sunlit concrete factory yard"
     },
     {
       id: "mini",
@@ -312,7 +313,7 @@ window.SITE_CONFIG = {
       setupCabin: "Open station + optional hydraulic output & tiller",
       optionalUpgrades: "Air brake, extra hydraulic output, single/double-box hitch connector, 1.2m rotary tiller (24 blades), steel-frame SKD",
       image: "images/real-mini.jpg",
-      imageAlt: "Compact red 12-22 HP narrow-track mini tractor in sunlit greenhouse soil lane"
+      imageAlt: "Compact red 12-22 HP narrow-track mini tractor parked on sunlit concrete factory yard"
     },
     {
       id: "walking",
@@ -339,7 +340,7 @@ window.SITE_CONFIG = {
       setupCabin: "Walk-behind tiller configuration (wooden box opt)",
       optionalUpgrades: "Wooden box packing, cold-region external charging generator, hand crank start, front headlights",
       image: "images/real-walking.jpg",
-      imageAlt: "Blue 8-22 HP walk-behind walking tractor with rotary tiller on sunlit soil"
+      imageAlt: "Blue 8-22 HP walk-behind walking tractor with rotary tiller parked on sunlit concrete factory yard"
     }
   ],
 

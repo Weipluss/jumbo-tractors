@@ -26,8 +26,8 @@
       partsHeading: "Factory warranty and parts support",
       partsIntro: "Every machine passes a seven-point factory test before crating and ships with full parts backing so your workshop keeps running through planting season.",
       factoryHeading: "Six assembly lines built for export",
-      fact1Title: "60-mu plant & 6 assembly lines",
-      fact1Desc: "Direct production across 8 major series from 8 HP walk-behind units up to 300 HP heavy-duty 4WD tractors.",
+      fact1Title: "Weifang, Shandong plant & 6 lines",
+      fact1Desc: "60-mu manufacturing base in Weifang, Shandong, China producing 12 tractor series from 8 HP walk-behind units up to 300 HP heavy-duty 4WD.",
       fact2Title: "7-point pre-delivery test",
       fact2Desc: "Every tractor completes appearance, power, handling, electrical, hydraulic, performance, and reliability checks before crating.",
       fact3Title: "Battery MSDS & ocean hazard report",
@@ -55,8 +55,8 @@
       metricPartsLabel: "Factory loading & battery compliance",
       quoteHeading: "Get a factory FOB Qingdao quote",
       termsLead: "Direct production across six assembly lines with full export documentation and live WhatsApp workshop walkthroughs before balance payment.",
-      term1Title: "Factory scale",
-      term1Desc: "60-mu Weifang plant with 6 production lines across 12 series (8 to 300 HP)",
+      term1Title: "Factory address & scale",
+      term1Desc: "Weifang, Shandong, China. 60-mu plant with 6 production lines across 12 series (8 to 300 HP).",
       term2Title: "Port & free loading",
       term3Title: "Shipping compliance",
       term3Desc: "Battery MSDS report and ocean transport hazard appraisal ready for smooth customs clearance",
@@ -81,7 +81,8 @@
       closeBtn: "Close",
       modalQuoteBtn: "Request quote for this series",
       modalWaLink: "Chat on WhatsApp",
-      footerNote: "8-300 HP factory tractors across 12 chassis series, matched implements, and SKD export from Qingdao, China.",
+      footerNote: "Factory in Weifang, Shandong, China. 8-300 HP tractors across 12 chassis series, matched implements, and SKD export FOB Qingdao.",
+      footerLocation: "Factory: Weifang, Shandong, China",
       waFloatText: "WhatsApp"
     },
     zh: {
@@ -107,8 +108,8 @@
       partsHeading: "出厂质检与售后配件保障",
       partsIntro: "每台车出厂均过七道检测，随柜配齐易损件及英文图册，质保期后终身成本价供应配件。",
       factoryHeading: "6 条现代产线 专为海外出口打造",
-      fact1Title: "60 亩厂区与 6 条总装线",
-      fact1Desc: "覆盖 8 马力手扶到 300 马力重型四驱拖拉机，全系列规模化排产。",
+      fact1Title: "山东潍坊 60 亩厂区与 6 条总装线",
+      fact1Desc: "工厂位于中国山东潍坊，6 条总装线覆盖 8 马力手扶到 300 马力重型四驱拖拉机，全系列规模化排产。",
       fact2Title: "出厂七项严格检测",
       fact2Desc: "包含外观、动力、操控、电气、液压、性能与可靠性测试，合格才装柜。",
       fact3Title: "电池 MSDS 与海运鉴定齐全",
@@ -136,8 +137,8 @@
       metricPartsLabel: "免费装柜与合规文件",
       quoteHeading: "获取青岛港 FOB 出厂报价",
       termsLead: "6 条产线直发，配齐出口报关清关单证，支持付尾款前 WhatsApp 实时视频验厂。",
-      term1Title: "工厂规模",
-      term1Desc: "山东潍坊 60 亩现代化厂区，6 条产线覆盖 8 至 300 马力 12 大系列",
+      term1Title: "工厂地址与规模",
+      term1Desc: "中国山东潍坊，60 亩现代化厂区，6 条产线覆盖 8 至 300 马力 12 大系列",
       term2Title: "装运港与免费装柜",
       term3Title: "海运合规文件",
       term3Desc: "配齐蓄电池海运危险性鉴定书与 MSDS 报告，清关无忧",
@@ -162,7 +163,8 @@
       closeBtn: "关闭",
       modalQuoteBtn: "按此型号发起询价",
       modalWaLink: "直接 WhatsApp 沟通",
-      footerNote: "8-300 马力全系列拖拉机、配套农机具与 SKD 铁架集装箱出口（中国青岛港）。",
+      footerNote: "工厂地址：中国山东潍坊。8-300 马力 12 大系列拖拉机、配套农机具与 SKD 集装箱出口（青岛港出运）。",
+      footerLocation: "工厂地址：中国山东潍坊",
       waFloatText: "WhatsApp"
     },
     fr: {
@@ -188,8 +190,8 @@
       partsHeading: "Garantie usine et support pieces",
       partsIntro: "Chaque machine passe sept tests en usine avant mise en conteneur, avec un an de garantie pieces et fourniture a prix coutant a vie.",
       factoryHeading: "Six lignes d'assemblage dediees a l'export",
-      fact1Title: "Usine 60 mu & 6 lignes",
-      fact1Desc: "Production directe de 8 ch motoculteur jusqu'aux tracteurs 4x4 lourds de 300 ch.",
+      fact1Title: "Usine a Weifang, Shandong (6 lignes)",
+      fact1Desc: "Base de production de 60 mu a Weifang, Shandong, Chine, couvrant 12 series de 8 ch jusqu'aux tracteurs 4x4 lourds de 300 ch.",
       fact2Title: "Controle en 7 points",
       fact2Desc: "Verification moteur, hydraulique, electricite, transmission et fiabilite avant chargement.",
       fact3Title: "MSDS batterie & conformite mer",
@@ -217,8 +219,8 @@
       metricPartsLabel: "Chargement usine & MSDS",
       quoteHeading: "Obtenir un devis usine FOB Qingdao",
       termsLead: "Production directe sur six lignes avec documents export complets et inspection video WhatsApp avant solde.",
-      term1Title: "Capacite usine",
-      term1Desc: "Site de Weifang avec 6 lignes sur 12 series (8 a 300 ch)",
+      term1Title: "Adresse et capacite usine",
+      term1Desc: "Weifang, Shandong, Chine. Usine de 60 mu avec 6 lignes sur 12 series (8 a 300 ch).",
       term2Title: "Port & chargement offert",
       term3Title: "Conformite maritime",
       term3Desc: "Rapport MSDS batterie et certificat maritime prets pour la douane",
@@ -243,7 +245,8 @@
       closeBtn: "Fermer",
       modalQuoteBtn: "Demander un devis",
       modalWaLink: "Discuter sur WhatsApp",
-      footerNote: "Tracteurs 8-300 ch, outils agricoles et exportation SKD depuis Qingdao, Chine.",
+      footerNote: "Usine a Weifang, Shandong, Chine. Tracteurs 8-300 ch, outils agricoles et exportation SKD FOB Qingdao.",
+      footerLocation: "Usine : Weifang, Shandong, Chine",
       waFloatText: "WhatsApp"
     },
     es: {
@@ -269,8 +272,8 @@
       partsHeading: "Garantia de fabrica y repuestos",
       partsIntro: "Cada tractor supera siete controles antes de embalar, con 1 ano de repuestos gratis por falla de fabrica y costo de planta de por vida.",
       factoryHeading: "Seis lineas de ensamblaje para exportacion",
-      fact1Title: "Planta de 60 mu y 6 lineas",
-      fact1Desc: "Produccion directa desde motocultores de 8 HP hasta tractores 4x4 de 300 HP.",
+      fact1Title: "Planta en Weifang, Shandong (6 lineas)",
+      fact1Desc: "Base industrial de 60 mu en Weifang, Shandong, China, fabricando 12 series desde motocultores de 8 HP hasta tractores 4x4 de 300 HP.",
       fact2Title: "Prueba de 7 puntos",
       fact2Desc: "Revision de motor, transmision, sistema hidraulico, electrico y fiabilidad antes de cargar.",
       fact3Title: "Certificado MSDS de bateria",
@@ -298,8 +301,8 @@
       metricPartsLabel: "Carga gratis y certificado MSDS",
       quoteHeading: "Solicitar cotizacion FOB Qingdao",
       termsLead: "Produccion directa en seis lineas con documentacion de exportacion completa y video en vivo desde planta antes del pago final.",
-      term1Title: "Capacidad de planta",
-      term1Desc: "Planta en Weifang con 6 lineas y 12 series de 8 a 300 HP",
+      term1Title: "Direccion y capacidad de planta",
+      term1Desc: "Weifang, Shandong, China. Planta de 60 mu con 6 lineas y 12 series de 8 a 300 HP.",
       term2Title: "Puerto y carga gratis",
       term3Title: "Cumplimiento maritimo",
       term3Desc: "Reporte MSDS de bateria y evaluacion maritima listos para aduana",
@@ -324,7 +327,8 @@
       closeBtn: "Cerrar",
       modalQuoteBtn: "Cotizar esta serie",
       modalWaLink: "Escribir por WhatsApp",
-      footerNote: "Tractores de 8-300 HP, implementos y exportacion SKD desde Qingdao, China.",
+      footerNote: "Planta en Weifang, Shandong, China. Tractores de 8-300 HP, implementos y exportacion SKD FOB Qingdao.",
+      footerLocation: "Planta: Weifang, Shandong, China",
       waFloatText: "WhatsApp"
     }
   };
@@ -451,7 +455,7 @@
 
       article.innerHTML =
         '<div class="model-photo-wrap">' +
-          '<img src="' + m.image + '?v=9" alt="' + m.imageAlt + '" width="1200" height="800" loading="lazy">' +
+          '<img src="' + m.image + '?v=10" alt="' + m.imageAlt + '" width="1200" height="800" loading="lazy">' +
         "</div>" +
         '<div class="model-body">' +
           '<div class="model-header">' +
@@ -488,7 +492,7 @@
     state.modalModelId = m.id;
     els.specModalTitle.textContent = m.name;
     els.specModalSub.textContent = m.hpLabel + " | " + m.benefitLine;
-    els.specModalImg.src = m.image + "?v=9";
+    els.specModalImg.src = m.image + "?v=10";
     els.specModalImg.alt = m.imageAlt;
     els.specModalWaLink.href =
       "https://wa.me/" +

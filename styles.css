@@ -1142,6 +1142,12 @@ p, ul, ol, dl, dd, dt {
   max-width: 40ch;
 }
 
+.footer-location {
+  color: var(--ink-on-dark);
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
 .footer-links,
 .footer-contact {
   display: flex;
