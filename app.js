@@ -5,13 +5,16 @@
   const I18N = {
     en: {
       pageTitle: "Factory Direct 8-300 HP Tractor Export | Weifang, Shandong, China",
+      utilityLocation: "Factory: Weifang, Shandong, China | Shipping FOB Qingdao",
       navMenu: "Menu",
       navModels: "Models",
       navImplements: "Implements",
-      navFactory: "Factory & loading",
+      navFactory: "Factory & process",
+      navLoading: "SKD loading",
       navQuote: "Get FOB quote",
-      heroTitle: "Direct factory tractors for hard ground",
+      heroTitle: "Direct factory tractors from Weifang",
       heroCopy: "8 to 300 HP tractors built in Weifang, Shandong, China, inspected seven ways before shipping FOB Qingdao.",
+      heroExplore: "Explore models",
       heroCta: "Request FOB quote",
       modelsHeading: "Twelve factory tractor series from 8 to 300 HP",
       catCore: "Core 40-120 HP",
@@ -133,17 +136,21 @@
       modalWaLink: "Chat on WhatsApp",
       footerNote: "Factory in Weifang, Shandong, China. 8-300 HP tractors across 12 chassis series, matched implements, and SKD export FOB Qingdao.",
       footerLocation: "Factory: Weifang, Shandong, China",
+      footerRights: "Weifang, Shandong, China | Export Catalog FOB Qingdao",
       waFloatText: "WhatsApp"
     },
     zh: {
       pageTitle: "8-300 马力源头工厂拖拉机出口 | 中国山东潍坊",
+      utilityLocation: "工厂地址：中国山东潍坊 | 青岛港 FOB 发运",
       navMenu: "菜单",
       navModels: "全系列车型",
       navImplements: "农具与质保",
-      navFactory: "工厂与装柜",
+      navFactory: "工厂与流程",
+      navLoading: "SKD 装柜",
       navQuote: "获取 FOB 报价",
       heroTitle: "山东潍坊工厂 直发重载拖拉机",
       heroCopy: "工厂位于中国山东潍坊，覆盖 8 至 300 马力 12 大底盘，出厂七道严检，青岛港 FOB 直发。",
+      heroExplore: "浏览全部车型",
       heroCta: "获取 FOB 报价",
       modelsHeading: "8 至 300 马力全系列 12 大工厂底盘",
       catCore: "主力 40-120 马力",
@@ -265,17 +272,21 @@
       modalWaLink: "直接 WhatsApp 沟通",
       footerNote: "工厂地址：中国山东潍坊。8-300 马力 12 大系列拖拉机、配套农机具与 SKD 集装箱出口（青岛港出运）。",
       footerLocation: "工厂地址：中国山东潍坊",
+      footerRights: "中国山东潍坊制造 | 青岛港 FOB 出口目录",
       waFloatText: "WhatsApp"
     },
     fr: {
       pageTitle: "Exportation Tracteurs 8-300 ch | Usine a Weifang, Shandong, Chine",
+      utilityLocation: "Usine : Weifang, Shandong, Chine | Expedition FOB Qingdao",
       navMenu: "Menu",
       navModels: "Modeles",
       navImplements: "Equipements",
-      navFactory: "Usine & chargement",
+      navFactory: "Usine & process",
+      navLoading: "Chargement SKD",
       navQuote: "Devis FOB",
       heroTitle: "Tracteurs d'usine pour terrains difficiles",
       heroCopy: "Tracteurs 8 a 300 ch fabriques a Weifang, Shandong, Chine, controles sur sept points avant expedition FOB Qingdao.",
+      heroExplore: "Voir les modeles",
       heroCta: "Demander un devis FOB",
       modelsHeading: "Douze series de tracteurs de 8 a 300 ch",
       catCore: "Gamme 40-120 ch",
@@ -397,17 +408,21 @@
       modalWaLink: "Discuter sur WhatsApp",
       footerNote: "Usine a Weifang, Shandong, Chine. Tracteurs 8-300 ch, outils agricoles et exportation SKD FOB Qingdao.",
       footerLocation: "Usine : Weifang, Shandong, Chine",
+      footerRights: "Weifang, Shandong, Chine | Catalogue Export FOB Qingdao",
       waFloatText: "WhatsApp"
     },
     es: {
       pageTitle: "Exportacion Tractores 8-300 HP | Fabrica en Weifang, Shandong, China",
+      utilityLocation: "Planta: Weifang, Shandong, China | Embarque FOB Qingdao",
       navMenu: "Menu",
       navModels: "Modelos",
       navImplements: "Implementos",
-      navFactory: "Fabrica y carga",
+      navFactory: "Fabrica y proceso",
+      navLoading: "Carga SKD",
       navQuote: "Cotizar FOB",
       heroTitle: "Tractores de fabrica para suelo duro",
       heroCopy: "Tractores de 8 a 300 HP fabricados en Weifang, Shandong, China, con siete pruebas antes de embarcar FOB Qingdao.",
+      heroExplore: "Ver modelos",
       heroCta: "Solicitar cotizacion FOB",
       modelsHeading: "Doce series de tractores de 8 a 300 HP",
       catCore: "Linea 40-120 HP",
@@ -529,6 +544,7 @@
       modalWaLink: "Escribir por WhatsApp",
       footerNote: "Planta en Weifang, Shandong, China. Tractores de 8-300 HP, implementos y exportacion SKD FOB Qingdao.",
       footerLocation: "Planta: Weifang, Shandong, China",
+      footerRights: "Weifang, Shandong, China | Catalogo Exportacion FOB Qingdao",
       waFloatText: "WhatsApp"
     }
   };
@@ -673,21 +689,17 @@
       article.className = "model-item";
       const setupText = isCabin ? m.setupCabin : m.setupCanopy;
       const loadLabel = m.shippingMode === "bulk" ? t("specShipping") : t("specLoad40hq");
-      const loadingAttr = idx < 2 ? "eager" : "lazy";
+      const loadingAttr = idx < 3 ? "eager" : "lazy";
 
       article.innerHTML =
         '<div class="model-photo-wrap">' +
-          '<img src="' + m.image + '?v=11" alt="' + m.imageAlt + '" width="1200" height="800" loading="' + loadingAttr + '">' +
+          '<img src="' + m.image + '?v=12" alt="' + m.imageAlt + '" width="1200" height="800" loading="' + loadingAttr + '">' +
         "</div>" +
         '<div class="model-body">' +
-          '<div class="model-header">' +
-            "<h3>" + m.name + "</h3>" +
-            '<span class="model-hp">' + m.hpLabel + "</span>" +
-          "</div>" +
+          '<span class="model-hp">' + m.hpLabel + "</span>" +
+          '<h3 class="model-title">' + m.name + "</h3>" +
           '<p class="model-benefit">' + m.benefitLine + "</p>" +
           '<dl class="spec-list">' +
-            '<div class="spec-row"><dt>' + t("specWeight") + "</dt><dd>" + m.weightDims + "</dd></div>" +
-            '<div class="spec-row"><dt>' + t("specEngine") + "</dt><dd>" + m.engine + "</dd></div>" +
             '<div class="spec-row"><dt>' + t("specGearbox") + "</dt><dd>" + m.gearbox + "</dd></div>" +
             '<div class="spec-row"><dt>' + loadLabel + "</dt><dd>" + m.skdLabel + "</dd></div>" +
             '<div class="spec-row"><dt>' + t("specCabin") + "</dt><dd>" + setupText + "</dd></div>" +
@@ -715,7 +727,7 @@
     state.modalModelId = m.id;
     els.specModalTitle.textContent = m.name;
     els.specModalSub.textContent = m.hpLabel + " | " + m.benefitLine;
-    els.specModalImg.src = m.image + "?v=11";
+    els.specModalImg.src = m.image + "?v=12";
     els.specModalImg.alt = m.imageAlt;
     els.specModalWaLink.href =
       "https://wa.me/" +
