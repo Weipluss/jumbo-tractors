@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=12">
+  <link rel="stylesheet" href="styles.css?v=13">
 </head>
 <body>
   <div class="top-utility-bar">
@@ -32,7 +32,7 @@
 
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a href="#top" class="brand-wordmark" aria-label="Jumbo Tractors home">
+      <a href="index.html" class="brand-wordmark" aria-label="Jumbo Tractors home">
         <svg class="brand-emblem" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
           <rect width="32" height="32" rx="6" fill="#0E6B3B"/>
           <path d="M7 22a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm13 1a3 3 0 1 1 6 0 3 3 0 0 1-6 0zM9 17V10h7l2 5h6v5h-2a4 4 0 0 0-7 0h-1a5 5 0 0 0-5-3z" fill="#FFFFFF"/>
@@ -43,11 +43,11 @@
         Menu
       </button>
       <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
-        <a href="#models" data-i18n="navModels">Models</a>
-        <a href="#implements" data-i18n="navImplements">Implements</a>
-        <a href="#factory" data-i18n="navFactory">Factory &amp; process</a>
-        <a href="#loading" data-i18n="navLoading">SKD loading</a>
-        <a href="#quote" class="nav-cta" data-i18n="navQuote">Get FOB quote</a>
+        <a href="index.html" class="is-active" data-i18n="navHome">Home</a>
+        <a href="tractors.html" data-i18n="navModels">Tractors</a>
+        <a href="implements.html" data-i18n="navImplements">Implements &amp; parts</a>
+        <a href="factory.html" data-i18n="navFactory">Factory &amp; loading</a>
+        <a href="quote.html" class="nav-cta" data-i18n="navQuote">Get FOB quote</a>
       </nav>
     </div>
   </header>
@@ -55,7 +55,7 @@
   <main>
     <section class="hero" id="top">
       <img
-        src="images/hero-tractor.jpg?v=12"
+        src="images/hero-tractor.jpg?v=13"
         alt="Crimson and silver 220-260 HP 4WD heavy tractor parked on sunlit concrete courtyard outside modern factory workshop"
         class="hero-media"
         width="1600"
@@ -67,321 +67,120 @@
         <h1 data-i18n="heroTitle">Direct factory tractors from Weifang</h1>
         <p class="hero-copy" data-i18n="heroCopy">8 to 300 HP tractors built in Weifang, Shandong, China, inspected seven ways before shipping FOB Qingdao.</p>
         <div class="hero-actions">
-          <a href="#models" class="btn-primary" data-i18n="heroExplore">Explore models</a>
-          <a href="#quote" class="btn-outline-light" data-i18n="heroCta">Request FOB quote</a>
+          <a href="tractors.html" class="btn-primary" data-i18n="heroExplore">Explore models</a>
+          <a href="quote.html" class="btn-outline-light" data-i18n="heroCta">Request FOB quote</a>
         </div>
       </div>
     </section>
 
-    <section class="section section-white" id="models">
+    <section class="stats-strip" aria-label="Factory capacity">
+      <div class="container stats-grid">
+        <div class="stat-cell">
+          <strong class="stat-value" data-i18n="statAreaVal">40,000 m²</strong>
+          <span class="stat-label" data-i18n="statAreaLabel">Weifang, Shandong plant (60 mu)</span>
+        </div>
+        <div class="stat-cell">
+          <strong class="stat-value" data-i18n="statLinesVal">6 Lines</strong>
+          <span class="stat-label" data-i18n="statLinesLabel">Factory direct tractor assembly</span>
+        </div>
+        <div class="stat-cell">
+          <strong class="stat-value" data-i18n="statRangeVal">8-300 HP</strong>
+          <span class="stat-label" data-i18n="statRangeLabel">12 wheel &amp; walking chassis series</span>
+        </div>
+        <div class="stat-cell">
+          <strong class="stat-value" data-i18n="statQcVal">7-Point QC</strong>
+          <span class="stat-label" data-i18n="statQcLabel">Pre-shipment bench &amp; field inspection</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white">
       <div class="container">
-        <div class="section-head">
-          <h2 data-i18n="modelsHeading">Twelve factory tractor series from 8 to 300 HP</h2>
-          <div class="controls-bar">
-            <div class="segmented-group" role="tablist" aria-label="Horsepower category filter" id="categoryFilter">
-              <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-category="core" data-i18n="catCore">Core 40-120 HP</button>
-              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-category="heavy" data-i18n="catHeavy">Heavy 160-300 HP</button>
-              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-category="compact" data-i18n="catCompact">Compact 8-35 HP</button>
-              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-category="all" data-i18n="catAll">All 12 series</button>
-            </div>
-            <div class="segmented-group" role="tablist" aria-label="Cabin setup toggle" id="setupToggle">
-              <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-setup="canopy" data-i18n="setupCanopy">Sun canopy</button>
-              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-setup="cabin" data-i18n="setupCabin">A/C cabin</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="models-grid" id="modelsGrid"></div>
-      </div>
-    </section>
-
-    <section class="section section-tint" id="implements">
-      <div class="container">
-        <h2 data-i18n="implementsHeading">Matched implements, inspection, and lifetime parts</h2>
-
-        <figure class="section-banner">
-          <img
-            src="images/implements-field.jpg?v=12"
-            alt="Farm tractor implements including 4-disc plough, heavy disc harrow, rotary tiller, and hydraulic tipping trailer lined up on sunlit factory yard"
-            width="1600"
-            height="900"
-            loading="lazy"
-          >
-        </figure>
-
-        <div class="implements-layout">
-          <div class="implements-column">
-            <div class="segmented-group" role="tablist" aria-label="Implement kit selector" id="kitToggle">
-              <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-kit="africa" data-i18n="kitAfrica">Africa dryland kit</button>
-              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-kit="sea" data-i18n="kitSea">Southeast Asia &amp; estate kit</button>
-            </div>
-            <ul class="implements-list" id="implementsList"></ul>
-          </div>
-
-          <aside class="parts-panel" aria-label="Factory warranty and parts support">
-            <h3 data-i18n="partsHeading">Factory warranty and parts support</h3>
-            <p class="parts-intro" data-i18n="partsIntro">Every machine passes a seven-point factory test before crating and ships with full parts backing so your workshop keeps running through planting season.</p>
-            <ul class="parts-list" id="partsList"></ul>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-white" id="factory">
-      <div class="container">
-        <h2 data-i18n="factoryHeading">Six assembly lines built for export</h2>
-        <div class="factory-band">
-          <figure class="factory-media">
-            <img
-              src="images/factory-line.jpg?v=12"
-              alt="Clean modern agricultural tractor assembly line inside factory with technicians assembling 4WD tractors under skylights"
-              width="1600"
-              height="900"
-              loading="lazy"
-            >
-          </figure>
-          <dl class="factory-facts">
-            <div class="fact-row">
-              <dt data-i18n="fact1Title">Weifang, Shandong plant &amp; 6 lines</dt>
-              <dd data-i18n="fact1Desc">40,000 m² (60 mu) manufacturing base in Weifang, Shandong, China producing 12 tractor series from 8 HP walk-behind units up to 300 HP heavy-duty 4WD.</dd>
-            </div>
-            <div class="fact-row">
-              <dt data-i18n="fact2Title">7-point pre-delivery test</dt>
-              <dd data-i18n="fact2Desc">Every tractor completes appearance, power, handling, electrical, hydraulic, performance, and reliability checks before crating.</dd>
-            </div>
-            <div class="fact-row">
-              <dt data-i18n="fact3Title">Battery MSDS &amp; ocean hazard report</dt>
-              <dd data-i18n="fact3Desc">Export battery appraisal certificates are prepared ahead of vessel cutoff so customs clearance runs without delays.</dd>
-            </div>
-            <div class="fact-row">
-              <dt data-i18n="fact4Title">OEM branding &amp; dealer protection</dt>
-              <dd data-i18n="fact4Desc">Custom hood styles and OEM badges available for volume buyers, backed by strict non-bypass protection for dealers.</dd>
-            </div>
-          </dl>
-        </div>
-
-        <ol class="order-steps" aria-label="Export ordering process">
-          <li class="order-step">
-            <span class="step-num">1</span>
-            <h3 data-i18n="step1Title">Confirm chassis &amp; FOB quote</h3>
-            <p data-i18n="step1Desc">Lock tractor configuration, matched implements, and SKD or CBU container plan.</p>
-          </li>
-          <li class="order-step">
-            <span class="step-num">2</span>
-            <h3 data-i18n="step2Title">30% deposit &amp; production</h3>
-            <p data-i18n="step2Desc">Assembly and 7-point factory inspection completed before balance notification.</p>
-          </li>
-          <li class="order-step">
-            <span class="step-num">3</span>
-            <h3 data-i18n="step3Title">Live video factory acceptance</h3>
-            <p data-i18n="step3Desc">Verify engine plates, hydraulic lift, and cold start on live WhatsApp video before balance.</p>
-          </li>
-          <li class="order-step">
-            <span class="step-num">4</span>
-            <h3 data-i18n="step4Title">Free loading &amp; MSDS shipment</h3>
-            <p data-i18n="step4Desc">After balance payment, free factory container loading with battery MSDS &amp; ocean hazard report.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section section-tint" id="loading">
-      <div class="container">
-        <h2 data-i18n="loadingHeading">Cut ocean freight with steel-frame SKD loading</h2>
-        <div class="loading-stage">
-          <figure class="loading-media">
-            <img
-              src="images/skd-container.jpg?v=12"
-              alt="Partially disassembled red tractor chassis bolted inside steel shipping frames loaded into a 40-foot ocean container"
-              width="1600"
-              height="900"
-              loading="lazy"
-            >
-          </figure>
-
-          <div class="planner-grid">
-            <div class="planner-controls">
-              <div class="field-group">
-                <label for="plannerModel" data-i18n="plannerModelLabel">Chassis series</label>
-                <select id="plannerModel"></select>
-              </div>
-
-              <div class="field-group">
-                <span class="field-label" data-i18n="packingLabel">Packing method</span>
-                <div class="segmented-group" role="tablist" aria-label="Packing method" id="packingToggle">
-                  <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-packing="skd" data-i18n="packSkd">Steel-frame SKD</button>
-                  <button type="button" class="seg-btn" role="tab" aria-selected="false" data-packing="cbu" data-i18n="packCbu">Assembled CBU</button>
-                </div>
-              </div>
-
-              <label class="checkbox-field" for="plannerImplements">
-                <input type="checkbox" id="plannerImplements" checked>
-                <span data-i18n="plannerImplLabel">Include matched implements in the same shipment</span>
-              </label>
-
-              <button type="button" class="btn-primary" id="applyPlanBtn" data-i18n="applyPlanBtn">Use this plan in quote</button>
-            </div>
-
-            <div class="planner-output" id="plannerOutput" aria-live="polite">
-              <div class="metric-row">
-                <span class="metric-label" data-i18n="metricUnitsLabel">40HQ loading reference</span>
-                <strong class="metric-value" id="metricUnits">Steel-frame SKD (1-2x capacity, confirm by spec)</strong>
-              </div>
-              <div class="metric-row">
-                <span class="metric-label" data-i18n="metricSavingsLabel">Container loading note</span>
-                <strong class="metric-value" id="metricSavings">Steel-frame SKD increases 40HQ load vs CBU</strong>
-              </div>
-              <div class="metric-row">
-                <span class="metric-label" data-i18n="metricAssemblyLabel">Factory support</span>
-                <strong class="metric-value" id="metricAssembly">Factory assembly video guide included</strong>
-              </div>
-              <div class="metric-row">
-                <span class="metric-label" data-i18n="metricPartsLabel">Factory loading &amp; battery compliance</span>
-                <strong class="metric-value" id="metricParts">Free factory loading + Battery MSDS report + matched implements</strong>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-white" id="quote">
-      <div class="container">
-        <h2 data-i18n="quoteHeading">Get a factory FOB Qingdao quote</h2>
-        <div class="quote-layout">
-          <div class="terms-column">
-            <p class="terms-lead" data-i18n="termsLead">Direct production across six assembly lines with full export documentation and live WhatsApp workshop walkthroughs before balance payment.</p>
-            <dl class="terms-list">
-              <div class="term-row">
-                <dt data-i18n="term1Title">Factory address &amp; scale</dt>
-                <dd data-i18n="term1Desc">Weifang, Shandong, China. 40,000 m² (60 mu) plant with 6 production lines across 12 series (8 to 300 HP).</dd>
-              </div>
-              <div class="term-row">
-                <dt data-i18n="term2Title">Port &amp; free loading</dt>
-                <dd id="termPort">Qingdao, China with free factory container loading (strapped CBU, steel-frame SKD, or temporary craft wheels)</dd>
-              </div>
-              <div class="term-row">
-                <dt data-i18n="term3Title">Shipping compliance</dt>
-                <dd data-i18n="term3Desc">Battery MSDS report and ocean transport hazard appraisal ready for smooth customs clearance</dd>
-              </div>
-              <div class="term-row">
-                <dt data-i18n="term4Title">Warranty &amp; parts</dt>
-                <dd data-i18n="term4Desc">1-year free replacement parts for non-human-error damage (buyer pays freight), plus lifetime parts at factory cost</dd>
-              </div>
-              <div class="term-row">
-                <dt data-i18n="term5Title">OEM &amp; dealer protection</dt>
-                <dd data-i18n="term5Desc">Custom OEM branding and hood options available, with strict non-bypass protection for dealers</dd>
-              </div>
-              <div class="term-row">
-                <dt data-i18n="term6Title">Pre-shipment acceptance</dt>
-                <dd data-i18n="term6Desc">Video or photo factory acceptance inspection before balance payment and loading</dd>
-              </div>
-            </dl>
-          </div>
-
-          <div class="form-column">
-            <form id="quoteForm" class="quote-form" novalidate>
-              <div class="form-row-two">
-                <div class="field-group">
-                  <label for="buyerName" data-i18n="labelName">Your name</label>
-                  <input type="text" id="buyerName" name="buyerName" placeholder="e.g. Samuel Mwangi" data-i18n-placeholder="phName" required>
-                </div>
-                <div class="field-group">
-                  <label for="buyerWhatsapp" data-i18n="labelWhatsapp">WhatsApp number</label>
-                  <input type="tel" id="buyerWhatsapp" name="buyerWhatsapp" placeholder="e.g. +254 712 345 678" data-i18n-placeholder="phWhatsapp" required>
-                </div>
-              </div>
-
-              <div class="form-row-two">
-                <div class="field-group">
-                  <label for="destinationPort" data-i18n="labelPort">Destination port</label>
-                  <input type="text" id="destinationPort" name="destinationPort" placeholder="e.g. Mombasa, Dar es Salaam, Durban, Manila" data-i18n-placeholder="phPort" required>
-                </div>
-                <div class="field-group">
-                  <label for="quoteModel" data-i18n="labelSeries">Chassis series</label>
-                  <select id="quoteModel" name="quoteModel"></select>
-                </div>
-              </div>
-
-              <div class="form-row-two">
-                <div class="field-group">
-                  <label for="quoteOrderType" data-i18n="labelQty">Order quantity</label>
-                  <select id="quoteOrderType" name="quoteOrderType">
-                    <option value="1x 40HQ container (Steel-frame SKD)" data-i18n="optSkd">1x 40HQ container (Steel-frame SKD)</option>
-                    <option value="1x 40HQ container (Assembled CBU)" data-i18n="optCbu">1x 40HQ container (Assembled CBU)</option>
-                    <option value="Bulk carrier shipment" data-i18n="optBulk">Bulk carrier shipment</option>
-                    <option value="1-2 sample units (LCL / Farm use)" data-i18n="optSample">1-2 sample units (LCL / Farm use)</option>
-                    <option value="2+ 40HQ containers (Dealership / OEM order)" data-i18n="optMulti">2+ 40HQ containers (Dealership / OEM order)</option>
-                  </select>
-                </div>
-                <div class="field-group">
-                  <label for="quoteCabin" data-i18n="labelCabin">Cabin setup</label>
-                  <select id="quoteCabin" name="quoteCabin">
-                    <option value="ROPS sun canopy with ballast" data-i18n="optCanopy">ROPS sun canopy with ballast</option>
-                    <option value="Air-conditioned glass cabin" data-i18n="optCabin">Air-conditioned glass cabin</option>
-                  </select>
-                </div>
-              </div>
-
-              <fieldset class="implements-fieldset">
-                <legend data-i18n="labelImpl">Matched implements needed</legend>
-                <div class="checkbox-grid">
-                  <label class="checkbox-field"><input type="checkbox" name="impl" value="3/4-Disc Plough" checked><span data-i18n="implPlough">3/4-Disc Plough</span></label>
-                  <label class="checkbox-field"><input type="checkbox" name="impl" value="Heavy Disc Harrow"><span data-i18n="implHarrow">Heavy Disc Harrow</span></label>
-                  <label class="checkbox-field"><input type="checkbox" name="impl" value="Rotary Tiller"><span data-i18n="implTiller">Rotary Tiller</span></label>
-                  <label class="checkbox-field"><input type="checkbox" name="impl" value="3-5 Ton Tipping Trailer"><span data-i18n="implTrailer">3-5 Ton Tipping Trailer</span></label>
-                  <label class="checkbox-field"><input type="checkbox" name="impl" value="Front-End Loader"><span data-i18n="implLoader">Front-End Loader</span></label>
-                  <label class="checkbox-field"><input type="checkbox" name="impl" value="Paddy Field Tires"><span data-i18n="implPaddy">Paddy Field Tires</span></label>
-                </div>
-              </fieldset>
-
-              <div class="field-group">
-                <label for="quoteNotes" data-i18n="labelNotes">Extra notes (optional)</label>
-                <textarea id="quoteNotes" name="quoteNotes" rows="3" placeholder="Tell us your soil conditions, preferred engine brand, OEM branding, or target delivery month." data-i18n-placeholder="phNotes"></textarea>
-              </div>
-
-              <p class="form-error" id="formError" role="alert" hidden></p>
-
-              <button type="submit" class="btn-primary btn-submit" data-i18n="submitBtn">Prepare WhatsApp inquiry</button>
-            </form>
-
-            <div class="inquiry-preview" id="inquiryPreview" hidden>
-              <div class="preview-header">
-                <h3 data-i18n="previewHeading">Ready to send on WhatsApp</h3>
-                <button type="button" class="copy-btn" id="copyMsgBtn" data-i18n="copyBtn">Copy message</button>
-              </div>
-              <pre class="preview-text" id="previewText"></pre>
-              <a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary preview-wa-link" id="whatsappLaunchLink" data-i18n="openWaBtn">
-                Open in WhatsApp
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="spec-modal" id="specModal" role="dialog" aria-modal="true" aria-labelledby="specModalTitle" hidden>
-      <div class="spec-modal-backdrop" id="specModalBackdrop"></div>
-      <div class="spec-modal-dialog">
-        <div class="spec-modal-header">
+        <div class="section-head-row">
           <div>
-            <h3 id="specModalTitle">Chassis specifications</h3>
-            <p class="spec-modal-sub" id="specModalSub"></p>
+            <h2 data-i18n="featuredHeading">Core tractor lineup across every field size</h2>
+            <p class="section-sub" data-i18n="featuredSub">Select a featured series below to view full dimensions and 40HQ loading specs, or browse all 12 catalog tractors.</p>
           </div>
-          <button type="button" class="spec-modal-close" id="specModalClose" aria-label="Close specifications" data-i18n="closeBtn">Close</button>
+          <a href="tractors.html" class="btn-secondary-outline" data-i18n="viewAllModels">View all 12 series</a>
         </div>
-        <div class="spec-modal-body">
-          <div class="spec-modal-photo-wrap">
-            <img id="specModalImg" alt="" width="1200" height="800">
-          </div>
-          <dl class="spec-modal-list" id="specModalList"></dl>
-        </div>
-        <div class="spec-modal-footer">
-          <button type="button" class="btn-primary" id="specModalQuoteBtn" data-i18n="modalQuoteBtn">Request quote for this series</button>
-          <a href="#" target="_blank" rel="noopener noreferrer" class="model-select-link" id="specModalWaLink" data-i18n="modalWaLink">Chat on WhatsApp</a>
+
+        <div class="models-grid" id="featuredGrid"></div>
+
+        <div class="category-links">
+          <a href="tractors.html?category=core" class="cat-jump-link" data-i18n="catCore">Core 40-120 HP</a>
+          <a href="tractors.html?category=heavy" class="cat-jump-link" data-i18n="catHeavy">Heavy 160-300 HP</a>
+          <a href="tractors.html?category=compact" class="cat-jump-link" data-i18n="catCompact">Compact 8-35 HP</a>
+          <a href="tractors.html?category=all" class="cat-jump-link" data-i18n="catAll">All 12 series</a>
         </div>
       </div>
-    </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="container story-stack">
+        <div class="story-row">
+          <figure class="story-media">
+            <img
+              src="images/factory-line.jpg?v=13"
+              alt="Clean modern agricultural tractor assembly line inside Weifang factory workshop"
+              width="1600"
+              height="900"
+              loading="lazy"
+            >
+          </figure>
+          <div class="story-copy">
+            <h2 data-i18n="story1Title">Built &amp; tested on six lines in Weifang</h2>
+            <p data-i18n="story1Desc">Every tractor goes through appearance, power, handling, electrical, hydraulic, performance, and reliability tests with live photo or video acceptance before shipment.</p>
+            <a href="factory.html" class="story-link" data-i18n="story1Cta">Tour factory &amp; order process</a>
+          </div>
+        </div>
+
+        <div class="story-row story-row-reverse">
+          <figure class="story-media">
+            <img
+              src="images/skd-container.jpg?v=13"
+              alt="Steel-frame SKD tractor chassis loaded efficiently inside a 40HQ ocean shipping container"
+              width="1600"
+              height="900"
+              loading="lazy"
+            >
+          </figure>
+          <div class="story-copy">
+            <h2 data-i18n="story2Title">Free steel-frame SKD &amp; craft-wheel loading</h2>
+            <p data-i18n="story2Desc">Maximize 40HQ container capacity by 1 to 2x with bolted steel shipping frames or temporary craft wheels, plus complete battery MSDS and maritime compliance files.</p>
+            <a href="factory.html#loading" class="story-link" data-i18n="story2Cta">Open 40HQ loading planner</a>
+          </div>
+        </div>
+
+        <div class="story-row">
+          <figure class="story-media">
+            <img
+              src="images/implements-field.jpg?v=13"
+              alt="Matched tractor implements lined up on concrete factory courtyard"
+              width="1600"
+              height="900"
+              loading="lazy"
+            >
+          </figure>
+          <div class="story-copy">
+            <h2 data-i18n="story3Title">Matched dryland &amp; paddy implements + lifetime parts</h2>
+            <p data-i18n="story3Desc">Pair ploughs, heavy harrows, rotary tillers, tipping trailers, and loaders in the same container, backed by 1-year warranty and lifetime factory-cost spare parts.</p>
+            <a href="implements.html" class="story-link" data-i18n="story3Cta">Explore implement kits &amp; warranty</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-band-inner">
+        <div>
+          <h2 data-i18n="ctaBandTitle">Ready for an FOB Qingdao quotation?</h2>
+          <p data-i18n="ctaBandDesc">Choose your tractor series, cabin setup, container packing method, and implements to generate an instant WhatsApp inquiry.</p>
+        </div>
+        <div class="cta-band-actions">
+          <a href="quote.html" class="btn-white" data-i18n="heroCta">Request FOB quote</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -397,14 +196,14 @@
         <p class="footer-note" data-i18n="footerNote">Factory in Weifang, Shandong, China. 8-300 HP tractors across 12 chassis series, matched implements, and SKD export FOB Qingdao.</p>
       </div>
       <div class="footer-links">
-        <a href="#models" data-i18n="navModels">Models</a>
-        <a href="#implements" data-i18n="navImplements">Implements</a>
-        <a href="#factory" data-i18n="navFactory">Factory &amp; process</a>
-        <a href="#loading" data-i18n="navLoading">SKD loading</a>
-        <a href="#quote" data-i18n="navQuote">Get FOB quote</a>
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="tractors.html" data-i18n="navModels">Tractors</a>
+        <a href="implements.html" data-i18n="navImplements">Implements &amp; parts</a>
+        <a href="factory.html" data-i18n="navFactory">Factory &amp; loading</a>
+        <a href="quote.html" data-i18n="navQuote">Get FOB quote</a>
       </div>
       <div class="footer-contact">
-        <span class="footer-location" id="footerLocation" data-i18n="footerLocation">Factory: Weifang, Shandong, China</span>
+        <span class="footer-location" data-i18n="footerLocation">Factory: Weifang, Shandong, China</span>
         <a href="https://wa.me/8613800000000" id="footerWhatsapp" target="_blank" rel="noopener noreferrer">WhatsApp: +86 138 0000 0000</a>
         <a href="mailto:sales@jumbotractors.example" id="footerEmail">sales@jumbotractors.example</a>
       </div>
@@ -421,7 +220,7 @@
     <span data-i18n="waFloatText">WhatsApp</span>
   </a>
 
-  <script src="site-config.js?v=12"></script>
-  <script src="app.js?v=12"></script>
+  <script src="site-config.js?v=13"></script>
+  <script src="app.js?v=13"></script>
 </body>
 </html>

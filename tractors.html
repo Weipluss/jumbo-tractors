@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tractors 8-300 HP | Jumbo Tractors</title>
+  <meta name="description" content="Browse all 12 tractor chassis series from 8 to 300 HP built in Weifang, Shandong, China.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230E6B3B'/%3E%3Cpath d='M7 22a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm13 1a3 3 0 1 1 6 0 3 3 0 0 1-6 0zM9 17V10h7l2 5h6v5h-2a4 4 0 0 0-7 0h-1a5 5 0 0 0-5-3z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=13">
+</head>
+<body>
+  <div class="top-utility-bar">
+    <div class="container utility-inner">
+      <span class="utility-location" data-i18n="utilityLocation">Factory: Weifang, Shandong, China | Shipping FOB Qingdao</span>
+      <select id="langSelect" class="lang-select" aria-label="Language">
+        <option value="en">EN</option>
+        <option value="zh">中文</option>
+        <option value="fr">FR</option>
+        <option value="es">ES</option>
+      </select>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-wordmark" aria-label="Jumbo Tractors home">
+        <svg class="brand-emblem" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="6" fill="#0E6B3B"/>
+          <path d="M7 22a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm13 1a3 3 0 1 1 6 0 3 3 0 0 1-6 0zM9 17V10h7l2 5h6v5h-2a4 4 0 0 0-7 0h-1a5 5 0 0 0-5-3z" fill="#FFFFFF"/>
+        </svg>
+        <span id="brandWordmark">Jumbo Tractors</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu" data-i18n="navMenu">
+        Menu
+      </button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="tractors.html" class="is-active" data-i18n="navModels">Tractors</a>
+        <a href="implements.html" data-i18n="navImplements">Implements &amp; parts</a>
+        <a href="factory.html" data-i18n="navFactory">Factory &amp; loading</a>
+        <a href="quote.html" class="nav-cta" data-i18n="navQuote">Get FOB quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="crumbHome">Home</a>
+          <span>/</span>
+          <span data-i18n="crumbTractors">Tractors</span>
+        </nav>
+        <h1 data-i18n="modelsHeading">Twelve factory tractor series from 8 to 300 HP</h1>
+        <p class="page-banner-sub" data-i18n="tractorsBannerSub">12 catalog chassis from 8 HP walk-behind units to 300 HP heavy-duty 4WD tractors built in Weifang, Shandong, China.</p>
+      </div>
+    </section>
+
+    <section class="section section-white" id="models">
+      <div class="container">
+        <div class="controls-bar">
+          <div class="segmented-group" role="tablist" aria-label="Horsepower category filter" id="categoryFilter">
+            <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-category="core" data-i18n="catCore">Core 40-120 HP</button>
+            <button type="button" class="seg-btn" role="tab" aria-selected="false" data-category="heavy" data-i18n="catHeavy">Heavy 160-300 HP</button>
+            <button type="button" class="seg-btn" role="tab" aria-selected="false" data-category="compact" data-i18n="catCompact">Compact 8-35 HP</button>
+            <button type="button" class="seg-btn" role="tab" aria-selected="false" data-category="all" data-i18n="catAll">All 12 series</button>
+          </div>
+          <div class="segmented-group" role="tablist" aria-label="Cabin setup toggle" id="setupToggle">
+            <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-setup="canopy" data-i18n="setupCanopy">Sun canopy</button>
+            <button type="button" class="seg-btn" role="tab" aria-selected="false" data-setup="cabin" data-i18n="setupCabin">A/C cabin</button>
+          </div>
+        </div>
+
+        <div class="models-grid" id="modelsGrid"></div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-band-inner">
+        <div>
+          <h2 data-i18n="ctaBandTitle">Ready for an FOB Qingdao quotation?</h2>
+          <p data-i18n="ctaBandDesc">Choose your tractor series, cabin setup, container packing method, and implements to generate an instant WhatsApp inquiry.</p>
+        </div>
+        <div class="cta-band-actions">
+          <a href="quote.html" class="btn-white" data-i18n="heroCta">Request FOB quote</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-wordmark-row">
+          <svg class="brand-emblem" width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="6" fill="#0E6B3B"/>
+            <path d="M7 22a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm13 1a3 3 0 1 1 6 0 3 3 0 0 1-6 0zM9 17V10h7l2 5h6v5h-2a4 4 0 0 0-7 0h-1a5 5 0 0 0-5-3z" fill="#FFFFFF"/>
+          </svg>
+          <span class="footer-wordmark" id="footerWordmark">Jumbo Tractors</span>
+        </div>
+        <p class="footer-note" data-i18n="footerNote">Factory in Weifang, Shandong, China. 8-300 HP tractors across 12 chassis series, matched implements, and SKD export FOB Qingdao.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="tractors.html" data-i18n="navModels">Tractors</a>
+        <a href="implements.html" data-i18n="navImplements">Implements &amp; parts</a>
+        <a href="factory.html" data-i18n="navFactory">Factory &amp; loading</a>
+        <a href="quote.html" data-i18n="navQuote">Get FOB quote</a>
+      </div>
+      <div class="footer-contact">
+        <span class="footer-location" data-i18n="footerLocation">Factory: Weifang, Shandong, China</span>
+        <a href="https://wa.me/8613800000000" id="footerWhatsapp" target="_blank" rel="noopener noreferrer">WhatsApp: +86 138 0000 0000</a>
+        <a href="mailto:sales@jumbotractors.example" id="footerEmail">sales@jumbotractors.example</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span data-i18n="footerRights">Weifang, Shandong, China | Export Catalog FOB Qingdao</span>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/8613800000000" id="waFloat" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.03 2a9.93 9.93 0 0 0-8.48 15.13L2 22l5.02-1.48A9.93 9.93 0 1 0 12.03 2Zm5.8 14.07c-.24.69-1.42 1.31-1.97 1.39-.51.07-1.15.1-1.85-.12-.42-.14-.97-.32-1.67-.62-2.94-1.27-4.86-4.24-5.01-4.44-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.29.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.04.9 2.19.08.15.13.32.03.52-.1.2-.15.32-.29.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.15.2-.3.4-.25.66-.15.27.1 1.7.8 1.99.95.3.15.49.22.56.34.08.13.08.73-.17 1.42Z"/>
+    </svg>
+    <span data-i18n="waFloatText">WhatsApp</span>
+  </a>
+
+  <script src="site-config.js?v=13"></script>
+  <script src="app.js?v=13"></script>
+</body>
+</html>

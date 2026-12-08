@@ -7,15 +7,47 @@
       pageTitle: "Factory Direct 8-300 HP Tractor Export | Weifang, Shandong, China",
       utilityLocation: "Factory: Weifang, Shandong, China | Shipping FOB Qingdao",
       navMenu: "Menu",
-      navModels: "Models",
-      navImplements: "Implements",
-      navFactory: "Factory & process",
-      navLoading: "SKD loading",
+      navHome: "Home",
+      navModels: "Tractors",
+      navImplements: "Implements & parts",
+      navFactory: "Factory & loading",
       navQuote: "Get FOB quote",
       heroTitle: "Direct factory tractors from Weifang",
       heroCopy: "8 to 300 HP tractors built in Weifang, Shandong, China, inspected seven ways before shipping FOB Qingdao.",
       heroExplore: "Explore models",
       heroCta: "Request FOB quote",
+      statAreaVal: "40,000 m²",
+      statAreaLabel: "Weifang, Shandong plant (60 mu)",
+      statLinesVal: "6 Lines",
+      statLinesLabel: "Factory direct tractor assembly",
+      statRangeVal: "8-300 HP",
+      statRangeLabel: "12 wheel & walking chassis series",
+      statQcVal: "7-Point QC",
+      statQcLabel: "Pre-shipment bench & field inspection",
+      featuredHeading: "Core tractor lineup across every field size",
+      featuredSub: "Select a featured series below to view full dimensions and 40HQ loading specs, or browse all 12 catalog tractors.",
+      viewAllModels: "View all 12 series",
+      viewDetails: "View details",
+      story1Title: "Built & tested on six lines in Weifang",
+      story1Desc: "Every tractor goes through appearance, power, handling, electrical, hydraulic, performance, and reliability tests with live photo or video acceptance before shipment.",
+      story1Cta: "Tour factory & order process",
+      story2Title: "Free steel-frame SKD & craft-wheel loading",
+      story2Desc: "Maximize 40HQ container capacity by 1 to 2x with bolted steel shipping frames or temporary craft wheels, plus complete battery MSDS and maritime compliance files.",
+      story2Cta: "Open 40HQ loading planner",
+      story3Title: "Matched dryland & paddy implements + lifetime parts",
+      story3Desc: "Pair ploughs, heavy harrows, rotary tillers, tipping trailers, and loaders in the same container, backed by 1-year warranty and lifetime factory-cost spare parts.",
+      story3Cta: "Explore implement kits & warranty",
+      ctaBandTitle: "Ready for an FOB Qingdao quotation?",
+      ctaBandDesc: "Choose your tractor series, cabin setup, container packing method, and implements to generate an instant WhatsApp inquiry.",
+      crumbHome: "Home",
+      crumbTractors: "Tractors",
+      crumbImplements: "Implements & parts",
+      crumbFactory: "Factory & loading",
+      crumbQuote: "Get FOB quote",
+      tractorsBannerSub: "12 catalog chassis from 8 HP walk-behind units to 300 HP heavy-duty 4WD tractors built in Weifang, Shandong, China.",
+      implementsBannerSub: "Dryland and rice paddy implements matched to your tractor horsepower, backed by 7-point inspection and lifetime factory-cost parts.",
+      factoryBannerSub: "40,000 m² (60 mu) plant in Weifang, Shandong with fixed container loading docks, overhead cranes, and SKD/craft-wheel export engineering.",
+      quoteBannerSub: "Confirm chassis, container loading, and matched implements for direct factory FOB Qingdao pricing via WhatsApp or email.",
       modelsHeading: "Twelve factory tractor series from 8 to 300 HP",
       catCore: "Core 40-120 HP",
       catHeavy: "Heavy 160-300 HP",
@@ -29,8 +61,23 @@
       specLoad40hq: "40HQ loading",
       specShipping: "Shipping",
       specCabin: "Cabin setup",
-      fullSpecs: "Full specs",
+      fullSpecs: "View details",
       selectQuote: "Select for quote",
+      detailSpecsHeading: "Complete factory specifications",
+      detailCopyLink: "Copy share link",
+      detailLinkCopied: "Link copied",
+      detailRelatedHeading: "Related series in this horsepower class",
+      detailSupport1Title: "7-point factory inspection",
+      detailSupport1Desc: "Live photo or WhatsApp video acceptance before balance payment.",
+      detailSupport1Cta: "See inspection steps",
+      detailSupport2Title: "40HQ SKD loading planner",
+      detailSupport2Desc: "Calculate container quantity and battery MSDS readiness.",
+      detailSupport2Cta: "Plan container load",
+      detailSupport3Title: "Matched farm implements",
+      detailSupport3Desc: "Ship disc ploughs, harrows, tillers, and trailers together.",
+      detailSupport3Cta: "View implement kits",
+      detailConfigCanopy: "Open / Canopy setup",
+      detailConfigCabin: "A/C cabin / Option",
       modalWeight: "Weight & dimensions",
       modalWheelbase: "Wheelbase & tread",
       modalClearance: "Ground clearance",
@@ -143,15 +190,47 @@
       pageTitle: "8-300 马力源头工厂拖拉机出口 | 中国山东潍坊",
       utilityLocation: "工厂地址：中国山东潍坊 | 青岛港 FOB 发运",
       navMenu: "菜单",
-      navModels: "全系列车型",
+      navHome: "首页",
+      navModels: "产品中心",
       navImplements: "农具与质保",
-      navFactory: "工厂与流程",
-      navLoading: "SKD 装柜",
+      navFactory: "工厂与装柜",
       navQuote: "获取 FOB 报价",
       heroTitle: "山东潍坊工厂 直发重载拖拉机",
       heroCopy: "工厂位于中国山东潍坊，覆盖 8 至 300 马力 12 大底盘，出厂七道严检，青岛港 FOB 直发。",
-      heroExplore: "浏览全部车型",
+      heroExplore: "进入产品中心",
       heroCta: "获取 FOB 报价",
+      statAreaVal: "40,000 m²",
+      statAreaLabel: "山东潍坊 60 亩现代化厂区",
+      statLinesVal: "6 条产线",
+      statLinesLabel: "拖拉机源头工厂规模化排产",
+      statRangeVal: "8-300 马力",
+      statRangeLabel: "覆盖轮式及手扶共 12 大系列",
+      statQcVal: "七项严检",
+      statQcLabel: "出厂全面试机合格后装柜发货",
+      featuredHeading: "主力出口机型与全系列概览",
+      featuredSub: "点击任意款进入独立车型详情页查看目录全参数与 40HQ 装柜方案，也可查看全部 12 大底盘。",
+      viewAllModels: "查看全部 12 个系列",
+      viewDetails: "查看详情",
+      story1Title: "山东潍坊 6 条产线直产与七道严检",
+      story1Desc: "每台车出厂均完成外观、动力、操控、电气、液压、性能与可靠性测试，付尾款前提供实拍或视频验收。",
+      story1Cta: "查看工厂产线与订购流程",
+      story2Title: "免费铁架 SKD 与工艺轮减高装柜",
+      story2Desc: "铁架 SKD 包装可把 40 尺高柜装载量提升 1 至 2 倍，大马力款可配临时工艺轮进柜，配齐蓄电池 MSDS 与海运鉴定报告。",
+      story2Cta: "测算 40HQ 装柜台数",
+      story3Title: "旱田水田全套农具与终身成本价配件",
+      story3Desc: "圆盘犁、重耙、旋耕机、自卸拖斗与装载铲同柜发运，提供 1 年非人为质保换件及终身成本价备件支持。",
+      story3Cta: "查看配套农具与质保条款",
+      ctaBandTitle: "准备核定青岛港 FOB 出厂价格？",
+      ctaBandDesc: "勾选意向底盘型号、驾驶室配置、装柜方式与配套农具，一键生成标准英文 WhatsApp 询盘。",
+      crumbHome: "首页",
+      crumbTractors: "产品中心",
+      crumbImplements: "农具与质保",
+      crumbFactory: "工厂与装柜",
+      crumbQuote: "获取 FOB 报价",
+      tractorsBannerSub: "山东潍坊工厂直发 8 马力手扶至 300 马力重型四驱共 12 大系列，点击任意机型可打开独立详情与完整配置表。",
+      implementsBannerSub: "针对非洲旱田与东南亚水田/果园匹配的农机具套装，出厂七项严格检测，过保后终身成本价供应零配件。",
+      factoryBannerSub: "工厂位于中国山东潍坊，占地 60 亩配备固定装车台与航吊，提供整机拉紧带、铁架 SKD 及工艺轮免费装柜。",
+      quoteBannerSub: "确认意向车型、40HQ 装柜方式与配套农机具，生成英文询盘直达 WhatsApp 或邮箱报价。",
       modelsHeading: "8 至 300 马力全系列 12 大工厂底盘",
       catCore: "主力 40-120 马力",
       catHeavy: "重型 160-300 马力",
@@ -165,8 +244,23 @@
       specLoad40hq: "40尺高柜装柜",
       specShipping: "发运方式",
       specCabin: "驾驶室/遮阳棚",
-      fullSpecs: "完整参数",
+      fullSpecs: "查看详情",
       selectQuote: "选此机型询价",
+      detailSpecsHeading: "原厂目录完整技术参数",
+      detailCopyLink: "复制单车链接",
+      detailLinkCopied: "已复制链接",
+      detailRelatedHeading: "同马力段其他推荐底盘",
+      detailSupport1Title: "出厂七项严检与验货",
+      detailSupport1Desc: "付尾款前提供实拍照片或 WhatsApp 视频核对全车状态。",
+      detailSupport1Cta: "了解产线与验收流程",
+      detailSupport2Title: "40HQ 装柜与合规文件",
+      detailSupport2Desc: "免费铁架 SKD 或工艺轮装柜，配齐蓄电池 MSDS 报告。",
+      detailSupport2Cta: "打开装柜测算器",
+      detailSupport3Title: "同柜配套农机具",
+      detailSupport3Desc: "支持圆盘犁、重耙、旋耕机及 3-5 吨拖斗与配件随柜发运。",
+      detailSupport3Cta: "查看农具与质保",
+      detailConfigCanopy: "敞开/遮阳棚标准配置",
+      detailConfigCabin: "驾驶室/选配方案",
       modalWeight: "整车车重与外廓尺寸",
       modalWheelbase: "轴距与轮距",
       modalClearance: "最小离地间隙",
@@ -279,15 +373,47 @@
       pageTitle: "Exportation Tracteurs 8-300 ch | Usine a Weifang, Shandong, Chine",
       utilityLocation: "Usine : Weifang, Shandong, Chine | Expedition FOB Qingdao",
       navMenu: "Menu",
-      navModels: "Modeles",
-      navImplements: "Equipements",
-      navFactory: "Usine & process",
-      navLoading: "Chargement SKD",
+      navHome: "Accueil",
+      navModels: "Tracteurs",
+      navImplements: "Outils & pieces",
+      navFactory: "Usine & chargement",
       navQuote: "Devis FOB",
       heroTitle: "Tracteurs d'usine pour terrains difficiles",
       heroCopy: "Tracteurs 8 a 300 ch fabriques a Weifang, Shandong, Chine, controles sur sept points avant expedition FOB Qingdao.",
       heroExplore: "Voir les modeles",
       heroCta: "Demander un devis FOB",
+      statAreaVal: "40 000 m²",
+      statAreaLabel: "Site industriel de Weifang (60 mu)",
+      statLinesVal: "6 Lignes",
+      statLinesLabel: "Assemblage direct en usine",
+      statRangeVal: "8-300 ch",
+      statRangeLabel: "12 series de chassis 4x4 et compacts",
+      statQcVal: "7 Points QC",
+      statQcLabel: "Controle complet avant mise en conteneur",
+      featuredHeading: "Gamme principale pour chaque exploitation",
+      featuredSub: "Ouvrez chaque serie pour consulter la fiche complete et les plans de chargement 40HQ.",
+      viewAllModels: "Voir les 12 series",
+      viewDetails: "Voir la fiche",
+      story1Title: "Fabriques et controles sur 6 lignes a Weifang",
+      story1Desc: "Chaque tracteur valide sept controles qualite avec inspection photo ou video WhatsApp avant solde.",
+      story1Cta: "Decouvrir l'usine et les etapes",
+      story2Title: "Chargement SKD offert et conformite MSDS",
+      story2Desc: "Optimisez le chargement en conteneur 40HQ avec cadres acier SKD ou roues d'atelier et certificats batterie MSDS.",
+      story2Cta: "Calculer le chargement 40HQ",
+      story3Title: "Outils adaptes et pieces a prix coutant a vie",
+      story3Desc: "Charrues, herses, rotovators, remorques et chargeurs dans le meme conteneur, avec garantie 1 an et pieces a vie.",
+      story3Cta: "Voir les equipements & garantie",
+      ctaBandTitle: "Besoin d'un devis usine FOB Qingdao ?",
+      ctaBandDesc: "Selectionnez votre modele, cabine, emballage et outils pour generer un message WhatsApp detaille.",
+      crumbHome: "Accueil",
+      crumbTractors: "Tracteurs",
+      crumbImplements: "Outils & pieces",
+      crumbFactory: "Usine & chargement",
+      crumbQuote: "Devis FOB",
+      tractorsBannerSub: "12 chassis de 8 ch a 300 ch produits a Weifang, Shandong, Chine.",
+      implementsBannerSub: "Outils agricoles adaptes aux terres seches et rizieres avec pieces de rechange a prix coutant a vie.",
+      factoryBannerSub: "Site de 40 000 m² a Weifang equipe de quais de chargement et ponts roulants pour exportation SKD et CBU.",
+      quoteBannerSub: "Configurez votre chassis, chargement conteneur et outils pour recevoir un prix FOB Qingdao.",
       modelsHeading: "Douze series de tracteurs de 8 a 300 ch",
       catCore: "Gamme 40-120 ch",
       catHeavy: "Lourds 160-300 ch",
@@ -301,8 +427,23 @@
       specLoad40hq: "Chargement 40HQ",
       specShipping: "Expedition",
       specCabin: "Cabine",
-      fullSpecs: "Fiche technique",
+      fullSpecs: "Voir la fiche",
       selectQuote: "Choisir pour devis",
+      detailSpecsHeading: "Caracteristiques techniques completes",
+      detailCopyLink: "Copier le lien",
+      detailLinkCopied: "Lien copie",
+      detailRelatedHeading: "Autres series dans cette puissance",
+      detailSupport1Title: "Controle en 7 points",
+      detailSupport1Desc: "Inspection photo ou video WhatsApp avant paiement du solde.",
+      detailSupport1Cta: "Voir l'usine",
+      detailSupport2Title: "Chargement conteneur 40HQ",
+      detailSupport2Desc: "Cadre acier SKD offert et rapport MSDS batterie inclus.",
+      detailSupport2Cta: "Planifier le chargement",
+      detailSupport3Title: "Equipements agricoles",
+      detailSupport3Desc: "Charrues, pulverisateurs et remorques dans le meme envoi.",
+      detailSupport3Cta: "Voir les kits",
+      detailConfigCanopy: "Configuration auvent ROPS",
+      detailConfigCabin: "Option cabine / equipement",
       modalWeight: "Poids & dimensions",
       modalWheelbase: "Empattement & voie",
       modalClearance: "Garde au sol",
@@ -415,15 +556,47 @@
       pageTitle: "Exportacion Tractores 8-300 HP | Fabrica en Weifang, Shandong, China",
       utilityLocation: "Planta: Weifang, Shandong, China | Embarque FOB Qingdao",
       navMenu: "Menu",
-      navModels: "Modelos",
-      navImplements: "Implementos",
-      navFactory: "Fabrica y proceso",
-      navLoading: "Carga SKD",
+      navHome: "Inicio",
+      navModels: "Tractores",
+      navImplements: "Implementos y repuestos",
+      navFactory: "Fabrica y carga",
       navQuote: "Cotizar FOB",
       heroTitle: "Tractores de fabrica para suelo duro",
       heroCopy: "Tractores de 8 a 300 HP fabricados en Weifang, Shandong, China, con siete pruebas antes de embarcar FOB Qingdao.",
       heroExplore: "Ver modelos",
       heroCta: "Solicitar cotizacion FOB",
+      statAreaVal: "40.000 m²",
+      statAreaLabel: "Planta en Weifang, Shandong (60 mu)",
+      statLinesVal: "6 Lineas",
+      statLinesLabel: "Ensamblaje directo de fabrica",
+      statRangeVal: "8-300 HP",
+      statRangeLabel: "12 series de chasis y motocultores",
+      statQcVal: "7 Pruebas",
+      statQcLabel: "Inspeccion previa al embarque",
+      featuredHeading: "Linea principal para todo tipo de cultivo",
+      featuredSub: "Abra cualquier serie para revisar medidas completas y plan de carga 40HQ.",
+      viewAllModels: "Ver las 12 series",
+      viewDetails: "Ver ficha",
+      story1Title: "Fabricados en 6 lineas en Weifang con 7 pruebas",
+      story1Desc: "Cada tractor pasa siete controles tecnicos con inspeccion por foto o video WhatsApp antes del pago final.",
+      story1Cta: "Ver fabrica y proceso",
+      story2Title: "Carga gratis en marco SKD y certificado MSDS",
+      story2Desc: "Aproveche al maximo el contenedor 40HQ con marco de acero SKD o ruedas de taller y reporte MSDS de bateria.",
+      story2Cta: "Calcular carga 40HQ",
+      story3Title: "Implementos acoplados y repuestos de por vida",
+      story3Desc: "Embarque arados, rastras, rotocultores y remolques en el mismo contenedor con garantia de 1 ano y costo de fabrica de por vida.",
+      story3Cta: "Ver kits y garantia",
+      ctaBandTitle: "Solicite su cotizacion FOB Qingdao",
+      ctaBandDesc: "Seleccione chasis, cabina, embalaje e implementos para preparar su consulta inmediata por WhatsApp.",
+      crumbHome: "Inicio",
+      crumbTractors: "Tractores",
+      crumbImplements: "Implementos y repuestos",
+      crumbFactory: "Fabrica y carga",
+      crumbQuote: "Cotizar FOB",
+      tractorsBannerSub: "12 chasis de catalogo de 8 a 300 HP fabricados en Weifang, Shandong, China.",
+      implementsBannerSub: "Implementos para suelo seco y arrozales con respaldo de repuestos al costo de por vida.",
+      factoryBannerSub: "Planta de 40.000 m² en Weifang con muelles fijos, gruas puente y carga gratis en contenedor.",
+      quoteBannerSub: "Defina modelo, embalaje e implementos para cotizacion directa FOB Qingdao por WhatsApp o correo.",
       modelsHeading: "Doce series de tractores de 8 a 300 HP",
       catCore: "Linea 40-120 HP",
       catHeavy: "Pesados 160-300 HP",
@@ -437,8 +610,23 @@
       specLoad40hq: "Carga 40HQ",
       specShipping: "Embarque",
       specCabin: "Cabina",
-      fullSpecs: "Ficha completa",
+      fullSpecs: "Ver ficha",
       selectQuote: "Cotizar modelo",
+      detailSpecsHeading: "Especificaciones tecnicas completas",
+      detailCopyLink: "Copiar enlace",
+      detailLinkCopied: "Enlace copiado",
+      detailRelatedHeading: "Otras series en esta potencia",
+      detailSupport1Title: "Inspeccion de 7 puntos",
+      detailSupport1Desc: "Fotos o video en vivo por WhatsApp antes del pago final.",
+      detailSupport1Cta: "Ver fabrica",
+      detailSupport2Title: "Carga 40HQ y MSDS",
+      detailSupport2Desc: "Carga gratis en marco SKD con certificado de bateria.",
+      detailSupport2Cta: "Planificar carga",
+      detailSupport3Title: "Implementos agricolas",
+      detailSupport3Desc: "Combine arados, rastras y remolques en el mismo contenedor.",
+      detailSupport3Cta: "Ver kits",
+      detailConfigCanopy: "Configuracion techo ROPS",
+      detailConfigCabin: "Cabina A/C / Opcion",
       modalWeight: "Peso y dimensiones",
       modalWheelbase: "Distancia entre ejes y trocha",
       modalClearance: "Despeje al suelo",
@@ -549,15 +737,26 @@
     }
   };
 
+  function getSavedLang() {
+    const params = new URLSearchParams(window.location.search);
+    const qLang = params.get("lang");
+    if (qLang && I18N[qLang]) return qLang;
+    try {
+      const saved = localStorage.getItem("jumbo_lang");
+      if (saved && I18N[saved]) return saved;
+    } catch (e) {}
+    return "en";
+  }
+
   const state = {
-    lang: "en",
+    lang: getSavedLang(),
     category: "core",
     setup: "canopy",
     kit: "africa",
     plannerModelId: "tb",
     packing: "skd",
     includeImplements: true,
-    modalModelId: null
+    detailModelId: null
   };
 
   const els = {
@@ -567,9 +766,14 @@
     langSelect: document.getElementById("langSelect"),
     brandWordmark: document.getElementById("brandWordmark"),
     footerWordmark: document.getElementById("footerWordmark"),
+    footerWhatsapp: document.getElementById("footerWhatsapp"),
+    footerEmail: document.getElementById("footerEmail"),
+    waFloat: document.getElementById("waFloat"),
+    featuredGrid: document.getElementById("featuredGrid"),
     categoryFilter: document.getElementById("categoryFilter"),
     setupToggle: document.getElementById("setupToggle"),
     modelsGrid: document.getElementById("modelsGrid"),
+    modelDetailRoot: document.getElementById("modelDetailRoot"),
     kitToggle: document.getElementById("kitToggle"),
     implementsList: document.getElementById("implementsList"),
     partsList: document.getElementById("partsList"),
@@ -582,6 +786,8 @@
     metricAssembly: document.getElementById("metricAssembly"),
     metricParts: document.getElementById("metricParts"),
     termPort: document.getElementById("termPort"),
+    quoteWhatsappDirect: document.getElementById("quoteWhatsappDirect"),
+    quoteEmailDirect: document.getElementById("quoteEmailDirect"),
     quoteForm: document.getElementById("quoteForm"),
     quoteModel: document.getElementById("quoteModel"),
     quoteOrderType: document.getElementById("quoteOrderType"),
@@ -590,19 +796,7 @@
     inquiryPreview: document.getElementById("inquiryPreview"),
     previewText: document.getElementById("previewText"),
     copyMsgBtn: document.getElementById("copyMsgBtn"),
-    whatsappLaunchLink: document.getElementById("whatsappLaunchLink"),
-    footerWhatsapp: document.getElementById("footerWhatsapp"),
-    footerEmail: document.getElementById("footerEmail"),
-    waFloat: document.getElementById("waFloat"),
-    specModal: document.getElementById("specModal"),
-    specModalBackdrop: document.getElementById("specModalBackdrop"),
-    specModalClose: document.getElementById("specModalClose"),
-    specModalTitle: document.getElementById("specModalTitle"),
-    specModalSub: document.getElementById("specModalSub"),
-    specModalImg: document.getElementById("specModalImg"),
-    specModalList: document.getElementById("specModalList"),
-    specModalQuoteBtn: document.getElementById("specModalQuoteBtn"),
-    specModalWaLink: document.getElementById("specModalWaLink")
+    whatsappLaunchLink: document.getElementById("whatsappLaunchLink")
   };
 
   function t(key) {
@@ -616,50 +810,72 @@
     return m;
   }
 
-  function applyLanguage() {
-    document.documentElement.lang = state.lang;
-    document.title = cfg.brandName + " | " + t("pageTitle");
+  function buildCardHTML(rawModel, idx, setupMode) {
+    const m = localizedModel(rawModel);
+    const isCabin = setupMode === "cabin";
+    const setupText = isCabin ? m.setupCabin : m.setupCanopy;
+    const loadLabel = m.shippingMode === "bulk" ? t("specShipping") : t("specLoad40hq");
+    const loadingAttr = idx < 3 ? "eager" : "lazy";
+    const detailHref = "model.html?id=" + encodeURIComponent(m.id);
+    const quoteHref = "quote.html?model=" + encodeURIComponent(m.id) + "&cabin=" + encodeURIComponent(setupMode || "canopy");
 
-    document.querySelectorAll("[data-i18n]").forEach(function (el) {
-      const key = el.getAttribute("data-i18n");
-      if (I18N[state.lang] && I18N[state.lang][key]) {
-        el.textContent = I18N[state.lang][key];
-      }
-    });
-
-    document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
-      const key = el.getAttribute("data-i18n-placeholder");
-      if (I18N[state.lang] && I18N[state.lang][key]) {
-        el.setAttribute("placeholder", I18N[state.lang][key]);
-      }
-    });
-
-    const portName = state.lang === "zh" && cfg.portOfLoadingZh ? cfg.portOfLoadingZh : cfg.portOfLoading;
-    els.termPort.textContent = portName + " " + t("termPortSuffix");
-
-    populateSelects();
-    renderModels();
-    renderImplements();
-    renderParts();
-    updatePlanner();
+    return (
+      '<div class="model-photo-wrap">' +
+        '<a href="' + detailHref + '" class="model-photo-link">' +
+          '<img src="' + m.image + '?v=13" alt="' + m.imageAlt + '" width="1200" height="800" loading="' + loadingAttr + '">' +
+        "</a>" +
+      "</div>" +
+      '<div class="model-body">' +
+        '<span class="model-hp">' + m.hpLabel + "</span>" +
+        '<h3 class="model-title"><a href="' + detailHref + '" class="model-title-link">' + m.name + "</a></h3>" +
+        '<p class="model-benefit">' + m.benefitLine + "</p>" +
+        '<dl class="spec-list">' +
+          '<div class="spec-row"><dt>' + t("specGearbox") + "</dt><dd>" + m.gearbox + "</dd></div>" +
+          '<div class="spec-row"><dt>' + loadLabel + "</dt><dd>" + m.skdLabel + "</dd></div>" +
+          '<div class="spec-row"><dt>' + t("specCabin") + "</dt><dd>" + setupText + "</dd></div>" +
+        "</dl>" +
+        '<div class="model-actions">' +
+          '<a href="' + detailHref + '" class="model-select-link">' +
+            "<span>" + t("viewDetails") + "</span>" +
+            '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9m-3.5-3.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+          "</a>" +
+          '<a href="' + quoteHref + '" class="model-quote-btn">' + t("selectQuote") + "</a>" +
+        "</div>" +
+      "</div>"
+    );
   }
 
   function hydrateBrand() {
-    els.brandWordmark.textContent = cfg.brandName;
-    els.footerWordmark.textContent = cfg.brandName;
-    els.footerWhatsapp.textContent = "WhatsApp: " + cfg.whatsappDisplay;
-    els.footerWhatsapp.href = "https://wa.me/" + cfg.whatsappNumber;
-    els.waFloat.href =
-      "https://wa.me/" +
-      cfg.whatsappNumber +
-      "?text=" +
-      encodeURIComponent("Hello " + cfg.brandName + ", I would like an FOB Qingdao tractor quotation.");
-    els.footerEmail.textContent = cfg.email;
-    els.footerEmail.href = "mailto:" + cfg.email;
+    if (els.brandWordmark) els.brandWordmark.textContent = cfg.brandName;
+    if (els.footerWordmark) els.footerWordmark.textContent = cfg.brandName;
+    if (els.footerWhatsapp) {
+      els.footerWhatsapp.textContent = "WhatsApp: " + cfg.whatsappDisplay;
+      els.footerWhatsapp.href = "https://wa.me/" + cfg.whatsappNumber;
+    }
+    if (els.footerEmail) {
+      els.footerEmail.textContent = cfg.email;
+      els.footerEmail.href = "mailto:" + cfg.email;
+    }
+    if (els.waFloat) {
+      els.waFloat.href =
+        "https://wa.me/" +
+        cfg.whatsappNumber +
+        "?text=" +
+        encodeURIComponent("Hello " + cfg.brandName + ", I would like an FOB Qingdao tractor quotation.");
+    }
+    if (els.quoteWhatsappDirect) {
+      els.quoteWhatsappDirect.textContent = "WhatsApp: " + cfg.whatsappDisplay;
+      els.quoteWhatsappDirect.href = "https://wa.me/" + cfg.whatsappNumber;
+    }
+    if (els.quoteEmailDirect) {
+      els.quoteEmailDirect.textContent = cfg.email;
+      els.quoteEmailDirect.href = "mailto:" + cfg.email;
+    }
   }
 
   function handleScrollHeader() {
-    if (window.scrollY > 36) {
+    if (!els.header) return;
+    if (window.scrollY > 24) {
       els.header.classList.add("is-scrolled");
     } else {
       els.header.classList.remove("is-scrolled");
@@ -667,107 +883,158 @@
   }
 
   function setActiveButton(container, attr, value) {
-    const buttons = container.querySelectorAll(".seg-btn");
-    buttons.forEach(function (btn) {
+    if (!container) return;
+    container.querySelectorAll(".seg-btn").forEach(function (btn) {
       const active = btn.dataset[attr] === value;
       btn.classList.toggle("is-active", active);
       btn.setAttribute("aria-selected", active ? "true" : "false");
     });
   }
 
+  function renderFeatured() {
+    if (!els.featuredGrid) return;
+    const featuredIds = ["ty-te", "tb", "ts"];
+    const items = featuredIds
+      .map(function (id) {
+        return cfg.models.find(function (m) {
+          return m.id === id;
+        });
+      })
+      .filter(Boolean);
+
+    els.featuredGrid.innerHTML = "";
+    items.forEach(function (rawModel, idx) {
+      const article = document.createElement("article");
+      article.className = "model-item";
+      article.innerHTML = buildCardHTML(rawModel, idx, "canopy");
+      els.featuredGrid.appendChild(article);
+    });
+  }
+
   function renderModels() {
+    if (!els.modelsGrid) return;
     const filtered = cfg.models.filter(function (m) {
       return state.category === "all" || m.category === state.category;
     });
 
-    const isCabin = state.setup === "cabin";
     els.modelsGrid.innerHTML = "";
-
     filtered.forEach(function (rawModel, idx) {
-      const m = localizedModel(rawModel);
       const article = document.createElement("article");
       article.className = "model-item";
-      const setupText = isCabin ? m.setupCabin : m.setupCanopy;
-      const loadLabel = m.shippingMode === "bulk" ? t("specShipping") : t("specLoad40hq");
-      const loadingAttr = idx < 3 ? "eager" : "lazy";
-
-      article.innerHTML =
-        '<div class="model-photo-wrap">' +
-          '<img src="' + m.image + '?v=12" alt="' + m.imageAlt + '" width="1200" height="800" loading="' + loadingAttr + '">' +
-        "</div>" +
-        '<div class="model-body">' +
-          '<span class="model-hp">' + m.hpLabel + "</span>" +
-          '<h3 class="model-title">' + m.name + "</h3>" +
-          '<p class="model-benefit">' + m.benefitLine + "</p>" +
-          '<dl class="spec-list">' +
-            '<div class="spec-row"><dt>' + t("specGearbox") + "</dt><dd>" + m.gearbox + "</dd></div>" +
-            '<div class="spec-row"><dt>' + loadLabel + "</dt><dd>" + m.skdLabel + "</dd></div>" +
-            '<div class="spec-row"><dt>' + t("specCabin") + "</dt><dd>" + setupText + "</dd></div>" +
-          "</dl>" +
-          '<div class="model-actions">' +
-            '<button type="button" class="model-select-link" data-open-specs="' + m.id + '">' +
-              "<span>" + t("fullSpecs") + "</span>" +
-              '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9m-3.5-3.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
-            "</button>" +
-            '<button type="button" class="model-quote-btn" data-select-model="' + m.id + '">' + t("selectQuote") + "</button>" +
-          "</div>" +
-        "</div>";
-
+      article.innerHTML = buildCardHTML(rawModel, idx, state.setup);
       els.modelsGrid.appendChild(article);
     });
   }
 
-  function openSpecModal(modelId) {
-    const raw = cfg.models.find(function (item) {
-      return item.id === modelId;
-    });
-    if (!raw) return;
+  function renderModelDetail() {
+    if (!els.modelDetailRoot) return;
+    const raw =
+      cfg.models.find(function (item) {
+        return item.id === state.detailModelId;
+      }) || cfg.models[4];
 
     const m = localizedModel(raw);
-    state.modalModelId = m.id;
-    els.specModalTitle.textContent = m.name;
-    els.specModalSub.textContent = m.hpLabel + " | " + m.benefitLine;
-    els.specModalImg.src = m.image + "?v=12";
-    els.specModalImg.alt = m.imageAlt;
-    els.specModalWaLink.href =
-      "https://wa.me/" +
-      cfg.whatsappNumber +
-      "?text=" +
-      encodeURIComponent("Hello " + cfg.brandName + ", please send FOB price and specs for " + raw.name + ".");
+    const crumbName = document.getElementById("crumbModelName");
+    const detailImg = document.getElementById("detailImg");
+    const detailHp = document.getElementById("detailHp");
+    const detailTitle = document.getElementById("detailTitle");
+    const detailBenefit = document.getElementById("detailBenefit");
+    const detailQuickSpecs = document.getElementById("detailQuickSpecs");
+    const detailQuoteBtn = document.getElementById("detailQuoteBtn");
+    const detailWaLink = document.getElementById("detailWaLink");
+    const modelSpecList = document.getElementById("modelSpecList");
+    const relatedGrid = document.getElementById("relatedGrid");
 
-    const rows = [
-      [t("modalWeight"), m.weightDims],
-      [t("modalWheelbase"), m.wheelbase],
-      [t("modalClearance"), m.groundClearance],
-      [t("modalBallast"), m.ballast],
-      [t("modalEngine"), m.engine],
-      [t("modalGearbox"), m.gearbox],
-      [t("modalClutch"), m.clutch],
-      [t("modalTires"), m.tires],
-      [t("modalHitch"), m.hitch],
-      [t("modalPto"), m.pto],
-      [t("modalShipping"), m.skdLabel + " / " + m.cbuLabel],
-      [t("modalOptional"), m.optionalUpgrades]
-    ];
+    if (crumbName) crumbName.textContent = m.name;
+    if (detailImg) {
+      detailImg.src = m.image + "?v=13";
+      detailImg.alt = m.imageAlt;
+    }
+    if (detailHp) detailHp.textContent = m.hpLabel;
+    if (detailTitle) detailTitle.textContent = m.name;
+    if (detailBenefit) detailBenefit.textContent = m.benefitLine;
+    document.title = m.name + " | " + cfg.brandName;
 
-    els.specModalList.innerHTML = rows
-      .map(function (r) {
-        return '<div class="spec-row"><dt>' + r[0] + "</dt><dd>" + r[1] + "</dd></div>";
-      })
-      .join("");
+    if (detailQuickSpecs) {
+      const loadLabel = m.shippingMode === "bulk" ? t("specShipping") : t("specLoad40hq");
+      const quickRows = [
+        [t("specEngine"), m.engine],
+        [t("specGearbox"), m.gearbox],
+        [t("specWeight"), m.weightDims],
+        [loadLabel, m.skdLabel],
+        [t("detailConfigCanopy"), m.setupCanopy],
+        [t("detailConfigCabin"), m.setupCabin]
+      ];
+      detailQuickSpecs.innerHTML = quickRows
+        .map(function (r) {
+          return '<div class="spec-row"><dt>' + r[0] + "</dt><dd>" + r[1] + "</dd></div>";
+        })
+        .join("");
+    }
 
-    els.specModal.hidden = false;
-    document.body.classList.add("modal-open");
-    els.specModalClose.focus();
-  }
+    if (detailQuoteBtn) {
+      detailQuoteBtn.href = "quote.html?model=" + encodeURIComponent(m.id);
+    }
+    if (detailWaLink) {
+      detailWaLink.href =
+        "https://wa.me/" +
+        cfg.whatsappNumber +
+        "?text=" +
+        encodeURIComponent(
+          "Hello " +
+            cfg.brandName +
+            ", please send FOB Qingdao price and specs for " +
+            raw.name +
+            " (" +
+            window.location.href +
+            ")."
+        );
+    }
 
-  function closeSpecModal() {
-    els.specModal.hidden = true;
-    document.body.classList.remove("modal-open");
-    state.modalModelId = null;
+    if (modelSpecList) {
+      const fullRows = [
+        [t("modalWeight"), m.weightDims],
+        [t("modalWheelbase"), m.wheelbase],
+        [t("modalClearance"), m.groundClearance],
+        [t("modalBallast"), m.ballast],
+        [t("modalEngine"), m.engine],
+        [t("modalGearbox"), m.gearbox],
+        [t("modalClutch"), m.clutch],
+        [t("modalTires"), m.tires],
+        [t("modalHitch"), m.hitch],
+        [t("modalPto"), m.pto],
+        [t("modalShipping"), m.skdLabel + " / " + m.cbuLabel],
+        [t("modalOptional"), m.optionalUpgrades]
+      ];
+      modelSpecList.innerHTML = fullRows
+        .map(function (r) {
+          return '<div class="spec-row"><dt>' + r[0] + "</dt><dd>" + r[1] + "</dd></div>";
+        })
+        .join("");
+    }
+
+    if (relatedGrid) {
+      let siblings = cfg.models.filter(function (item) {
+        return item.id !== raw.id && item.category === raw.category;
+      });
+      if (siblings.length < 3) {
+        const extras = cfg.models.filter(function (item) {
+          return item.id !== raw.id && item.category !== raw.category;
+        });
+        siblings = siblings.concat(extras);
+      }
+      relatedGrid.innerHTML = "";
+      siblings.slice(0, 3).forEach(function (rel, idx) {
+        const article = document.createElement("article");
+        article.className = "model-item";
+        article.innerHTML = buildCardHTML(rel, idx, "canopy");
+        relatedGrid.appendChild(article);
+      });
+    }
   }
 
   function renderImplements() {
+    if (!els.implementsList) return;
     const items = cfg.implementKits[state.kit] || [];
     els.implementsList.innerHTML = "";
     items.forEach(function (rawItem) {
@@ -785,6 +1052,7 @@
   }
 
   function renderParts() {
+    if (!els.partsList) return;
     els.partsList.innerHTML = "";
     const list = state.lang === "zh" && cfg.warrantyAndPartsZh ? cfg.warrantyAndPartsZh : cfg.warrantyAndParts;
     (list || []).forEach(function (item) {
@@ -794,11 +1062,10 @@
     });
   }
 
-  function populateSelects() {
-    const prevPlanner = els.plannerModel.value || state.plannerModelId;
-    const prevQuote = els.quoteModel.value || state.plannerModelId;
-    els.plannerModel.innerHTML = "";
-    els.quoteModel.innerHTML = "";
+  function populateModelSelect(selectEl, preserveVal) {
+    if (!selectEl) return;
+    const prev = preserveVal || selectEl.value || state.plannerModelId;
+    selectEl.innerHTML = "";
 
     const groups = [
       { key: "core", label: t("groupCore") },
@@ -807,10 +1074,8 @@
     ];
 
     groups.forEach(function (g) {
-      const og1 = document.createElement("optgroup");
-      og1.label = g.label;
-      const og2 = document.createElement("optgroup");
-      og2.label = g.label;
+      const og = document.createElement("optgroup");
+      og.label = g.label;
 
       cfg.models
         .filter(function (raw) {
@@ -818,29 +1083,26 @@
         })
         .forEach(function (raw) {
           const m = localizedModel(raw);
-          const opt1 = document.createElement("option");
-          opt1.value = m.id;
-          opt1.textContent = m.name + " (" + m.hpLabel + ")";
-          og1.appendChild(opt1);
-
-          const opt2 = document.createElement("option");
-          opt2.value = m.id;
-          opt2.textContent = m.name + " (" + m.hpLabel + ")";
-          og2.appendChild(opt2);
+          const opt = document.createElement("option");
+          opt.value = m.id;
+          opt.textContent = m.name + " (" + m.hpLabel + ")";
+          og.appendChild(opt);
         });
 
-      els.plannerModel.appendChild(og1);
-      els.quoteModel.appendChild(og2);
+      selectEl.appendChild(og);
     });
 
-    els.plannerModel.value = prevPlanner;
-    els.quoteModel.value = prevQuote;
+    if (prev && selectEl.querySelector('option[value="' + prev + '"]')) {
+      selectEl.value = prev;
+    }
   }
 
   function updatePlanner() {
-    const raw = cfg.models.find(function (m) {
-      return m.id === state.plannerModelId;
-    }) || cfg.models[0];
+    if (!els.plannerModel || !els.metricUnits) return;
+    const raw =
+      cfg.models.find(function (m) {
+        return m.id === state.plannerModelId;
+      }) || cfg.models[0];
     const model = localizedModel(raw);
 
     if (model.shippingMode === "bulk") {
@@ -862,190 +1124,277 @@
       : t("plannerFreeLoading");
   }
 
-  function selectModelForQuote(modelId) {
-    const model = cfg.models.find(function (m) {
-      return m.id === modelId;
-    });
-    els.quoteModel.value = modelId;
-    if (model && model.shippingMode === "bulk") {
-      els.quoteOrderType.value = "Bulk carrier shipment";
+  function applyLanguage() {
+    document.documentElement.lang = state.lang;
+    if (els.langSelect) {
+      els.langSelect.value = state.lang;
     }
-    els.quoteCabin.value = state.setup === "cabin"
-      ? "Air-conditioned glass cabin"
-      : "ROPS sun canopy with ballast";
+    if (!els.modelDetailRoot) {
+      document.title = cfg.brandName + " | " + t("pageTitle");
+    }
 
-    const target = document.getElementById("quote");
-    if (target) {
-      target.scrollIntoView({ behavior: "smooth" });
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      const key = el.getAttribute("data-i18n");
+      if (I18N[state.lang] && I18N[state.lang][key]) {
+        el.textContent = I18N[state.lang][key];
+      }
+    });
+
+    document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
+      const key = el.getAttribute("data-i18n-placeholder");
+      if (I18N[state.lang] && I18N[state.lang][key]) {
+        el.setAttribute("placeholder", I18N[state.lang][key]);
+      }
+    });
+
+    if (els.termPort) {
+      const portName = state.lang === "zh" && cfg.portOfLoadingZh ? cfg.portOfLoadingZh : cfg.portOfLoading;
+      els.termPort.textContent = portName + " " + t("termPortSuffix");
+    }
+
+    if (els.plannerModel) populateModelSelect(els.plannerModel, state.plannerModelId);
+    if (els.quoteModel) populateModelSelect(els.quoteModel);
+
+    renderFeatured();
+    renderModels();
+    renderModelDetail();
+    renderImplements();
+    renderParts();
+    updatePlanner();
+  }
+
+  function applyInitialParams() {
+    const params = new URLSearchParams(window.location.search);
+
+    if (els.modelsGrid) {
+      const cat = params.get("category");
+      if (cat && ["core", "heavy", "compact", "all"].indexOf(cat) !== -1) {
+        state.category = cat;
+        setActiveButton(els.categoryFilter, "category", state.category);
+      }
+    }
+
+    if (els.modelDetailRoot) {
+      state.detailModelId = params.get("id") || "tb";
+    }
+
+    if (els.quoteForm) {
+      populateModelSelect(els.quoteModel);
+      const qModel = params.get("model");
+      const qPacking = params.get("packing");
+      const qCabin = params.get("cabin");
+      const qImpl = params.get("impl");
+
+      if (qModel) {
+        const found = cfg.models.find(function (m) {
+          return m.id === qModel;
+        });
+        if (found) {
+          els.quoteModel.value = found.id;
+          if (found.shippingMode === "bulk") {
+            els.quoteOrderType.value = "Bulk carrier shipment";
+          }
+        }
+      }
+      if (qPacking === "skd") {
+        els.quoteOrderType.value = "1x 40HQ container (Steel-frame SKD)";
+      } else if (qPacking === "cbu") {
+        els.quoteOrderType.value = "1x 40HQ container (Assembled CBU)";
+      }
+      if (qCabin === "cabin") {
+        els.quoteCabin.value = "Air-conditioned glass cabin";
+      } else if (qCabin === "canopy") {
+        els.quoteCabin.value = "ROPS sun canopy with ballast";
+      }
+      if (qImpl === "0") {
+        els.quoteForm.querySelectorAll('input[name="impl"]').forEach(function (cb) {
+          cb.checked = false;
+        });
+      }
     }
   }
 
   function bindEvents() {
     window.addEventListener("scroll", handleScrollHeader, { passive: true });
 
-    els.navToggle.addEventListener("click", function () {
-      const isOpen = els.primaryNav.classList.toggle("is-open");
-      els.navToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
-    });
-
-    els.primaryNav.addEventListener("click", function (e) {
-      if (e.target.tagName === "A") {
-        els.primaryNav.classList.remove("is-open");
-        els.navToggle.setAttribute("aria-expanded", "false");
-      }
-    });
-
-    els.langSelect.addEventListener("change", function () {
-      state.lang = els.langSelect.value;
-      applyLanguage();
-    });
-
-    els.categoryFilter.addEventListener("click", function (e) {
-      const btn = e.target.closest(".seg-btn");
-      if (!btn) return;
-      state.category = btn.dataset.category;
-      setActiveButton(els.categoryFilter, "category", state.category);
-      renderModels();
-    });
-
-    els.setupToggle.addEventListener("click", function (e) {
-      const btn = e.target.closest(".seg-btn");
-      if (!btn) return;
-      state.setup = btn.dataset.setup;
-      setActiveButton(els.setupToggle, "setup", state.setup);
-      renderModels();
-    });
-
-    els.modelsGrid.addEventListener("click", function (e) {
-      const specBtn = e.target.closest("[data-open-specs]");
-      if (specBtn) {
-        openSpecModal(specBtn.dataset.openSpecs);
-        return;
-      }
-      const quoteBtn = e.target.closest("[data-select-model]");
-      if (quoteBtn) {
-        selectModelForQuote(quoteBtn.dataset.selectModel);
-      }
-    });
-
-    els.specModalClose.addEventListener("click", closeSpecModal);
-    els.specModalBackdrop.addEventListener("click", closeSpecModal);
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && !els.specModal.hidden) {
-        closeSpecModal();
-      }
-    });
-
-    els.specModalQuoteBtn.addEventListener("click", function () {
-      const modelId = state.modalModelId;
-      closeSpecModal();
-      if (modelId) {
-        selectModelForQuote(modelId);
-      }
-    });
-
-    els.kitToggle.addEventListener("click", function (e) {
-      const btn = e.target.closest(".seg-btn");
-      if (!btn) return;
-      state.kit = btn.dataset.kit;
-      setActiveButton(els.kitToggle, "kit", state.kit);
-      renderImplements();
-    });
-
-    els.plannerModel.addEventListener("change", function () {
-      state.plannerModelId = els.plannerModel.value;
-      updatePlanner();
-    });
-
-    els.packingToggle.addEventListener("click", function (e) {
-      const btn = e.target.closest(".seg-btn");
-      if (!btn) return;
-      state.packing = btn.dataset.packing;
-      setActiveButton(els.packingToggle, "packing", state.packing);
-      updatePlanner();
-    });
-
-    els.plannerImplements.addEventListener("change", function () {
-      state.includeImplements = els.plannerImplements.checked;
-      updatePlanner();
-    });
-
-    els.applyPlanBtn.addEventListener("click", function () {
-      const model = cfg.models.find(function (m) {
-        return m.id === state.plannerModelId;
-      });
-      if (model && model.shippingMode === "bulk") {
-        els.quoteOrderType.value = "Bulk carrier shipment";
-      } else {
-        els.quoteOrderType.value = state.packing === "skd"
-          ? "1x 40HQ container (Steel-frame SKD)"
-          : "1x 40HQ container (Assembled CBU)";
-      }
-      selectModelForQuote(state.plannerModelId);
-    });
-
-    els.quoteForm.addEventListener("submit", function (e) {
-      e.preventDefault();
-      const buyerName = document.getElementById("buyerName").value.trim();
-      const buyerWhatsapp = document.getElementById("buyerWhatsapp").value.trim();
-      const destinationPort = document.getElementById("destinationPort").value.trim();
-
-      if (!buyerName || !buyerWhatsapp || !destinationPort) {
-        els.formError.textContent = t("formErrorRequired");
-        els.formError.hidden = false;
-        return;
-      }
-
-      els.formError.hidden = true;
-      const selectedModel = cfg.models.find(function (m) {
-        return m.id === els.quoteModel.value;
-      }) || cfg.models[0];
-
-      const selectedImplements = Array.from(
-        els.quoteForm.querySelectorAll('input[name="impl"]:checked')
-      ).map(function (cb) {
-        return cb.value;
+    if (els.navToggle && els.primaryNav) {
+      els.navToggle.addEventListener("click", function () {
+        const isOpen = els.primaryNav.classList.toggle("is-open");
+        els.navToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
       });
 
-      const notes = document.getElementById("quoteNotes").value.trim();
-      const lines = [
-        "Hello " + cfg.brandName + ", I would like an FOB Qingdao quotation:",
-        "Name: " + buyerName,
-        "Buyer WhatsApp: " + buyerWhatsapp,
-        "Destination port: " + destinationPort,
-        "Chassis series: " + selectedModel.name + " (" + selectedModel.hpLabel + ")",
-        "Order volume: " + els.quoteOrderType.value,
-        "Cabin setup: " + els.quoteCabin.value,
-        "Implements: " + (selectedImplements.length ? selectedImplements.join(", ") : "Tractors only")
-      ];
-      if (notes) {
-        lines.push("Notes: " + notes);
-      }
+      els.primaryNav.addEventListener("click", function (e) {
+        if (e.target.tagName === "A") {
+          els.primaryNav.classList.remove("is-open");
+          els.navToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
 
-      const message = lines.join("\n");
-      els.previewText.textContent = message;
-      els.whatsappLaunchLink.href =
-        "https://wa.me/" + cfg.whatsappNumber + "?text=" + encodeURIComponent(message);
-      els.inquiryPreview.hidden = false;
-      els.inquiryPreview.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    });
+    if (els.langSelect) {
+      els.langSelect.addEventListener("change", function () {
+        state.lang = els.langSelect.value;
+        try {
+          localStorage.setItem("jumbo_lang", state.lang);
+        } catch (e) {}
+        applyLanguage();
+      });
+    }
 
-    els.copyMsgBtn.addEventListener("click", function () {
-      const text = els.previewText.textContent;
-      if (!text) return;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function () {
-          els.copyMsgBtn.textContent = t("copiedBtn");
-          setTimeout(function () {
-            els.copyMsgBtn.textContent = t("copyBtn");
-          }, 1800);
+    if (els.categoryFilter) {
+      els.categoryFilter.addEventListener("click", function (e) {
+        const btn = e.target.closest(".seg-btn");
+        if (!btn) return;
+        state.category = btn.dataset.category;
+        setActiveButton(els.categoryFilter, "category", state.category);
+        renderModels();
+      });
+    }
+
+    if (els.setupToggle) {
+      els.setupToggle.addEventListener("click", function (e) {
+        const btn = e.target.closest(".seg-btn");
+        if (!btn) return;
+        state.setup = btn.dataset.setup;
+        setActiveButton(els.setupToggle, "setup", state.setup);
+        renderModels();
+      });
+    }
+
+    const copyModelLinkBtn = document.getElementById("copyModelLinkBtn");
+    if (copyModelLinkBtn) {
+      copyModelLinkBtn.addEventListener("click", function () {
+        const url = window.location.href;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function () {
+            copyModelLinkBtn.textContent = t("detailLinkCopied");
+            setTimeout(function () {
+              copyModelLinkBtn.textContent = t("detailCopyLink");
+            }, 1800);
+          });
+        }
+      });
+    }
+
+    if (els.kitToggle) {
+      els.kitToggle.addEventListener("click", function (e) {
+        const btn = e.target.closest(".seg-btn");
+        if (!btn) return;
+        state.kit = btn.dataset.kit;
+        setActiveButton(els.kitToggle, "kit", state.kit);
+        renderImplements();
+      });
+    }
+
+    if (els.plannerModel) {
+      els.plannerModel.addEventListener("change", function () {
+        state.plannerModelId = els.plannerModel.value;
+        updatePlanner();
+      });
+    }
+
+    if (els.packingToggle) {
+      els.packingToggle.addEventListener("click", function (e) {
+        const btn = e.target.closest(".seg-btn");
+        if (!btn) return;
+        state.packing = btn.dataset.packing;
+        setActiveButton(els.packingToggle, "packing", state.packing);
+        updatePlanner();
+      });
+    }
+
+    if (els.plannerImplements) {
+      els.plannerImplements.addEventListener("change", function () {
+        state.includeImplements = els.plannerImplements.checked;
+        updatePlanner();
+      });
+    }
+
+    if (els.applyPlanBtn) {
+      els.applyPlanBtn.addEventListener("click", function () {
+        const model = cfg.models.find(function (m) {
+          return m.id === state.plannerModelId;
         });
-      }
-    });
+        const packingParam = model && model.shippingMode === "bulk" ? "bulk" : state.packing;
+        const implParam = state.includeImplements ? "1" : "0";
+        window.location.href =
+          "quote.html?model=" +
+          encodeURIComponent(state.plannerModelId) +
+          "&packing=" +
+          encodeURIComponent(packingParam) +
+          "&impl=" +
+          implParam;
+      });
+    }
+
+    if (els.quoteForm) {
+      els.quoteForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const buyerName = document.getElementById("buyerName").value.trim();
+        const buyerWhatsapp = document.getElementById("buyerWhatsapp").value.trim();
+        const destinationPort = document.getElementById("destinationPort").value.trim();
+
+        if (!buyerName || !buyerWhatsapp || !destinationPort) {
+          els.formError.textContent = t("formErrorRequired");
+          els.formError.hidden = false;
+          return;
+        }
+
+        els.formError.hidden = true;
+        const selectedModel =
+          cfg.models.find(function (m) {
+            return m.id === els.quoteModel.value;
+          }) || cfg.models[0];
+
+        const selectedImplements = Array.from(
+          els.quoteForm.querySelectorAll('input[name="impl"]:checked')
+        ).map(function (cb) {
+          return cb.value;
+        });
+
+        const notes = document.getElementById("quoteNotes").value.trim();
+        const lines = [
+          "Hello " + cfg.brandName + ", I would like an FOB Qingdao quotation:",
+          "Name: " + buyerName,
+          "Buyer WhatsApp: " + buyerWhatsapp,
+          "Destination port: " + destinationPort,
+          "Chassis series: " + selectedModel.name + " (" + selectedModel.hpLabel + ")",
+          "Order volume: " + els.quoteOrderType.value,
+          "Cabin setup: " + els.quoteCabin.value,
+          "Implements: " + (selectedImplements.length ? selectedImplements.join(", ") : "Tractors only")
+        ];
+        if (notes) {
+          lines.push("Notes: " + notes);
+        }
+
+        const message = lines.join("\n");
+        els.previewText.textContent = message;
+        els.whatsappLaunchLink.href =
+          "https://wa.me/" + cfg.whatsappNumber + "?text=" + encodeURIComponent(message);
+        els.inquiryPreview.hidden = false;
+        els.inquiryPreview.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+    }
+
+    if (els.copyMsgBtn) {
+      els.copyMsgBtn.addEventListener("click", function () {
+        const text = els.previewText.textContent;
+        if (!text) return;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            els.copyMsgBtn.textContent = t("copiedBtn");
+            setTimeout(function () {
+              els.copyMsgBtn.textContent = t("copyBtn");
+            }, 1800);
+          });
+        }
+      });
+    }
   }
 
   hydrateBrand();
   handleScrollHeader();
+  applyInitialParams();
   applyLanguage();
   bindEvents();
 })();
