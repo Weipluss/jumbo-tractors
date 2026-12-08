@@ -12,9 +12,75 @@
       navImplements: "Implements & parts",
       navFactory: "Factory & loading",
       navQuote: "Get FOB quote",
+      navSearch: "Search",
+      searchPlaceholder: "Search by model code, HP, or spec (e.g. HQ904, 260, paddy, SKD)...",
+      searchHint: "Popular queries: TB 50-90 HP · TS 220-260 HP · TK 260-300 HP · Rice paddy · SKD",
+      searchNoMatch: "No matching tractor chassis found. Try HP (e.g. 90, 220), code (HQ504), or application.",
+      megaColCore: "Core 40-120 HP 4WD",
+      megaColHeavy: "Heavy 160-300 HP 4WD",
+      megaColCompact: "Compact & Walking 8-35 HP",
+      megaToolsHeading: "Engineering & Tools",
+      megaCompare: "Side-by-side spec comparison",
+      megaLoading: "40HQ SKD loading planner",
+      megaImplements: "Matched implement kits",
+      megaBrowseAll: "Browse all 12 series",
+      heroTab1: "01 Heavy Fleet 160-300 HP",
+      heroTab2: "02 Weifang 6-Line Plant",
+      heroTab3: "03 Free 40HQ SKD Loading",
+      heroTab4: "04 Implements & Parts",
       heroTitle: "Direct factory tractors from Weifang",
       heroCopy: "8 to 300 HP tractors built in Weifang, Shandong, China, inspected seven ways before shipping FOB Qingdao.",
       heroExplore: "Explore models",
+      hero2Title: "Six assembly lines built for export",
+      hero2Copy: "40,000 m² plant in Weifang, Shandong with seven-point factory inspection and live video acceptance.",
+      hero2Cta: "Tour factory & process",
+      hero3Title: "Double 40HQ load with steel-frame SKD",
+      hero3Copy: "Bolted steel frames and temporary craft wheels loaded free on fixed docks, complete with battery MSDS.",
+      hero3Cta: "Open loading planner",
+      hero4Title: "Dryland & paddy implements + lifetime parts",
+      hero4Copy: "Ship disc ploughs, heavy harrows, tillers, and trailers together, backed by factory-cost parts for life.",
+      hero4Cta: "Explore implements",
+      purposeHeading: "Find the right chassis across 12 factory series",
+      purposeSub: "From 8 HP walk-behind units to 300 HP heavy-duty 4WD tractors built and tested in Weifang, Shandong.",
+      purpose1Title: "40-60 HP Utility 4WD",
+      purpose1Sub: "TY / TE general tillage & shuttle gearbox",
+      purpose2Title: "40-60 HP Orchard & Greenhouse",
+      purpose2Sub: "Low-clearance 2085 mm narrow orchard frame",
+      purpose3Title: "50-80 HP Rice Paddy",
+      purpose3Sub: "Waterproof Ningbo & quiet helical Deere 3B",
+      purpose4Title: "50-120 HP Dryland Workhorse",
+      purpose4Sub: "TB & TD planetary-axle tractors with A/C cab",
+      purpose5Title: "160-300 HP Large Commercial",
+      purpose5Sub: "6-cylinder TF/TC, TS & 10-ton TK flagships",
+      purpose6Title: "8-35 HP Single-Cylinder & Walking",
+      purpose6Sub: "Classic single-cylinder, mini orchard & 101-151",
+      appHeading: "Engineered by farming condition",
+      appSub: "Match transmission, axle sealing, and tire clearance to your soil and crop before requesting FOB pricing.",
+      appTabDryland: "African Dryland",
+      appTabPaddy: "Southeast Asia Paddy",
+      appTabOrchard: "Orchard & Greenhouse",
+      appTabEstate: "Large Commercial Farm",
+      appDescDryland: "Built for baked, hard-pan soils and heavy disc ploughing. Planetary-gear rear axles, heavy front/rear ballast, and optional high-clearance TD frames keep wheel slip low.",
+      appDescPaddy: "Waterproof front and rear axle seals prevent mud intrusion in flooded fields, paired with helical-gear 12F+12R shuttles and high-lug paddy tires.",
+      appDescOrchard: "Narrow tracks from 1,000 mm and low 2,085 mm overall height clear low orchard canopies and vegetable tunnels without snapping branches.",
+      appDescEstate: "High-torque 6-cylinder diesel platforms from 160 to 300 HP with wide radial tires, three-group hydraulic valves, and pressurized A/C cabins for continuous tillage.",
+      appCompareCta: "Compare recommended models side by side",
+      standardHeading: "The Weifang Factory Standard",
+      standardLead: "Every tractor runs through seven bench and yard checks—appearance, power, handling, electrical, hydraulic, performance, and reliability—before balance payment.",
+      standardQuote: "Live WhatsApp video or yard inspection of your exact serial-numbered chassis before loading at Qingdao.",
+      compareHeading: "Side-by-side specification comparison",
+      compareSub: "Select any three factory series to compare engines, transmissions, dimensions, tires, hydraulics, and 40HQ container loading.",
+      compareColSpec: "Technical Specification",
+      compareSlot1: "Model A",
+      compareSlot2: "Model B",
+      compareSlot3: "Model C",
+      printSpecBtn: "Print / PDF spec sheet",
+      footerColSeries: "Tractor Series",
+      footerColSolutions: "Export & Solutions",
+      footerColContact: "Factory Direct",
+      footerCompareLink: "Compare Specifications",
+      footerLoadingLink: "40HQ SKD Planner",
+      footerInspectionLink: "7-Point Inspection & Order",
       heroCta: "Request FOB quote",
       statAreaVal: "40,000 m²",
       statAreaLabel: "Weifang, Shandong plant (60 mu)",
@@ -195,9 +261,75 @@
       navImplements: "农具与质保",
       navFactory: "工厂与装柜",
       navQuote: "获取 FOB 报价",
+      navSearch: "搜索",
+      searchPlaceholder: "按型号、马力或工况搜索（如 HQ904、260马力、水田、SKD）...",
+      searchHint: "热门搜索：TB 50-90 马力 · TS 220-260 马力 · TK 260-300 马力 · 水田款 · SKD 装柜",
+      searchNoMatch: "未找到匹配的拖拉机底盘，可尝试搜索马力（如 90、220）、代号（HQ504）或农艺工况。",
+      megaColCore: "主力 40-120 马力四驱",
+      megaColHeavy: "重型 160-300 马力四驱",
+      megaColCompact: "小型单缸与手扶 8-35 马力",
+      megaToolsHeading: "选型工具与出口支持",
+      megaCompare: "多型号参数并排对比",
+      megaLoading: "40HQ 铁架 SKD 装柜测算",
+      megaImplements: "配套农具与终身成本价配件",
+      megaBrowseAll: "查看全部 12 个系列",
+      heroTab1: "01 重型旗舰 160-300 马力",
+      heroTab2: "02 山东潍坊 6 条产线",
+      heroTab3: "03 免费铁架 SKD 装柜",
+      heroTab4: "04 全套农具与终身配件",
       heroTitle: "山东潍坊工厂 直发重载拖拉机",
       heroCopy: "工厂位于中国山东潍坊，覆盖 8 至 300 马力 12 大底盘，出厂七道严检，青岛港 FOB 直发。",
       heroExplore: "进入产品中心",
+      hero2Title: "6 条现代产线 专为海外出口打造",
+      hero2Copy: "山东潍坊 60 亩现代化厂区，每台车出厂完成七道严格测试，付尾款前提供实拍或视频验收。",
+      hero2Cta: "查看工厂产线与验收",
+      hero3Title: "铁架 SKD 包装 单柜装载量倍增",
+      hero3Copy: "固定装车台与航吊免费提供铁架或工艺轮减高装柜，配齐蓄电池海运鉴定书与 MSDS。",
+      hero3Cta: "测算 40HQ 装柜台数",
+      hero4Title: "旱田水田配套农具 过保终身成本价备件",
+      hero4Copy: "圆盘犁、重耙、旋耕机、自卸拖斗与装载铲同柜发运，支持非洲与东南亚主流工况。",
+      hero4Cta: "浏览农具套装与质保",
+      purposeHeading: "按作业需求选定底盘系列",
+      purposeSub: "覆盖 8 马力单轴手扶至 300 马力重型四驱，全系 12 大底盘山东潍坊工厂直发。",
+      purpose1Title: "40-60 马力通用四驱",
+      purpose1Sub: "TY / TE 紧凑通用与 8+8 梭式挡",
+      purpose2Title: "40-60 马力果园大棚低矮款",
+      purpose2Sub: "2085 mm 低矮高度，穿梭大棚果园",
+      purpose3Title: "50-80 马力水田作业款",
+      purpose3Sub: "大宁波防水前桥与迪尔 3B 斜齿轮",
+      purpose4Title: "50-120 马力旱田主力",
+      purpose4Sub: "TB 行星桥与 TD 冷暖空调重载底盘",
+      purpose5Title: "160-300 马力规模农场重型",
+      purpose5Sub: "6 缸 TF/TC、9.2 吨 TS 与 10 吨 TK 旗舰",
+      purpose6Title: "8-35 马力单缸与手扶系列",
+      purpose6Sub: "经典单缸、田园迷你及 101-151 手扶",
+      appHeading: "按真实农艺工况匹配出口底盘",
+      appSub: "结合耕作土壤、水田深泥、果园行距与大农场连片作业强度，选出最省油耐造的底盘配置。",
+      appTabDryland: "非洲硬土旱田",
+      appTabPaddy: "东南亚水田打浆",
+      appTabOrchard: "果园与蔬菜大棚",
+      appTabEstate: "规模商业农场",
+      appDescDryland: "针对非洲旱季板结土与重负荷圆盘犁翻耕工况。行星齿轮后桥配合前后配重及 TD 高离地间隙车架，牵引扎实不打滑。",
+      appDescPaddy: "前后桥采用加强防水防泥密封结构，适配水田长时间泡水作业；可选高花水田胎与斜齿轮 12F+12R 梭式挡降低换挡顿挫。",
+      appDescOrchard: "最窄轮距 1,000 mm、低矮款高度压低至 2,085 mm，配合紧凑转弯半径与自带差速锁，果树行间与蔬菜拱棚通过顺畅。",
+      appDescEstate: "搭载 6 缸大扭矩柴油机、宽幅子午线轮胎、3 组 6 阀液压输出及封闭冷暖空调驾驶室，专为高强度连续深松、联合整地打造。",
+      appCompareCta: "将本工况推荐车型拉入参数对比",
+      standardHeading: "潍坊源头工厂出厂标准",
+      standardLead: "每台车从总装下线到青岛港装柜，均须通过外观、动力、操控、电气、液压、性能与可靠性七道完整检测，付尾款前可预约实拍或视频验收。",
+      standardQuote: "所有技术参数严格对照厂区目录核定，支持定制机罩与 OEM 贴牌及经销商防跳单保护。",
+      compareHeading: "多底盘技术参数并排对比",
+      compareSub: "任意选择三款工厂底盘，直接横向核对发动机、变速箱、车重尺寸、轮胎规格与 40HQ 装柜台数。",
+      compareColSpec: "对比项目",
+      compareSlot1: "对比车型 A",
+      compareSlot2: "对比车型 B",
+      compareSlot3: "对比车型 C",
+      printSpecBtn: "打印 / 导出配置单",
+      footerColSeries: "拖拉机系列",
+      footerColSolutions: "出口与售后",
+      footerColContact: "工厂直联",
+      footerCompareLink: "多车型参数对比",
+      footerLoadingLink: "40HQ 装柜测算器",
+      footerInspectionLink: "7 项验货与订购流程",
       heroCta: "获取 FOB 报价",
       statAreaVal: "40,000 m²",
       statAreaLabel: "山东潍坊 60 亩现代化厂区",
@@ -378,9 +510,75 @@
       navImplements: "Outils & pieces",
       navFactory: "Usine & chargement",
       navQuote: "Devis FOB",
+      navSearch: "Rechercher",
+      searchPlaceholder: "Rechercher par modele, puissance ch ou usage (ex: HQ904, 260, riziere)...",
+      searchHint: "Recherches frequentes : TB 50-90 ch · TS 220-260 ch · TK 260-300 ch · Riziere · SKD",
+      searchNoMatch: "Aucun tracteur trouve. Essayez une puissance (90, 220) ou un code modele (HQ504).",
+      megaColCore: "Gamme principale 40-120 ch",
+      megaColHeavy: "Lourds 160-300 ch 4x4",
+      megaColCompact: "Compacts & Motoculteurs 8-35 ch",
+      megaToolsHeading: "Outils & Export",
+      megaCompare: "Comparateur de fiches techniques",
+      megaLoading: "Calculateur chargement 40HQ SKD",
+      megaImplements: "Outils agricoles & pieces",
+      megaBrowseAll: "Voir les 12 series",
+      heroTab1: "01 Gamme Lourde 160-300 ch",
+      heroTab2: "02 Usine Weifang 6 Lignes",
+      heroTab3: "03 Chargement SKD 40HQ",
+      heroTab4: "04 Outils & Pieces a Vie",
       heroTitle: "Tracteurs d'usine pour terrains difficiles",
       heroCopy: "Tracteurs 8 a 300 ch fabriques a Weifang, Shandong, Chine, controles sur sept points avant expedition FOB Qingdao.",
       heroExplore: "Voir les modeles",
+      hero2Title: "Six lignes d'assemblage dediees a l'export",
+      hero2Copy: "Site de 40 000 m² a Weifang avec controle qualite en 7 points et inspection video en direct.",
+      hero2Cta: "Visiter l'usine",
+      hero3Title: "Doublez la capacite 40HQ en cadre SKD",
+      hero3Copy: "Chargement gratuit en usine sur cadres acier SKD ou roues d'atelier avec certificat batterie MSDS.",
+      hero3Cta: "Planifier le chargement",
+      hero4Title: "Outils agricoles & pieces a prix coutant a vie",
+      hero4Copy: "Expediez charrues, herses, rotovators et remorques avec garantie 1 an et pieces a prix usine.",
+      hero4Cta: "Voir les equipements",
+      purposeHeading: "Choisir votre chassis parmi 12 series",
+      purposeSub: "De 8 ch a conducteur marchant jusqu'a 300 ch 4x4 lourd fabriques a Weifang, Chine.",
+      purpose1Title: "40-60 ch Polyvalent 4x4",
+      purpose1Sub: "Chassis TY / TE compact et inverseur 8+8",
+      purpose2Title: "40-60 ch Verger & Serre",
+      purpose2Sub: "Gabarit bas 2085 mm pour passages etroits",
+      purpose3Title: "50-80 ch Riziere inondee",
+      purpose3Sub: "Ponts etanches Ningbo et engrenages helicoidaux 3B",
+      purpose4Title: "50-120 ch Terre seche",
+      purpose4Sub: "Pont planetaire TB et chassis haut TD cabine clim.",
+      purpose5Title: "160-300 ch Grande Culture",
+      purpose5Sub: "6 cylindres TF/TC, TS et fleuron TK 10 tonnes",
+      purpose6Title: "8-35 ch Monocylindre & Motoculteur",
+      purpose6Sub: "Classique monocylindre, mini verger et 101-151",
+      appHeading: "Configure selon vos conditions de travail",
+      appSub: "Adaptez la transmission, l'etancheite des ponts et le gabarit a vos cultures avant devis FOB.",
+      appTabDryland: "Terre seche Afrique",
+      appTabPaddy: "Riziere Asie",
+      appTabOrchard: "Verger & Serre",
+      appTabEstate: "Grande Exploitation",
+      appDescDryland: "Concu pour sols secs et charrues lourdes. Essieux arriere planetaires, lestage avant/arriere complet et garde au sol elevee sur chassis TD.",
+      appDescPaddy: "Joints d'essieux etanches contre l'eau et la boue, boites helicoidales 12F+12R et pneus riziere a crampons hauts.",
+      appDescOrchard: "Voie etroite des 1 000 mm et hauteur basse de 2 085 mm pour circuler sous les arbres fruitiers et serres.",
+      appDescEstate: "Moteurs 6 cylindres de 160 a 300 ch, pneus radiaux larges, 3 groupes hydrauliques et cabine climatisee pressurisee.",
+      appCompareCta: "Comparer ces modeles cote a cote",
+      standardHeading: "Le Standard Industriel de Weifang",
+      standardLead: "Chaque tracteur valide sept essais rigoureux avant mise en conteneur, avec inspection photo ou video WhatsApp avant reglement du solde.",
+      standardQuote: "Specifications verifiees sur catalogue usine, marquage OEM disponible et protection stricte des distributeurs.",
+      compareHeading: "Comparateur technique cote a cote",
+      compareSub: "Selectionnez jusqu'a trois series pour comparer moteur, transmission, poids, pneus, hydraulique et chargement 40HQ.",
+      compareColSpec: "Caracteristique",
+      compareSlot1: "Modele A",
+      compareSlot2: "Modele B",
+      compareSlot3: "Modele C",
+      printSpecBtn: "Imprimer / Fiche PDF",
+      footerColSeries: "Gamme Tracteurs",
+      footerColSolutions: "Export & Support",
+      footerColContact: "Contact Usine",
+      footerCompareLink: "Comparateur technique",
+      footerLoadingLink: "Calculateur 40HQ SKD",
+      footerInspectionLink: "Controle 7 points & commande",
       heroCta: "Demander un devis FOB",
       statAreaVal: "40 000 m²",
       statAreaLabel: "Site industriel de Weifang (60 mu)",
@@ -561,9 +759,75 @@
       navImplements: "Implementos y repuestos",
       navFactory: "Fabrica y carga",
       navQuote: "Cotizar FOB",
+      navSearch: "Buscar",
+      searchPlaceholder: "Buscar por modelo, potencia HP o uso (ej: HQ904, 260, arroz, SKD)...",
+      searchHint: "Consultas frecuentes: TB 50-90 HP · TS 220-260 HP · TK 260-300 HP · Arrozal · SKD",
+      searchNoMatch: "No se encontraron tractores. Pruebe con HP (90, 220) o codigo (HQ504).",
+      megaColCore: "Linea Principal 40-120 HP",
+      megaColHeavy: "Pesados 160-300 HP 4x4",
+      megaColCompact: "Compactos y Motocultores 8-35 HP",
+      megaToolsHeading: "Ingenieria y Exportacion",
+      megaCompare: "Comparador tecnico lado a lado",
+      megaLoading: "Planificador de carga 40HQ SKD",
+      megaImplements: "Implementos y repuestos",
+      megaBrowseAll: "Ver las 12 series",
+      heroTab1: "01 Flota Pesada 160-300 HP",
+      heroTab2: "02 Planta Weifang 6 Lineas",
+      heroTab3: "03 Carga Gratis 40HQ SKD",
+      heroTab4: "04 Implementos y Repuestos",
       heroTitle: "Tractores de fabrica para suelo duro",
       heroCopy: "Tractores de 8 a 300 HP fabricados en Weifang, Shandong, China, con siete pruebas antes de embarcar FOB Qingdao.",
       heroExplore: "Ver modelos",
+      hero2Title: "Seis lineas de ensamblaje para exportacion",
+      hero2Copy: "Planta de 40.000 m² en Weifang con inspeccion en 7 puntos y video en vivo antes del pago final.",
+      hero2Cta: "Ver planta y proceso",
+      hero3Title: "Duplique su carga 40HQ con marco SKD",
+      hero3Copy: "Carga sin costo en fabrica en marco de acero SKD o ruedas de taller con reporte MSDS de bateria.",
+      hero3Cta: "Planificar carga 40HQ",
+      hero4Title: "Implementos acoplados y repuestos de por vida",
+      hero4Copy: "Embarque arados, rastras y remolques en el mismo contenedor con respaldo de repuestos al costo de planta.",
+      hero4Cta: "Ver implementos y garantia",
+      purposeHeading: "Encuentre el chasis ideal entre 12 series",
+      purposeSub: "Desde motocultores de 8 HP hasta tractores pesados 4x4 de 300 HP fabricados en Weifang, China.",
+      purpose1Title: "40-60 HP Utilitario 4x4",
+      purpose1Sub: "Chasis compacto TY / TE e inversor 8+8",
+      purpose2Title: "40-60 HP Huerto e Invernadero",
+      purpose2Sub: "Perfil bajo de 2085 mm para hileras estrechas",
+      purpose3Title: "50-80 HP Arrozal inundado",
+      purpose3Sub: "Ejes sellados Ningbo y engranaje helicoidal 3B",
+      purpose4Title: "50-120 HP Trabajo Secano",
+      purpose4Sub: "Eje planetario TB y chasis alto TD con cabina A/C",
+      purpose5Title: "160-300 HP Gran Agricola",
+      purpose5Sub: "6 cilindros TF/TC, TS y serie TK de 10 toneladas",
+      purpose6Title: "8-35 HP Monocilindro y Motocultor",
+      purpose6Sub: "Clasico monocilindro, mini huerto y 101-151",
+      appHeading: "Configurados para cada terreno",
+      appSub: "Combine transmision, sellado de ejes y despeje al suelo segun su cultivo antes de cotizar FOB.",
+      appTabDryland: "Suelo seco Africa",
+      appTabPaddy: "Arrozal Asia",
+      appTabOrchard: "Huerto e Invernadero",
+      appTabEstate: "Gran Finca Comercial",
+      appDescDryland: "Disenado para tierras duras y arado pesado de discos. Ejes planetarios, contrapesos completos y gran despeje en chasis TD.",
+      appDescPaddy: "Sellado impermeable en ejes delantero y trasero, transmision helicoidal 12F+12R y neumaticos altos para barro.",
+      appDescOrchard: "Trocha estrecha desde 1.000 mm y altura reducida de 2.085 mm para trabajar bajo arboles frutales e invernaderos.",
+      appDescEstate: "Motores de 6 cilindros entre 160 y 300 HP, radiales anchos, 3 salidas hidraulicas y cabina presurizada con A/C.",
+      appCompareCta: "Comparar modelos recomendados",
+      standardHeading: "El Estandar de Planta Weifang",
+      standardLead: "Cada tractor supera siete controles tecnicos antes de cargar, con inspeccion por foto o video en vivo por WhatsApp previo al pago final.",
+      standardQuote: "Especificaciones de catalogo oficial de fabrica, personalizacion OEM y estricta proteccion comercial.",
+      compareHeading: "Comparador tecnico lado a lado",
+      compareSub: "Seleccione hasta tres chasis para comparar motor, transmision, peso, neumaticos, hidraulica y carga 40HQ.",
+      compareColSpec: "Especificacion tecnica",
+      compareSlot1: "Modelo A",
+      compareSlot2: "Modelo B",
+      compareSlot3: "Modelo C",
+      printSpecBtn: "Imprimir / Ficha PDF",
+      footerColSeries: "Series de Tractores",
+      footerColSolutions: "Exportacion y Soporte",
+      footerColContact: "Contacto Planta",
+      footerCompareLink: "Comparar especificaciones",
+      footerLoadingLink: "Calculador 40HQ SKD",
+      footerInspectionLink: "Inspeccion 7 puntos y orden",
       heroCta: "Solicitar cotizacion FOB",
       statAreaVal: "40.000 m²",
       statAreaLabel: "Planta en Weifang, Shandong (60 mu)",
@@ -756,7 +1020,10 @@
     plannerModelId: "tb",
     packing: "skd",
     includeImplements: true,
-    detailModelId: null
+    detailModelId: null,
+    appScene: "dryland",
+    heroSlide: 0,
+    compareIds: ["tb", "td", "ts"]
   };
 
   const els = {
@@ -769,6 +1036,24 @@
     footerWhatsapp: document.getElementById("footerWhatsapp"),
     footerEmail: document.getElementById("footerEmail"),
     waFloat: document.getElementById("waFloat"),
+    productsTrigger: document.getElementById("productsTrigger"),
+    megaMenu: document.getElementById("productsMegaMenu"),
+    megaMenuGrid: document.getElementById("megaMenuGrid"),
+    siteSearchBtn: document.getElementById("siteSearchBtn"),
+    searchDrawer: document.getElementById("searchDrawer"),
+    searchCloseBtn: document.getElementById("searchCloseBtn"),
+    siteSearchInput: document.getElementById("siteSearchInput"),
+    searchResults: document.getElementById("searchResults"),
+    heroCarousel: document.getElementById("heroCarousel"),
+    heroPrev: document.getElementById("heroPrev"),
+    heroNext: document.getElementById("heroNext"),
+    appTabs: document.getElementById("appTabs"),
+    appSolutionsRoot: document.getElementById("appSolutionsRoot"),
+    cmpSelect1: document.getElementById("cmpSelect1"),
+    cmpSelect2: document.getElementById("cmpSelect2"),
+    cmpSelect3: document.getElementById("cmpSelect3"),
+    compareTable: document.getElementById("compareTable"),
+    printSpecBtn: document.getElementById("printSpecBtn"),
     featuredGrid: document.getElementById("featuredGrid"),
     categoryFilter: document.getElementById("categoryFilter"),
     setupToggle: document.getElementById("setupToggle"),
@@ -846,8 +1131,10 @@
   }
 
   function hydrateBrand() {
-    if (els.brandWordmark) els.brandWordmark.textContent = cfg.brandName;
-    if (els.footerWordmark) els.footerWordmark.textContent = cfg.brandName;
+    if (cfg.brandName && cfg.brandName !== "Jumbo Tractors") {
+      if (els.brandWordmark) els.brandWordmark.textContent = cfg.brandName;
+      if (els.footerWordmark) els.footerWordmark.textContent = cfg.brandName;
+    }
     if (els.footerWhatsapp) {
       els.footerWhatsapp.textContent = "WhatsApp: " + cfg.whatsappDisplay;
       els.footerWhatsapp.href = "https://wa.me/" + cfg.whatsappNumber;
@@ -1124,6 +1411,207 @@
       : t("plannerFreeLoading");
   }
 
+  function renderMegaMenu() {
+    if (!els.megaMenuGrid) return;
+    const cols = [
+      { key: "core", title: t("megaColCore") },
+      { key: "heavy", title: t("megaColHeavy") },
+      { key: "compact", title: t("megaColCompact") }
+    ];
+
+    let html = "";
+    cols.forEach(function (col) {
+      const items = cfg.models.filter(function (m) {
+        return m.category === col.key;
+      });
+      html += '<div class="mega-col"><h3>' + col.title + '</h3><ul class="mega-list">';
+      items.forEach(function (raw) {
+        const m = localizedModel(raw);
+        html +=
+          '<li><a href="model.html?id=' + encodeURIComponent(m.id) + '">' +
+            '<span class="mega-item-name">' + m.name + "</span>" +
+            '<span class="mega-item-hp">' + m.hpLabel + "</span>" +
+          "</a></li>";
+      });
+      html += "</ul></div>";
+    });
+
+    html +=
+      '<div class="mega-col mega-tools-col">' +
+        "<h3>" + t("megaToolsHeading") + "</h3>" +
+        '<ul class="mega-tools-list">' +
+          '<li><a href="tractors.html#compare">' + t("megaCompare") + "</a></li>" +
+          '<li><a href="factory.html#loading">' + t("megaLoading") + "</a></li>" +
+          '<li><a href="implements.html">' + t("megaImplements") + "</a></li>" +
+          '<li><a href="tractors.html?category=all">' + t("megaBrowseAll") + "</a></li>" +
+        "</ul>" +
+      "</div>";
+
+    els.megaMenuGrid.innerHTML = html;
+  }
+
+  function renderSearchResults(query) {
+    if (!els.searchResults) return;
+    const q = (query || "").trim().toLowerCase();
+    if (!q) {
+      els.searchResults.innerHTML = '<p class="search-hint">' + t("searchHint") + "</p>";
+      return;
+    }
+
+    const matches = cfg.models.filter(function (raw) {
+      const zh = raw.zh || {};
+      const haystack = [
+        raw.id,
+        raw.name,
+        raw.hpLabel,
+        raw.engine,
+        raw.gearbox,
+        raw.benefitLine,
+        raw.optionalUpgrades,
+        raw.skdLabel,
+        zh.name || "",
+        zh.hpLabel || "",
+        zh.engine || "",
+        zh.gearbox || "",
+        zh.benefitLine || "",
+        zh.optionalUpgrades || "",
+        zh.skdLabel || ""
+      ]
+        .join(" ")
+        .toLowerCase();
+      return haystack.indexOf(q) !== -1;
+    });
+
+    if (!matches.length) {
+      els.searchResults.innerHTML = '<p class="search-empty">' + t("searchNoMatch") + "</p>";
+      return;
+    }
+
+    els.searchResults.innerHTML = matches
+      .slice(0, 6)
+      .map(function (raw) {
+        const m = localizedModel(raw);
+        return (
+          '<a href="model.html?id=' + encodeURIComponent(m.id) + '" class="search-result-item">' +
+            '<img src="' + m.image + '?v=14" alt="' + m.imageAlt + '" width="120" height="80">' +
+            '<div class="search-result-meta">' +
+              '<span class="search-result-hp">' + m.hpLabel + "</span>" +
+              "<strong>" + m.name + "</strong>" +
+              "<span>" + m.gearbox + " · " + m.skdLabel + "</span>" +
+            "</div>" +
+          "</a>"
+        );
+      })
+      .join("");
+  }
+
+  function renderAppSolutions() {
+    if (!els.appSolutionsRoot) return;
+    const scenarios = {
+      dryland: { descKey: "appDescDryland", models: ["tb", "td"] },
+      paddy: { descKey: "appDescPaddy", models: ["ningbo", "deere-3b"] },
+      orchard: { descKey: "appDescOrchard", models: ["orchard", "mini"] },
+      estate: { descKey: "appDescEstate", models: ["ts", "tk"] }
+    };
+    const scene = scenarios[state.appScene] || scenarios.dryland;
+    const compareQuery = scene.models.join(",") + (scene.models.length < 3 ? ",ty-te" : "");
+
+    const cardsHtml = scene.models
+      .map(function (id, idx) {
+        const raw = cfg.models.find(function (item) {
+          return item.id === id;
+        });
+        if (!raw) return "";
+        return '<article class="model-item">' + buildCardHTML(raw, idx, state.appScene === "estate" || id === "td" ? "cabin" : "canopy") + "</article>";
+      })
+      .join("");
+
+    els.appSolutionsRoot.innerHTML =
+      '<div class="solutions-brief-bar">' +
+        '<p class="solutions-brief">' + t(scene.descKey) + "</p>" +
+        '<a href="tractors.html?compare=' + encodeURIComponent(compareQuery) + '#compare" class="editorial-more-link">' + t("appCompareCta") + "</a>" +
+      "</div>" +
+      '<div class="solutions-grid">' + cardsHtml + "</div>";
+  }
+
+  function renderComparator() {
+    if (!els.compareTable || !els.cmpSelect1 || !els.cmpSelect2 || !els.cmpSelect3) return;
+    const selectedModels = state.compareIds.map(function (id, idx) {
+      const raw =
+        cfg.models.find(function (m) {
+          return m.id === id;
+        }) || cfg.models[idx % cfg.models.length];
+      return localizedModel(raw);
+    });
+
+    const headRow =
+      "<tr>" +
+        '<th scope="col" class="compare-spec-col">' + t("compareColSpec") + "</th>" +
+        selectedModels
+          .map(function (m) {
+            return (
+              '<th scope="col">' +
+                '<div class="compare-head-card">' +
+                  '<a href="model.html?id=' + encodeURIComponent(m.id) + '" class="compare-thumb-link">' +
+                    '<img src="' + m.image + '?v=14" alt="' + m.imageAlt + '" width="360" height="240">' +
+                  "</a>" +
+                  '<span class="compare-hp">' + m.hpLabel + "</span>" +
+                  '<a href="model.html?id=' + encodeURIComponent(m.id) + '" class="compare-model-link">' + m.name + "</a>" +
+                "</div>" +
+              "</th>"
+            );
+          })
+          .join("") +
+      "</tr>";
+
+    const rows = [
+      [t("specEngine"), function (m) { return m.engine; }],
+      [t("specGearbox"), function (m) { return m.gearbox; }],
+      [t("modalClutch"), function (m) { return m.clutch; }],
+      [t("modalPto"), function (m) { return m.pto; }],
+      [t("modalWeight"), function (m) { return m.weightDims; }],
+      [t("modalWheelbase"), function (m) { return m.wheelbase; }],
+      [t("modalClearance"), function (m) { return m.groundClearance; }],
+      [t("modalTires"), function (m) { return m.tires; }],
+      [t("modalHitch"), function (m) { return m.hitch; }],
+      [t("modalShipping"), function (m) { return m.skdLabel; }]
+    ];
+
+    const bodyRows = rows
+      .map(function (row) {
+        return (
+          "<tr>" +
+            '<th scope="row">' + row[0] + "</th>" +
+            selectedModels
+              .map(function (m) {
+                return "<td>" + row[1](m) + "</td>";
+              })
+              .join("") +
+          "</tr>"
+        );
+      })
+      .join("");
+
+    const actionRow =
+      '<tr class="compare-action-row">' +
+        '<th scope="row"></th>' +
+        selectedModels
+          .map(function (m) {
+            return (
+              "<td>" +
+                '<a href="quote.html?model=' + encodeURIComponent(m.id) + '" class="model-quote-link">' + t("selectQuote") + "</a>" +
+              "</td>"
+            );
+          })
+          .join("") +
+      "</tr>";
+
+    const thead = els.compareTable.querySelector("thead");
+    const tbody = els.compareTable.querySelector("tbody");
+    if (thead) thead.innerHTML = headRow;
+    if (tbody) tbody.innerHTML = bodyRows + actionRow;
+  }
+
   function applyLanguage() {
     document.documentElement.lang = state.lang;
     if (els.langSelect) {
@@ -1154,9 +1642,16 @@
 
     if (els.plannerModel) populateModelSelect(els.plannerModel, state.plannerModelId);
     if (els.quoteModel) populateModelSelect(els.quoteModel);
+    if (els.cmpSelect1) populateModelSelect(els.cmpSelect1, state.compareIds[0]);
+    if (els.cmpSelect2) populateModelSelect(els.cmpSelect2, state.compareIds[1]);
+    if (els.cmpSelect3) populateModelSelect(els.cmpSelect3, state.compareIds[2]);
 
+    renderMegaMenu();
+    renderSearchResults(els.siteSearchInput ? els.siteSearchInput.value : "");
     renderFeatured();
+    renderAppSolutions();
     renderModels();
+    renderComparator();
     renderModelDetail();
     renderImplements();
     renderParts();
@@ -1171,6 +1666,25 @@
       if (cat && ["core", "heavy", "compact", "all"].indexOf(cat) !== -1) {
         state.category = cat;
         setActiveButton(els.categoryFilter, "category", state.category);
+      }
+    }
+
+    if (els.compareTable) {
+      const cmp = params.get("compare");
+      if (cmp) {
+        const requested = cmp.split(",").filter(function (id) {
+          return cfg.models.some(function (m) {
+            return m.id === id;
+          });
+        });
+        if (requested.length) {
+          const fallback = ["tb", "td", "ts"];
+          while (requested.length < 3) {
+            const next = fallback.find(function (f) { return requested.indexOf(f) === -1; }) || "ty-te";
+            requested.push(next);
+          }
+          state.compareIds = requested.slice(0, 3);
+        }
       }
     }
 
@@ -1390,6 +1904,174 @@
             }, 1800);
           });
         }
+      });
+    }
+
+    // Mega menu (desktop)
+    if (els.productsTrigger && els.megaMenu && els.header) {
+      let closeTimer = null;
+      function openMega() {
+        if (window.innerWidth <= 767) return;
+        clearTimeout(closeTimer);
+        els.megaMenu.hidden = false;
+        els.header.classList.add("is-mega-open");
+        els.productsTrigger.setAttribute("aria-expanded", "true");
+        if (els.searchDrawer && !els.searchDrawer.hidden) {
+          els.searchDrawer.hidden = true;
+          els.header.classList.remove("is-search-open");
+          if (els.siteSearchBtn) els.siteSearchBtn.setAttribute("aria-expanded", "false");
+        }
+      }
+      function closeMega(immediate) {
+        clearTimeout(closeTimer);
+        const run = function () {
+          els.megaMenu.hidden = true;
+          els.header.classList.remove("is-mega-open");
+          els.productsTrigger.setAttribute("aria-expanded", "false");
+        };
+        if (immediate) run();
+        else closeTimer = setTimeout(run, 140);
+      }
+
+      const navParent = els.productsTrigger.closest(".nav-has-mega");
+      if (navParent) {
+        navParent.addEventListener("mouseenter", openMega);
+        navParent.addEventListener("mouseleave", function () { closeMega(false); });
+      }
+      els.megaMenu.addEventListener("mouseenter", openMega);
+      els.megaMenu.addEventListener("mouseleave", function () { closeMega(false); });
+      els.productsTrigger.addEventListener("focus", openMega);
+      document.addEventListener("click", function (e) {
+        if (!els.header.contains(e.target)) closeMega(true);
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") closeMega(true);
+      });
+    }
+
+    // Site Search Drawer
+    if (els.siteSearchBtn && els.searchDrawer && els.header) {
+      function closeSearch() {
+        els.searchDrawer.hidden = true;
+        els.header.classList.remove("is-search-open");
+        els.siteSearchBtn.setAttribute("aria-expanded", "false");
+      }
+      function openSearch() {
+        els.searchDrawer.hidden = false;
+        els.header.classList.add("is-search-open");
+        els.siteSearchBtn.setAttribute("aria-expanded", "true");
+        if (els.megaMenu) {
+          els.megaMenu.hidden = true;
+          els.header.classList.remove("is-mega-open");
+        }
+        renderSearchResults(els.siteSearchInput ? els.siteSearchInput.value : "");
+        if (els.siteSearchInput) els.siteSearchInput.focus();
+      }
+      els.siteSearchBtn.addEventListener("click", function () {
+        if (els.searchDrawer.hidden) openSearch();
+        else closeSearch();
+      });
+      if (els.searchCloseBtn) {
+        els.searchCloseBtn.addEventListener("click", closeSearch);
+      }
+      if (els.siteSearchInput) {
+        els.siteSearchInput.addEventListener("input", function () {
+          renderSearchResults(els.siteSearchInput.value);
+        });
+      }
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && !els.searchDrawer.hidden) closeSearch();
+      });
+      document.addEventListener("click", function (e) {
+        if (!els.searchDrawer.hidden && !els.header.contains(e.target)) closeSearch();
+      });
+    }
+
+    // Hero 4-Slide Carousel
+    if (els.heroCarousel) {
+      const slides = els.heroCarousel.querySelectorAll(".hero-slide");
+      const tabs = els.heroCarousel.querySelectorAll(".hero-tab");
+      let timerId = null;
+      const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      function goToSlide(idx) {
+        const total = slides.length;
+        if (!total) return;
+        state.heroSlide = ((idx % total) + total) % total;
+        slides.forEach(function (slide, i) {
+          const active = i === state.heroSlide;
+          slide.classList.toggle("is-active", active);
+          slide.setAttribute("aria-hidden", active ? "false" : "true");
+        });
+        tabs.forEach(function (tab, i) {
+          const active = i === state.heroSlide;
+          tab.classList.remove("is-active");
+          if (active) {
+            void tab.offsetWidth;
+            tab.classList.add("is-active");
+          }
+          tab.setAttribute("aria-selected", active ? "true" : "false");
+        });
+      }
+
+      function startAuto() {
+        clearInterval(timerId);
+        if (reducedMotion || slides.length < 2) return;
+        timerId = setInterval(function () {
+          goToSlide(state.heroSlide + 1);
+        }, 6500);
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          const idx = Number(tab.dataset.slide || 0);
+          goToSlide(idx);
+          startAuto();
+        });
+      });
+
+      if (els.heroPrev) {
+        els.heroPrev.addEventListener("click", function () {
+          goToSlide(state.heroSlide - 1);
+          startAuto();
+        });
+      }
+      if (els.heroNext) {
+        els.heroNext.addEventListener("click", function () {
+          goToSlide(state.heroSlide + 1);
+          startAuto();
+        });
+      }
+
+      els.heroCarousel.addEventListener("mouseenter", function () { clearInterval(timerId); });
+      els.heroCarousel.addEventListener("mouseleave", startAuto);
+      startAuto();
+    }
+
+    // Application Solutions Tabs
+    if (els.appTabs) {
+      els.appTabs.addEventListener("click", function (e) {
+        const btn = e.target.closest(".seg-btn");
+        if (!btn) return;
+        state.appScene = btn.dataset.scene;
+        setActiveButton(els.appTabs, "scene", state.appScene);
+        renderAppSolutions();
+      });
+    }
+
+    // Side-by-Side Spec Comparator
+    [els.cmpSelect1, els.cmpSelect2, els.cmpSelect3].forEach(function (sel, idx) {
+      if (!sel) return;
+      sel.addEventListener("change", function () {
+        state.compareIds[idx] = sel.value;
+        renderComparator();
+      });
+    });
+
+    // Print / PDF Spec Sheet
+    if (els.printSpecBtn) {
+      els.printSpecBtn.addEventListener("click", function () {
+        window.print();
       });
     }
   }

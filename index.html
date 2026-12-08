@@ -11,30 +11,37 @@
   <meta property="og:image" content="https://weipluss.github.io/jumbo-tractors/images/hero-tractor.jpg">
   <meta property="og:url" content="https://weipluss.github.io/jumbo-tractors/">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%23111315'/%3E%3Cpath d='M7 22a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm13 1a3 3 0 1 1 6 0 3 3 0 0 1-6 0zM9 17V10h7l2 5h6v5h-2a4 4 0 0 0-7 0h-1a5 5 0 0 0-5-3z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='2' fill='%23111315'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='14' letter-spacing='1' fill='%23FFFFFF'%3EJT%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=17">
+  <link rel="stylesheet" href="styles.css?v=18">
 </head>
 <body class="page-home">
   <header class="site-header site-header-overlay" id="siteHeader">
     <div class="container header-inner">
       <a href="index.html" class="brand-wordmark" aria-label="Jumbo Tractors home">
-        <svg class="brand-emblem" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <rect class="emblem-bg" width="32" height="32" rx="3" fill="#111315"/>
-          <path class="emblem-fg" d="M7 22a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm13 1a3 3 0 1 1 6 0 3 3 0 0 1-6 0zM9 17V10h7l2 5h6v5h-2a4 4 0 0 0-7 0h-1a5 5 0 0 0-5-3z" fill="#FFFFFF"/>
-        </svg>
-        <span id="brandWordmark">Jumbo Tractors</span>
+        <span class="oem-mark-main">JUMBO</span>
+        <span class="oem-mark-divider" aria-hidden="true"></span>
+        <span class="oem-mark-sub" id="brandWordmark">TRACTORS</span>
       </a>
       <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
         <a href="index.html" class="is-active" data-i18n="navHome">Home</a>
-        <a href="tractors.html" data-i18n="navModels">Tractors</a>
+        <div class="nav-has-mega">
+          <a href="tractors.html" id="productsTrigger" class="nav-mega-trigger" aria-expanded="false" aria-controls="productsMegaMenu" data-i18n="navModels">Tractors</a>
+        </div>
         <a href="implements.html" data-i18n="navImplements">Implements &amp; parts</a>
         <a href="factory.html" data-i18n="navFactory">Factory &amp; loading</a>
         <a href="quote.html" class="nav-cta" data-i18n="navQuote">Get FOB quote</a>
       </nav>
       <div class="header-tools">
+        <button type="button" id="siteSearchBtn" class="header-search-btn" aria-expanded="false" aria-controls="searchDrawer" aria-label="Search tractor catalog">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span class="search-btn-label" data-i18n="navSearch">Search</span>
+        </button>
         <select id="langSelect" class="lang-select" aria-label="Language">
           <option value="en">EN</option>
           <option value="zh">中文</option>
@@ -46,27 +53,118 @@
         </button>
       </div>
     </div>
+
+    <div class="mega-menu" id="productsMegaMenu" hidden>
+      <div class="container">
+        <div class="mega-menu-grid" id="megaMenuGrid"></div>
+      </div>
+    </div>
+
+    <div class="search-drawer" id="searchDrawer" hidden>
+      <div class="container">
+        <div class="search-bar-row">
+          <input type="search" id="siteSearchInput" data-i18n-placeholder="searchPlaceholder" placeholder="Search by model code, HP, or spec (e.g. HQ904, 260, paddy, SKD)..." autocomplete="off">
+          <button type="button" id="searchCloseBtn" class="search-close-btn" data-i18n="closeBtn">Close</button>
+        </div>
+        <div class="search-results" id="searchResults"></div>
+      </div>
+    </div>
   </header>
 
   <main>
-    <section class="hero" id="top">
-      <img
-        src="images/hero-tractor.jpg?v=14"
-        alt="Crimson and silver 220-260 HP 4WD heavy tractor parked on sunlit concrete courtyard outside modern factory workshop"
-        class="hero-media"
-        width="1376"
-        height="768"
-        fetchpriority="high"
-      >
-      <div class="hero-scrim" aria-hidden="true"></div>
-      <div class="container hero-content">
-        <div class="hero-bottom-row">
-          <div class="hero-headline-block">
-            <h1 data-i18n="heroTitle">Direct factory tractors from Weifang</h1>
-            <p class="hero-copy" data-i18n="heroCopy">8 to 300 HP tractors built in Weifang, Shandong, China, inspected seven ways before shipping FOB Qingdao.</p>
+    <section class="hero hero-carousel" id="heroCarousel" aria-roledescription="carousel" aria-label="Featured heavy equipment">
+      <div class="hero-slides">
+        <article class="hero-slide is-active" data-slide="0" aria-hidden="false">
+          <img src="images/hero-tractor.jpg?v=14" alt="Crimson and silver 220-260 HP 4WD heavy tractor parked on sunlit concrete courtyard outside modern factory workshop" class="hero-media" width="1376" height="768" fetchpriority="high">
+          <div class="hero-scrim" aria-hidden="true"></div>
+          <div class="container hero-content">
+            <div class="hero-bottom-row">
+              <div class="hero-headline-block">
+                <h1 data-i18n="heroTitle">Direct factory tractors from Weifang</h1>
+                <p class="hero-copy" data-i18n="heroCopy">8 to 300 HP tractors built in Weifang, Shandong, China, inspected seven ways before shipping FOB Qingdao.</p>
+              </div>
+              <div class="hero-actions">
+                <a href="tractors.html" class="btn-primary" data-i18n="heroExplore">Explore models</a>
+              </div>
+            </div>
           </div>
-          <div class="hero-actions">
-            <a href="tractors.html" class="btn-primary" data-i18n="heroExplore">Explore models</a>
+        </article>
+
+        <article class="hero-slide" data-slide="1" aria-hidden="true">
+          <img src="images/factory-line.jpg?v=14" alt="Clean modern agricultural tractor assembly line inside Weifang factory workshop" class="hero-media" width="1376" height="768">
+          <div class="hero-scrim" aria-hidden="true"></div>
+          <div class="container hero-content">
+            <div class="hero-bottom-row">
+              <div class="hero-headline-block">
+                <h2 class="hero-slide-title" data-i18n="hero2Title">Six assembly lines built for export</h2>
+                <p class="hero-copy" data-i18n="hero2Copy">40,000 m² plant in Weifang, Shandong with seven-point factory inspection and live video acceptance.</p>
+              </div>
+              <div class="hero-actions">
+                <a href="factory.html" class="btn-primary" data-i18n="hero2Cta">Tour factory &amp; process</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-slide" data-slide="2" aria-hidden="true">
+          <img src="images/skd-container.jpg?v=14" alt="Steel-frame SKD tractor chassis loaded efficiently inside a 40HQ ocean shipping container" class="hero-media" width="1376" height="768">
+          <div class="hero-scrim" aria-hidden="true"></div>
+          <div class="container hero-content">
+            <div class="hero-bottom-row">
+              <div class="hero-headline-block">
+                <h2 class="hero-slide-title" data-i18n="hero3Title">Double 40HQ load with steel-frame SKD</h2>
+                <p class="hero-copy" data-i18n="hero3Copy">Bolted steel frames and temporary craft wheels loaded free on fixed docks, complete with battery MSDS.</p>
+              </div>
+              <div class="hero-actions">
+                <a href="factory.html#loading" class="btn-primary" data-i18n="hero3Cta">Open loading planner</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-slide" data-slide="3" aria-hidden="true">
+          <img src="images/implements-field.jpg?v=14" alt="Matched tractor implements lined up on concrete factory courtyard" class="hero-media" width="1376" height="768">
+          <div class="hero-scrim" aria-hidden="true"></div>
+          <div class="container hero-content">
+            <div class="hero-bottom-row">
+              <div class="hero-headline-block">
+                <h2 class="hero-slide-title" data-i18n="hero4Title">Dryland &amp; paddy implements + lifetime parts</h2>
+                <p class="hero-copy" data-i18n="hero4Copy">Ship disc ploughs, heavy harrows, tillers, and trailers together, backed by factory-cost parts for life.</p>
+              </div>
+              <div class="hero-actions">
+                <a href="implements.html" class="btn-primary" data-i18n="hero4Cta">Explore implements</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <button type="button" class="hero-arrow hero-prev" id="heroPrev" aria-label="Previous slide">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <button type="button" class="hero-arrow hero-next" id="heroNext" aria-label="Next slide">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+
+      <div class="hero-tabs-wrap">
+        <div class="container">
+          <div class="hero-tabs" role="tablist" aria-label="Hero showcase slides">
+            <button type="button" class="hero-tab is-active" role="tab" aria-selected="true" data-slide="0">
+              <span class="hero-tab-label" data-i18n="heroTab1">01 Heavy Fleet 160-300 HP</span>
+              <span class="hero-tab-track"><span class="hero-tab-progress"></span></span>
+            </button>
+            <button type="button" class="hero-tab" role="tab" aria-selected="false" data-slide="1">
+              <span class="hero-tab-label" data-i18n="heroTab2">02 Weifang 6-Line Plant</span>
+              <span class="hero-tab-track"><span class="hero-tab-progress"></span></span>
+            </button>
+            <button type="button" class="hero-tab" role="tab" aria-selected="false" data-slide="2">
+              <span class="hero-tab-label" data-i18n="heroTab3">03 Free 40HQ SKD Loading</span>
+              <span class="hero-tab-track"><span class="hero-tab-progress"></span></span>
+            </button>
+            <button type="button" class="hero-tab" role="tab" aria-selected="false" data-slide="3">
+              <span class="hero-tab-label" data-i18n="heroTab4">04 Implements &amp; Parts</span>
+              <span class="hero-tab-track"><span class="hero-tab-progress"></span></span>
+            </button>
           </div>
         </div>
       </div>
@@ -76,70 +174,103 @@
       <div class="container">
         <div class="section-head-row">
           <div>
-            <h2 data-i18n="featuredHeading">Core tractor lineup across every field size</h2>
-            <p class="section-sub" data-i18n="featuredSub">Select a featured series below to view full dimensions and 40HQ loading specs, or browse all 12 catalog tractors.</p>
+            <h2 data-i18n="purposeHeading">Find the right chassis across 12 factory series</h2>
+            <p class="section-sub" data-i18n="purposeSub">From 8 HP walk-behind units to 300 HP heavy-duty 4WD tractors built and tested in Weifang, Shandong.</p>
           </div>
-          <a href="tractors.html" class="editorial-more-link" data-i18n="viewAllModels">View all 12 series</a>
+          <a href="tractors.html?category=all" class="editorial-more-link" data-i18n="viewAllModels">View all 12 series</a>
         </div>
 
-        <div class="featured-editorial" id="featuredGrid"></div>
-
-        <div class="category-links category-links-inline">
-          <a href="tractors.html?category=core" class="cat-jump-link" data-i18n="catCore">Core 40-120 HP</a>
-          <a href="tractors.html?category=heavy" class="cat-jump-link" data-i18n="catHeavy">Heavy 160-300 HP</a>
-          <a href="tractors.html?category=compact" class="cat-jump-link" data-i18n="catCompact">Compact 8-35 HP</a>
-          <a href="tractors.html?category=all" class="cat-jump-link" data-i18n="catAll">All 12 series</a>
+        <div class="purpose-grid">
+          <a href="model.html?id=ty-te" class="purpose-tile">
+            <div class="purpose-thumb"><img src="images/real-ty-te.jpg?v=14" alt="40-60 HP Utility 4WD tractor" width="1192" height="800" loading="lazy"></div>
+            <h3 data-i18n="purpose1Title">40-60 HP Utility 4WD</h3>
+            <p data-i18n="purpose1Sub">TY / TE general tillage &amp; shuttle gearbox</p>
+          </a>
+          <a href="model.html?id=orchard" class="purpose-tile">
+            <div class="purpose-thumb"><img src="images/real-orchard.jpg?v=14" alt="40-60 HP Low-Profile Orchard tractor" width="1192" height="800" loading="lazy"></div>
+            <h3 data-i18n="purpose2Title">40-60 HP Orchard &amp; Greenhouse</h3>
+            <p data-i18n="purpose2Sub">Low-clearance 2085 mm narrow orchard frame</p>
+          </a>
+          <a href="model.html?id=ningbo" class="purpose-tile">
+            <div class="purpose-thumb"><img src="images/real-ningbo.jpg?v=14" alt="50-80 HP Rice Paddy tractor" width="1192" height="800" loading="lazy"></div>
+            <h3 data-i18n="purpose3Title">50-80 HP Rice Paddy</h3>
+            <p data-i18n="purpose3Sub">Waterproof Ningbo &amp; quiet helical Deere 3B</p>
+          </a>
+          <a href="model.html?id=td" class="purpose-tile">
+            <div class="purpose-thumb"><img src="images/real-td.jpg?v=14" alt="50-120 HP Dryland Workhorse tractor" width="1192" height="800" loading="lazy"></div>
+            <h3 data-i18n="purpose4Title">50-120 HP Dryland Workhorse</h3>
+            <p data-i18n="purpose4Sub">TB &amp; TD planetary-axle tractors with A/C cab</p>
+          </a>
+          <a href="model.html?id=tk" class="purpose-tile">
+            <div class="purpose-thumb"><img src="images/real-tk.jpg?v=14" alt="160-300 HP Large Commercial tractor" width="1192" height="800" loading="lazy"></div>
+            <h3 data-i18n="purpose5Title">160-300 HP Large Commercial</h3>
+            <p data-i18n="purpose5Sub">6-cylinder TF/TC, TS &amp; 10-ton TK flagships</p>
+          </a>
+          <a href="tractors.html?category=compact" class="purpose-tile">
+            <div class="purpose-thumb"><img src="images/real-walking.jpg?v=14" alt="8-35 HP Single-Cylinder and Walking tractor" width="1192" height="800" loading="lazy"></div>
+            <h3 data-i18n="purpose6Title">8-35 HP Single-Cylinder &amp; Walking</h3>
+            <p data-i18n="purpose6Sub">Classic single-cylinder, mini orchard &amp; 101-151</p>
+          </a>
         </div>
       </div>
     </section>
 
     <section class="section section-tint">
       <div class="container">
-        <div class="factory-feature-row">
-          <figure class="story-media">
-            <img
-              src="images/factory-line.jpg?v=14"
-              alt="Clean modern agricultural tractor assembly line inside Weifang factory workshop"
-              width="1376"
-              height="768"
-              loading="lazy"
-            >
-          </figure>
-          <div class="story-copy">
-            <h2 data-i18n="story1Title">Built &amp; tested on six lines in Weifang</h2>
-            <p data-i18n="story1Desc">Every tractor goes through appearance, power, handling, electrical, hydraulic, performance, and reliability tests with live photo or video acceptance before shipment.</p>
-            <dl class="factory-ledger" aria-label="Factory capacity">
-              <div class="ledger-cell">
-                <dt data-i18n="statAreaLabel">Weifang, Shandong plant (60 mu)</dt>
-                <dd data-i18n="statAreaVal">40,000 m²</dd>
-              </div>
-              <div class="ledger-cell">
-                <dt data-i18n="statLinesLabel">Factory direct tractor assembly</dt>
-                <dd data-i18n="statLinesVal">6 Lines</dd>
-              </div>
-              <div class="ledger-cell">
-                <dt data-i18n="statRangeLabel">12 wheel &amp; walking chassis series</dt>
-                <dd data-i18n="statRangeVal">8-300 HP</dd>
-              </div>
-              <div class="ledger-cell">
-                <dt data-i18n="statQcLabel">Pre-shipment bench &amp; field inspection</dt>
-                <dd data-i18n="statQcVal">7-Point QC</dd>
-              </div>
-            </dl>
-            <a href="factory.html" class="story-link" data-i18n="story1Cta">Tour factory &amp; order process</a>
+        <div class="section-head-row">
+          <div>
+            <h2 data-i18n="appHeading">Engineered by farming condition</h2>
+            <p class="section-sub" data-i18n="appSub">Match transmission, axle sealing, and tire clearance to your soil and crop before requesting FOB pricing.</p>
+          </div>
+          <div class="segmented-group" role="tablist" aria-label="Farming application selector" id="appTabs">
+            <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-scene="dryland" data-i18n="appTabDryland">African Dryland</button>
+            <button type="button" class="seg-btn" role="tab" aria-selected="false" data-scene="paddy" data-i18n="appTabPaddy">Southeast Asia Paddy</button>
+            <button type="button" class="seg-btn" role="tab" aria-selected="false" data-scene="orchard" data-i18n="appTabOrchard">Orchard &amp; Greenhouse</button>
+            <button type="button" class="seg-btn" role="tab" aria-selected="false" data-scene="estate" data-i18n="appTabEstate">Large Commercial Farm</button>
           </div>
         </div>
 
-        <div class="editorial-two-up">
+        <div id="appSolutionsRoot" class="solutions-root" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="standard-grid">
+          <div class="standard-copy">
+            <h2 data-i18n="standardHeading">The Weifang Factory Standard</h2>
+            <p class="standard-lead" data-i18n="standardLead">Every tractor runs through seven bench and yard checks—appearance, power, handling, electrical, hydraulic, performance, and reliability—before balance payment.</p>
+            <blockquote class="standard-quote" data-i18n="standardQuote">Live WhatsApp video or yard inspection of your exact serial-numbered chassis before loading at Qingdao.</blockquote>
+            <a href="factory.html" class="story-link" data-i18n="story1Cta">Tour factory &amp; order process</a>
+          </div>
+          <dl class="standard-metrics" aria-label="Factory capacity">
+            <div class="std-cell">
+              <dt data-i18n="statAreaLabel">Weifang, Shandong plant (60 mu)</dt>
+              <dd data-i18n="statAreaVal">40,000 m²</dd>
+            </div>
+            <div class="std-cell">
+              <dt data-i18n="statLinesLabel">Factory direct tractor assembly</dt>
+              <dd data-i18n="statLinesVal">6 Lines</dd>
+            </div>
+            <div class="std-cell">
+              <dt data-i18n="statRangeLabel">12 wheel &amp; walking chassis series</dt>
+              <dd data-i18n="statRangeVal">8-300 HP</dd>
+            </div>
+            <div class="std-cell">
+              <dt data-i18n="statQcLabel">Pre-shipment bench &amp; field inspection</dt>
+              <dd data-i18n="statQcVal">7-Point QC</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="container">
+        <div class="editorial-two-up editorial-two-up-flush">
           <article class="editorial-col">
             <figure class="story-media">
-              <img
-                src="images/skd-container.jpg?v=14"
-                alt="Steel-frame SKD tractor chassis loaded efficiently inside a 40HQ ocean shipping container"
-                width="1376"
-                height="768"
-                loading="lazy"
-              >
+              <img src="images/skd-container.jpg?v=14" alt="Steel-frame SKD tractor chassis loaded efficiently inside a 40HQ ocean shipping container" width="1376" height="768" loading="lazy">
             </figure>
             <div class="story-copy">
               <h2 data-i18n="story2Title">Free steel-frame SKD &amp; craft-wheel loading</h2>
@@ -150,13 +281,7 @@
 
           <article class="editorial-col">
             <figure class="story-media">
-              <img
-                src="images/implements-field.jpg?v=14"
-                alt="Matched tractor implements lined up on concrete factory courtyard"
-                width="1376"
-                height="768"
-                loading="lazy"
-              >
+              <img src="images/implements-field.jpg?v=14" alt="Matched tractor implements lined up on concrete factory courtyard" width="1376" height="768" loading="lazy">
             </figure>
             <div class="story-copy">
               <h2 data-i18n="story3Title">Matched dryland &amp; paddy implements + lifetime parts</h2>
@@ -185,22 +310,28 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <div class="footer-wordmark-row">
-          <svg class="brand-emblem" width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-            <rect width="32" height="32" rx="3" fill="#111315"/>
-            <path d="M7 22a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm13 1a3 3 0 1 1 6 0 3 3 0 0 1-6 0zM9 17V10h7l2 5h6v5h-2a4 4 0 0 0-7 0h-1a5 5 0 0 0-5-3z" fill="#FFFFFF"/>
-          </svg>
-          <span class="footer-wordmark" id="footerWordmark">Jumbo Tractors</span>
+          <span class="oem-mark-main">JUMBO</span>
+          <span class="oem-mark-divider" aria-hidden="true"></span>
+          <span class="oem-mark-sub" id="footerWordmark">TRACTORS</span>
         </div>
         <p class="footer-note" data-i18n="footerNote">Factory in Weifang, Shandong, China. 8-300 HP tractors across 12 chassis series, matched implements, and SKD export FOB Qingdao.</p>
       </div>
-      <div class="footer-links">
-        <a href="index.html" data-i18n="navHome">Home</a>
-        <a href="tractors.html" data-i18n="navModels">Tractors</a>
+      <div class="footer-col">
+        <h3 data-i18n="footerColSeries">Tractor Series</h3>
+        <a href="tractors.html?category=core" data-i18n="catCore">Core 40-120 HP</a>
+        <a href="tractors.html?category=heavy" data-i18n="catHeavy">Heavy 160-300 HP</a>
+        <a href="tractors.html?category=compact" data-i18n="catCompact">Compact 8-35 HP</a>
+        <a href="tractors.html#compare" data-i18n="footerCompareLink">Compare Specifications</a>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footerColSolutions">Export &amp; Solutions</h3>
         <a href="implements.html" data-i18n="navImplements">Implements &amp; parts</a>
-        <a href="factory.html" data-i18n="navFactory">Factory &amp; loading</a>
+        <a href="factory.html" data-i18n="footerInspectionLink">7-Point Inspection &amp; Order</a>
+        <a href="factory.html#loading" data-i18n="footerLoadingLink">40HQ SKD Planner</a>
         <a href="quote.html" data-i18n="navQuote">Get FOB quote</a>
       </div>
       <div class="footer-contact">
+        <h3 data-i18n="footerColContact">Factory Direct</h3>
         <span class="footer-location" data-i18n="footerLocation">Factory: Weifang, Shandong, China</span>
         <a href="https://wa.me/8613800000000" id="footerWhatsapp" target="_blank" rel="noopener noreferrer">WhatsApp: +86 138 0000 0000</a>
         <a href="mailto:sales@jumbotractors.example" id="footerEmail">sales@jumbotractors.example</a>
@@ -219,6 +350,6 @@
   </a>
 
   <script src="site-config.js?v=14"></script>
-  <script src="app.js?v=17"></script>
+  <script src="app.js?v=18"></script>
 </body>
 </html>

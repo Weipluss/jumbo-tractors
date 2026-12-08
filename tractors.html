@@ -5,39 +5,51 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tractors 8-300 HP | Jumbo Tractors</title>
   <meta name="description" content="Browse all 12 tractor chassis series from 8 to 300 HP built in Weifang, Shandong, China.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%23111315'/%3E%3Cpath d='M7 22a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm13 1a3 3 0 1 1 6 0 3 3 0 0 1-6 0zM9 17V10h7l2 5h6v5h-2a4 4 0 0 0-7 0h-1a5 5 0 0 0-5-3z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='2' fill='%23111315'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='14' letter-spacing='1' fill='%23FFFFFF'%3EJT%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=17">
+  <link rel="stylesheet" href="styles.css?v=18">
 </head>
 <body>
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="index.html" class="brand-wordmark" aria-label="Jumbo Tractors home">
-        <svg class="brand-emblem" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <rect class="emblem-bg" width="32" height="32" rx="3" fill="#111315"/>
-          <path class="emblem-fg" d="M7 22a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm13 1a3 3 0 1 1 6 0 3 3 0 0 1-6 0zM9 17V10h7l2 5h6v5h-2a4 4 0 0 0-7 0h-1a5 5 0 0 0-5-3z" fill="#FFFFFF"/>
-        </svg>
-        <span id="brandWordmark">Jumbo Tractors</span>
+        <span class="oem-mark-main">JUMBO</span>
+        <span class="oem-mark-divider" aria-hidden="true"></span>
+        <span class="oem-mark-sub" id="brandWordmark">TRACTORS</span>
       </a>
       <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
         <a href="index.html" data-i18n="navHome">Home</a>
-        <a href="tractors.html" class="is-active" data-i18n="navModels">Tractors</a>
+        <div class="nav-has-mega">
+          <a href="tractors.html" id="productsTrigger" class="nav-mega-trigger is-active" aria-expanded="false" aria-controls="productsMegaMenu" data-i18n="navModels">Tractors</a>
+        </div>
         <a href="implements.html" data-i18n="navImplements">Implements &amp; parts</a>
         <a href="factory.html" data-i18n="navFactory">Factory &amp; loading</a>
         <a href="quote.html" class="nav-cta" data-i18n="navQuote">Get FOB quote</a>
       </nav>
       <div class="header-tools">
+        <button type="button" id="siteSearchBtn" class="header-search-btn" aria-expanded="false" aria-controls="searchDrawer" aria-label="Search tractor catalog">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+          <span class="search-btn-label" data-i18n="navSearch">Search</span>
+        </button>
         <select id="langSelect" class="lang-select" aria-label="Language">
           <option value="en">EN</option>
           <option value="zh">中文</option>
           <option value="fr">FR</option>
           <option value="es">ES</option>
         </select>
-        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu" data-i18n="navMenu">
-          Menu
-        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu" data-i18n="navMenu">Menu</button>
+      </div>
+    </div>
+    <div class="mega-menu" id="productsMegaMenu" hidden><div class="container"><div class="mega-menu-grid" id="megaMenuGrid"></div></div></div>
+    <div class="search-drawer" id="searchDrawer" hidden>
+      <div class="container">
+        <div class="search-bar-row">
+          <input type="search" id="siteSearchInput" data-i18n-placeholder="searchPlaceholder" placeholder="Search by model code, HP, or spec..." autocomplete="off">
+          <button type="button" id="searchCloseBtn" class="search-close-btn" data-i18n="closeBtn">Close</button>
+        </div>
+        <div class="search-results" id="searchResults"></div>
       </div>
     </div>
   </header>
@@ -74,6 +86,39 @@
       </div>
     </section>
 
+    <section class="section section-tint" id="compare">
+      <div class="container">
+        <div class="section-head-row">
+          <div>
+            <h2 data-i18n="compareHeading">Side-by-side specification comparison</h2>
+            <p class="section-sub" data-i18n="compareSub">Select any three factory series to compare engines, transmissions, dimensions, tires, hydraulics, and 40HQ container loading.</p>
+          </div>
+        </div>
+
+        <div class="compare-controls">
+          <div class="field-group">
+            <label for="cmpSelect1" data-i18n="compareSlot1">Model A</label>
+            <select id="cmpSelect1"></select>
+          </div>
+          <div class="field-group">
+            <label for="cmpSelect2" data-i18n="compareSlot2">Model B</label>
+            <select id="cmpSelect2"></select>
+          </div>
+          <div class="field-group">
+            <label for="cmpSelect3" data-i18n="compareSlot3">Model C</label>
+            <select id="cmpSelect3"></select>
+          </div>
+        </div>
+
+        <div class="compare-table-wrap">
+          <table class="compare-table" id="compareTable">
+            <thead></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
     <section class="cta-band">
       <div class="container cta-band-inner">
         <div>
@@ -91,22 +136,28 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <div class="footer-wordmark-row">
-          <svg class="brand-emblem" width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-            <rect width="32" height="32" rx="3" fill="#111315"/>
-            <path d="M7 22a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm13 1a3 3 0 1 1 6 0 3 3 0 0 1-6 0zM9 17V10h7l2 5h6v5h-2a4 4 0 0 0-7 0h-1a5 5 0 0 0-5-3z" fill="#FFFFFF"/>
-          </svg>
-          <span class="footer-wordmark" id="footerWordmark">Jumbo Tractors</span>
+          <span class="oem-mark-main">JUMBO</span>
+          <span class="oem-mark-divider" aria-hidden="true"></span>
+          <span class="oem-mark-sub" id="footerWordmark">TRACTORS</span>
         </div>
         <p class="footer-note" data-i18n="footerNote">Factory in Weifang, Shandong, China. 8-300 HP tractors across 12 chassis series, matched implements, and SKD export FOB Qingdao.</p>
       </div>
-      <div class="footer-links">
-        <a href="index.html" data-i18n="navHome">Home</a>
-        <a href="tractors.html" data-i18n="navModels">Tractors</a>
+      <div class="footer-col">
+        <h3 data-i18n="footerColSeries">Tractor Series</h3>
+        <a href="tractors.html?category=core" data-i18n="catCore">Core 40-120 HP</a>
+        <a href="tractors.html?category=heavy" data-i18n="catHeavy">Heavy 160-300 HP</a>
+        <a href="tractors.html?category=compact" data-i18n="catCompact">Compact 8-35 HP</a>
+        <a href="tractors.html#compare" data-i18n="footerCompareLink">Compare Specifications</a>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footerColSolutions">Export &amp; Solutions</h3>
         <a href="implements.html" data-i18n="navImplements">Implements &amp; parts</a>
-        <a href="factory.html" data-i18n="navFactory">Factory &amp; loading</a>
+        <a href="factory.html" data-i18n="footerInspectionLink">7-Point Inspection &amp; Order</a>
+        <a href="factory.html#loading" data-i18n="footerLoadingLink">40HQ SKD Planner</a>
         <a href="quote.html" data-i18n="navQuote">Get FOB quote</a>
       </div>
       <div class="footer-contact">
+        <h3 data-i18n="footerColContact">Factory Direct</h3>
         <span class="footer-location" data-i18n="footerLocation">Factory: Weifang, Shandong, China</span>
         <a href="https://wa.me/8613800000000" id="footerWhatsapp" target="_blank" rel="noopener noreferrer">WhatsApp: +86 138 0000 0000</a>
         <a href="mailto:sales@jumbotractors.example" id="footerEmail">sales@jumbotractors.example</a>
@@ -125,6 +176,6 @@
   </a>
 
   <script src="site-config.js?v=14"></script>
-  <script src="app.js?v=17"></script>
+  <script src="app.js?v=18"></script>
 </body>
 </html>
