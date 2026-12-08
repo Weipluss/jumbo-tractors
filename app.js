@@ -822,7 +822,7 @@
     return (
       '<div class="model-photo-wrap">' +
         '<a href="' + detailHref + '" class="model-photo-link">' +
-          '<img src="' + m.image + '?v=14" alt="' + m.imageAlt + '" width="1200" height="800" loading="' + loadingAttr + '">' +
+          '<img src="' + m.image + '?v=14" alt="' + m.imageAlt + '" width="1192" height="800" loading="' + loadingAttr + '">' +
         "</a>" +
       "</div>" +
       '<div class="model-body">' +
@@ -839,7 +839,7 @@
             "<span>" + t("viewDetails") + "</span>" +
             '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9m-3.5-3.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
           "</a>" +
-          '<a href="' + quoteHref + '" class="model-quote-btn">' + t("selectQuote") + "</a>" +
+          '<a href="' + quoteHref + '" class="model-quote-link">' + t("selectQuote") + "</a>" +
         "</div>" +
       "</div>"
     );
@@ -893,7 +893,7 @@
 
   function renderFeatured() {
     if (!els.featuredGrid) return;
-    const featuredIds = ["ty-te", "tb", "ts"];
+    const featuredIds = ["ts", "tb", "ty-te"];
     const items = featuredIds
       .map(function (id) {
         return cfg.models.find(function (m) {
@@ -905,7 +905,7 @@
     els.featuredGrid.innerHTML = "";
     items.forEach(function (rawModel, idx) {
       const article = document.createElement("article");
-      article.className = "model-item";
+      article.className = idx === 0 ? "model-item is-lead" : "model-item";
       article.innerHTML = buildCardHTML(rawModel, idx, "canopy");
       els.featuredGrid.appendChild(article);
     });
@@ -1220,12 +1220,14 @@
     if (els.navToggle && els.primaryNav) {
       els.navToggle.addEventListener("click", function () {
         const isOpen = els.primaryNav.classList.toggle("is-open");
+        if (els.header) els.header.classList.toggle("is-menu-open", isOpen);
         els.navToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
       });
 
       els.primaryNav.addEventListener("click", function (e) {
         if (e.target.tagName === "A") {
           els.primaryNav.classList.remove("is-open");
+          if (els.header) els.header.classList.remove("is-menu-open");
           els.navToggle.setAttribute("aria-expanded", "false");
         }
       });

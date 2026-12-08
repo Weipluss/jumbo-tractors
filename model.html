@@ -8,34 +8,19 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%23111315'/%3E%3Cpath d='M7 22a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm13 1a3 3 0 1 1 6 0 3 3 0 0 1-6 0zM9 17V10h7l2 5h6v5h-2a4 4 0 0 0-7 0h-1a5 5 0 0 0-5-3z' fill='%23FFFFFF'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=16">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=17">
 </head>
 <body>
-  <div class="top-utility-bar">
-    <div class="container utility-inner">
-      <span class="utility-location" data-i18n="utilityLocation">Factory: Weifang, Shandong, China | Shipping FOB Qingdao</span>
-      <select id="langSelect" class="lang-select" aria-label="Language">
-        <option value="en">EN</option>
-        <option value="zh">中文</option>
-        <option value="fr">FR</option>
-        <option value="es">ES</option>
-      </select>
-    </div>
-  </div>
-
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="index.html" class="brand-wordmark" aria-label="Jumbo Tractors home">
         <svg class="brand-emblem" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <rect width="32" height="32" rx="3" fill="#111315"/>
-          <path d="M7 22a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm13 1a3 3 0 1 1 6 0 3 3 0 0 1-6 0zM9 17V10h7l2 5h6v5h-2a4 4 0 0 0-7 0h-1a5 5 0 0 0-5-3z" fill="#FFFFFF"/>
+          <rect class="emblem-bg" width="32" height="32" rx="3" fill="#111315"/>
+          <path class="emblem-fg" d="M7 22a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm13 1a3 3 0 1 1 6 0 3 3 0 0 1-6 0zM9 17V10h7l2 5h6v5h-2a4 4 0 0 0-7 0h-1a5 5 0 0 0-5-3z" fill="#FFFFFF"/>
         </svg>
         <span id="brandWordmark">Jumbo Tractors</span>
       </a>
-      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu" data-i18n="navMenu">
-        Menu
-      </button>
       <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
         <a href="index.html" data-i18n="navHome">Home</a>
         <a href="tractors.html" class="is-active" data-i18n="navModels">Tractors</a>
@@ -43,6 +28,17 @@
         <a href="factory.html" data-i18n="navFactory">Factory &amp; loading</a>
         <a href="quote.html" class="nav-cta" data-i18n="navQuote">Get FOB quote</a>
       </nav>
+      <div class="header-tools">
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="en">EN</option>
+          <option value="zh">中文</option>
+          <option value="fr">FR</option>
+          <option value="es">ES</option>
+        </select>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu" data-i18n="navMenu">
+          Menu
+        </button>
+      </div>
     </div>
   </header>
 
@@ -62,7 +58,7 @@
     <section class="section section-white">
       <div class="container model-detail-grid">
         <div class="model-detail-photo">
-          <img id="detailImg" src="images/real-tb.jpg?v=14" alt="Tractor chassis" width="1200" height="800">
+          <img id="detailImg" src="images/real-tb.jpg?v=14" alt="Tractor chassis" width="1192" height="800">
         </div>
 
         <div class="model-detail-info">
@@ -74,8 +70,8 @@
 
           <div class="detail-actions">
             <a href="quote.html" id="detailQuoteBtn" class="btn-primary" data-i18n="modalQuoteBtn">Request quote for this series</a>
-            <a href="#" id="detailWaLink" target="_blank" rel="noopener noreferrer" class="btn-secondary-outline" data-i18n="modalWaLink">Chat on WhatsApp</a>
-            <button type="button" id="copyModelLinkBtn" class="btn-secondary-outline" data-i18n="detailCopyLink">Copy share link</button>
+            <a href="#" id="detailWaLink" target="_blank" rel="noopener noreferrer" class="detail-text-action" data-i18n="modalWaLink">Chat on WhatsApp</a>
+            <button type="button" id="copyModelLinkBtn" class="detail-text-action" data-i18n="detailCopyLink">Copy share link</button>
           </div>
         </div>
       </div>
@@ -112,7 +108,7 @@
       <div class="container">
         <div class="section-head-row">
           <h2 data-i18n="detailRelatedHeading">Related series in this horsepower class</h2>
-          <a href="tractors.html" class="btn-secondary-outline" data-i18n="viewAllModels">View all 12 series</a>
+          <a href="tractors.html" class="editorial-more-link" data-i18n="viewAllModels">View all 12 series</a>
         </div>
         <div class="models-grid" id="relatedGrid"></div>
       </div>
@@ -157,6 +153,6 @@
   </a>
 
   <script src="site-config.js?v=14"></script>
-  <script src="app.js?v=14"></script>
+  <script src="app.js?v=17"></script>
 </body>
 </html>
