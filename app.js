@@ -822,7 +822,7 @@
     return (
       '<div class="model-photo-wrap">' +
         '<a href="' + detailHref + '" class="model-photo-link">' +
-          '<img src="' + m.image + '?v=13" alt="' + m.imageAlt + '" width="1200" height="800" loading="' + loadingAttr + '">' +
+          '<img src="' + m.image + '?v=14" alt="' + m.imageAlt + '" width="1200" height="800" loading="' + loadingAttr + '">' +
         "</a>" +
       "</div>" +
       '<div class="model-body">' +
@@ -947,7 +947,7 @@
 
     if (crumbName) crumbName.textContent = m.name;
     if (detailImg) {
-      detailImg.src = m.image + "?v=13";
+      detailImg.src = m.image + "?v=14";
       detailImg.alt = m.imageAlt;
     }
     if (detailHp) detailHp.textContent = m.hpLabel;
